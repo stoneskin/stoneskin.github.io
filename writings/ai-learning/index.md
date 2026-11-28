@@ -4,7 +4,7 @@
 
 
 *整理：2026-11-28 · 共 74 份（基础 19 + 专题 55）*
-*文件名链到本地总结，原文链到出处；下表 93 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 73 行；清单 74 份里 72 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 74 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
+*文件名链到本地总结，原文链到出处；下表 94 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 74 行；清单 75 份里 73 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 75 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
 
 
 ---
@@ -82,6 +82,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 72 | [agentic-ai-interview-questions-guide.md](./agentic-ai-interview-questions-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/e79iseqW) | Atul Kumar《250 道 Agentic AI 面试题》：250 道题 18 组全文（Agent 基础到编码与电脑操作）；面试自测卷 + 设计评审提问清单 | ★★★★☆ |
 | 73 | [building-ai-platform-guide.md](./building-ai-platform-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/enEEgx39) | Vishal Panchal《在 AWS 上建 AI 平台》：ECS Fargate + SQS/EventBridge + Bedrock/LangGraph/MCP + RDS Multi-AZ；#70 九层的 AWS 落点 | ★★★☆☆ |
 | 74 | [agentic-ai-governance-terms-guide.md](./agentic-ai-governance-terms-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/e8DVhcqC) | Soheib Kiani《12 个 Agentic AI 治理词》：三阶段治理词表（跑前/行动中/事后）；Agent Identity 与 Kill Switch 对上 PingPilot 的待补项 | ★★★☆☆ |
+| 75 | [naman-genai-patterns-fde-guide.md](./naman-genai-patterns-fde-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/eCqAYEpk) | Naman Pandey《9 个 FDE 用的 GenAI 模式》：FDE 部署清单，9 个模式对上 PingPilot/WorkBuddy/open-memex；评论区有并发治理追问 | ★★★★☆ |
 
 ## 四、方法论文档（17，X 帖提炼）
 
