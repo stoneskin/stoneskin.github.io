@@ -28,6 +28,10 @@
 
 ## 精读层
 
+![Soheib Kiani 原图：12 Agentic AI Governance Terms You Must Know，三阶段词表](./kiani-agentic-ai-governance-terms-original.gif)
+
+*Soheib 原图（已存本地，GIF 动图）：12 个词按跑前/跑中/跑后三列排，定义与正文一致。*
+
 ### 1. 跑前（Before the agent runs）
 
 - **Risk Tiering（风险分级）**：按影响给每个 agent 定级，风险越高、控制越严，思路同 EU AI Act 给 AI 系统分组。

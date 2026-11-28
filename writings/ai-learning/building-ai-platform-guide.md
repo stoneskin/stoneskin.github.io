@@ -28,6 +28,10 @@
 
 ## 精读层
 
+![Vishal Panchal 原图：AI Platform Architecture on AWS（ECS Fargate + LangGraph + RDS Multi-AZ + Bedrock）](./panchal-ai-platform-aws-diagram-original.jpg)
+
+*Panchal 原图（已存本地）：图比正文细——正文只列 6 组服务，图里还有 S3/CloudFront/Route 53/WAF、LangGraph agent loop 的 5 步、EventBridge Scheduler 与 SQS 的队列关系、外部服务（OpenAI、Perplexity、Gemini、Shopify、Slack、Stripe）与共享服务行（GitLab CI、IAM、Secrets Manager、ACM、CloudWatch、SNS、Q Developer、X-Ray、SES）。连线关系以图为准，正文 6 组是骨架。*
+
 ### 1. 计算与扩展（Compute & Scalability）
 
 - **Amazon ECS on Fargate**：容器跑服务，不用管服务器。
@@ -75,5 +79,5 @@
 ### 证据不支持什么
 
 - 帖子是服务清单 + 图，无深度分析、无数字、无实现细节，不能直接当搭建教程。
-- 附图（架构图）未细读，服务之间的连线关系以正文列出的 6 组为准。
+- 附图（架构图）已细读并嵌入精读层：图比正文细，服务之间的连线关系以图为准，正文 6 组是骨架。
 - 作者自己也说了只是一种可能的做法，取舍看负载、规模和预算——别把这张图当唯一答案。

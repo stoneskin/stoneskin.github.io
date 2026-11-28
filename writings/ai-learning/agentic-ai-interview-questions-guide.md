@@ -28,6 +28,10 @@
 
 ## 精读层
 
+![Atul 原图封面：250 Agentic AI Interview Questions（K21Academy，15 页文档第 1 页）](./atul-agentic-ai-interview-questions-cover.jpg)
+
+*Atul 原图封面（已存本地，15 页原图全在 lib）。250 道题全文在下面，Q001–Q250 逐题核过，无缺无重。*
+
 250 道题全文如下，按原文 18 组排。题库出处是 K21Academy 的培训材料（LinkedIn 文档，15 页），题目按 Q001–Q250 编号。
 
 ### AGENT FUNDAMENTALS

@@ -28,40 +28,44 @@
 
 ## 精读层
 
+![Maryam Miradi 原图：AI Agent Eval Tools，20 个工具 5 组，每库附 GitHub 链接](./miradi-agent-evaluation-tools-original.jpg)
+
+*Miradi 原图（已存本地）：20 个工具按 5 组排，每库都给了 GitHub 地址——下面的工具名已按原图补上仓库链接。*
+
 ### 1. Eval 框架（Eval Frameworks）
 
-- **DeepEval**：LLM 应用评测框架，带指标与测试集。
-- **Inspect AI**：Anthropic 出的评测框架，偏结构化评估。
-- **AutoEvals**：轻量评测库，快速搭指标。
-- **Evidently**：偏 ML 评估与监控，也覆盖 LLM。
+- **DeepEval**（[confident-ai/deepeval](https://github.com/confident-ai/deepeval)）：LLM 应用评测框架，带指标与测试集。
+- **Inspect AI**（[UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)）：Anthropic 出的评测框架，偏结构化评估。
+- **AutoEvals**（[braintrustdata/autoevals](https://github.com/braintrustdata/autoevals)）：轻量评测库，快速搭指标。
+- **Evidently**（[evidentlyai/evidently](https://github.com/evidentlyai/evidently)）：偏 ML 评估与监控，也覆盖 LLM。
 
 ### 2. RAG 与回答评测（RAG + Response Evals）
 
-- **Ragas**：RAG 专用的评测指标（检索质量 + 回答忠实度）。
-- **TruLens**：RAG 与 LLM 应用的反馈式评测。
-- **LlamaIndex Evals**：LlamaIndex 生态内的评测模块。
-- **LangChain Evals**：LangChain 生态内的评测模块。
+- **Ragas**（[explodinggradients/ragas](https://github.com/explodinggradients/ragas)）：RAG 专用的评测指标（检索质量 + 回答忠实度）。
+- **TruLens**（[truera/trulens](https://github.com/truera/trulens)）：RAG 与 LLM 应用的反馈式评测。
+- **LlamaIndex Evals**（[run-llama/llama_index](https://github.com/run-llama/llama_index)）：LlamaIndex 生态内的评测模块。
+- **LangChain Evals**（[langchain-ai/langchain](https://github.com/langchain-ai/langchain)）：LangChain 生态内的评测模块。
 
 ### 3. 追踪与可观测性（Tracing + Observability）
 
-- **Langfuse**：LLM 应用的追踪、评测与监控，开源。
-- **Arize Phoenix**：追踪与可观测性，偏实验分析。
-- **Opik**：Comet 旗下，追踪 + 评测 + 提示词管理。
-- **Helicone**：LLM 可观测性与成本监控，偏生产监控。
+- **Langfuse**（[langfuse/langfuse](https://github.com/langfuse/langfuse)）：LLM 应用的追踪、评测与监控，开源。
+- **Arize Phoenix**（[Arize-ai/phoenix](https://github.com/Arize-ai/phoenix)）：追踪与可观测性，偏实验分析。
+- **Opik**（[comet-ml/opik](https://github.com/comet-ml/opik)）：Comet 旗下，追踪 + 评测 + 提示词管理。
+- **Helicone**（[Helicone/helicone](https://github.com/Helicone/helicone)）：LLM 可观测性与成本监控，偏生产监控。
 
 ### 4. 测试与红队（Testing + Red Teaming）
 
-- **Promptfoo**：提示词与 LLM 输出的测试框架，红队常用。
-- **Giskard**：ML 与 LLM 的测试框架，偏合规与偏见检测。
-- **garak**：LLM 弱点探测器，专做越狱与安全探针。
-- **PyRIT**：微软的红队自动化工具箱。
+- **Promptfoo**（[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)）：提示词与 LLM 输出的测试框架，红队常用。
+- **Giskard**（[Giskard-AI/giskard](https://github.com/Giskard-AI/giskard)）：ML 与 LLM 的测试框架，偏合规与偏见检测。
+- **garak**（[NVIDIA/garak](https://github.com/NVIDIA/garak)）：LLM 弱点探测器，专做越狱与安全探针。
+- **PyRIT**（[microsoft/PyRIT](https://github.com/microsoft/PyRIT)）：微软的红队自动化工具箱。
 
 ### 5. Agent 基准（Agent Benchmarks）
 
-- **AgentBench**：多环境 agent 能力基准。
-- **τ-bench**：工具调用型 agent 基准，偏真实任务。
-- **BrowserGym**：浏览器操作 agent 基准。
-- **SWE-bench**：软件工程任务基准，编码 agent 的标准尺子。
+- **AgentBench**（[THUDM/AgentBench](https://github.com/THUDM/AgentBench)）：多环境 agent 能力基准。
+- **τ-bench**（[sierra-research/tau-bench](https://github.com/sierra-research/tau-bench)）：工具调用型 agent 基准，偏真实任务。
+- **BrowserGym**（[ServiceNow/BrowserGym](https://github.com/ServiceNow/BrowserGym)）：浏览器操作 agent 基准。
+- **SWE-bench**（[SWE-bench/SWE-bench](https://github.com/SWE-bench/SWE-bench)）：软件工程任务基准，编码 agent 的标准尺子。
 
 ### 小沐的分析与判断
 

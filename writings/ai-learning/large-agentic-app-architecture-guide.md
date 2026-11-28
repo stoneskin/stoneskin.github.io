@@ -24,9 +24,13 @@
 
 ### 怎么读
 
-摘要即可。本页精读层已把 9 层逐层写全。原文只有帖子正文 + 一张附图（附图未细读，9 层以正文为准），255 条评论未读。
+摘要即可。本页精读层已把 9 层逐层写全。原文 = 帖子正文 + 一张手绘架构图（已细读并嵌入精读层，9 层与正文一致），255 条评论未读。
 
 ## 精读层
+
+![Gaurav 原图：Agentic System Design，9 层架构（the model is just 1 box!）](./gaurav-agentic-architecture-diagram-original.jpg)
+
+*Gaurav 原图（已存本地）：9 层全在图里，Trust Layer 在右侧包住一切，Kill switch 画圈重点标出，底部收尾——Production is decided by everything around the model。*
 
 ### 1. 渠道（Channels）
 
@@ -100,5 +104,5 @@ RAG、GraphRAG、短期状态、长期记忆。工具：Azure AI Search 或 Qdra
 
 - 这是 LinkedIn 帖子，一张草图 + 9 条清单，**没有实现细节、没有失败故事、没有数字**——别把它当成实战记录引用。
 - 工具选型是 Azure 重的（APIM、AKS、Azure AI Search、Azure DevOps），和 Stone 的栈（AWS 为主）不一样；收的是分层本身，不是照搬工具。
-- 附图未细读，9 层以帖子正文为准；255 条评论未读，评论区可能有补充和反驳，没核。
+- 附图已细读并嵌入精读层：手绘 9 层图与正文一致，Trust Layer、kill switch、eval 门禁、agent 身份都在图里；255 条评论未读，评论区可能有补充和反驳，没核。
 - 作者没给任何"这套架构跑了多大流量"的证据——分层的合理性靠常识支撑，不靠实测背书。
