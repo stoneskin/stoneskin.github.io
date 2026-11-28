@@ -20,6 +20,8 @@
 
 两处存疑：作者是 Claude 员工，"模型越来越能处理高抽象层级"多少是卖自家货；例子都假设有数据访问和工程基建，对普通人门槛不低。以及 Speed 被跳过，但现实中 90% 的人只用到 Speed——"野心"本身也是金字塔分布。
 
+实操清单（2026-11-28 补）：原文里的三样工具——"然后呢？"梯子、"4 个专家提问"、名词换动词，见[系列第 18 条](human-ai-relationship/18-ambition-in-four-measures-rieseberg-s-driver-s-manual-2026.md#practical-checklist)。
+
 ---
 
 ## 我的野心在哪个刻度？三条建议
