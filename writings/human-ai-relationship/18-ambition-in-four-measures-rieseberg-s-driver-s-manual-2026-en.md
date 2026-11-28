@@ -6,6 +6,7 @@
 
 From Felix Rieseberg (Anthropic, works on Claude), "How to be more ambitious: A tutorial for humans with models."
 Source: https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/
+Video version: Gary Chen, "To Use AI Effectively, You Need to Be More Ambitious" (in Chinese, the same four questions): https://youtu.be/MzklWMQ87Yw
 
 He sorts ambition with AI into four measures: Speed (doing the same work faster — skipped), Altitude (abstraction level: from "fix this crash" up to "keep the app crash-free" — ask "what's the goal beyond the goal"), Depth (field-expert depth: use the tools and methods of the top practitioners, until even the experts learn something), Range (cross-field: assemble a crew — analyst + journalist + editor + a red team of short sellers and forensic accountants — and have the model *do* what they do, not *play* them).
 

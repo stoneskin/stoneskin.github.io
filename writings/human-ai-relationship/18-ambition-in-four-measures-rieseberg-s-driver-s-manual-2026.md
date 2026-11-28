@@ -6,6 +6,7 @@
 
 读 Felix Rieseberg（Anthropic，做 Claude）《How to be more ambitious: A tutorial for humans with models》有感。
 原文：https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/
+视频版：Gary Chen《To Use AI Effectively, You Need to Be More Ambitious》（中文讲解，同一篇文章的四问）：https://youtu.be/MzklWMQ87Yw
 
 他把用 AI 的野心分四种：Speed（更快干同样的活，略过不讲）、Altitude（抽象层级：从"修这个 crash"上升到"让应用保持无 crash"，问"目标之后的目标"是什么）、Depth（专家级深度：用顶尖从业者的工具和方法，做到连专家都能学到东西）、Range（跨领域：组一支 crew——分析师+记者+编辑+做空者和法务会计组成的红队，让模型去"做"他们做的事，而不是"演"他们）。
 
