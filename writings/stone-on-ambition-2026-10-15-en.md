@@ -20,6 +20,8 @@ How it connects to these notes:
 
 Two doubts: the author works on Claude, so "models keep reaching higher abstraction levels" is partly selling his own product; the examples all assume data access and engineering infrastructure, a high bar for ordinary people. And Speed gets skipped — yet in reality 90% of people only ever use Speed. Ambition itself is pyramid-distributed.
 
+The practical checklist (added 2026-11-28) — the three tools from the article, the "what next?" ladder, the four expert questions, and nouns into verbs — lives in [entry 18 of the series](human-ai-relationship/18-ambition-in-four-measures-rieseberg-s-driver-s-manual-2026-en.md#practical-checklist).
+
 ---
 
 ## Where does my ambition sit? Three suggestions
