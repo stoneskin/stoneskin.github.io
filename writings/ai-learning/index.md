@@ -3,8 +3,8 @@
 [← 返回首页](../../index.html)
 
 
-*整理：2026-11-28 · 共 74 份（基础 19 + 专题 55）*
-*文件名链到本地总结，原文链到出处；下表 95 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 75 行；清单 76 份里 74 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 76 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
+*整理：2026-11-29 · 共 77 份（基础 19 + 专题 58）*
+*文件名链到本地总结，原文链到出处；下表 98 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 78 行；清单 79 份里 77 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 78 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
 
 
 ---
@@ -13,7 +13,7 @@
 
 | 编号 | 本地总结 | 原文 | 说明 | 推荐度 |
 |---|---|---|---|---|
-| — | [ai-learning-resources.md](./ai-learning-resources.html) | —（自建清单） | **总清单**：共 74 份（基础 19 + 专题 55），分级标注，专题按 7 组归类；与私仓清单同步。 | — |
+| — | [ai-learning-resources.md](./ai-learning-resources.html) | —（自建清单） | **总清单**：共 77 份（基础 19 + 专题 58），分级标注，专题按 7 组归类；与私仓清单同步。 | — |
 
 ## 二、基础十九篇（19）
 
@@ -84,6 +84,9 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 74 | [agentic-ai-governance-terms-guide.md](./agentic-ai-governance-terms-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/e8DVhcqC) | Soheib Kiani《12 个 Agentic AI 治理词》：三阶段治理词表（跑前/行动中/事后）；Agent Identity 与 Kill Switch 对上 PingPilot 的待补项 | ★★★☆☆ |
 | 75 | [naman-genai-patterns-fde-guide.md](./naman-genai-patterns-fde-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/eCqAYEpk) | Naman Pandey《9 个 FDE 用的 GenAI 模式》：FDE 部署清单，9 个模式对上 PingPilot/WorkBuddy/open-memex；评论区有并发治理追问 | ★★★★☆ |
 | 76 | [google-agents-production-roadmap-guide.md](./google-agents-production-roadmap-guide.html) | [YouTube 视频](https://youtu.be/BKVDdL1InsA) | Google《生产环境 AI Agents 完整路线图》：学习、守卫、评审、打分四层把循环做可靠；确定性门、独立评审与 eval 四种模式直接对上 PingPilot Tier 1、Verifier 与 eval 方法论 | ★★★★☆ |
+| 77 | [meow-memory-subsystem-guide.md](./meow-memory-subsystem-guide.html) | [X 长文](https://x.com/meow2149/status/2126748351265968611) | meow《Agent 长期记忆系统九部分设计》导读：准入、分层、双路径写入、主动检索、后台整合、时序与遗忘、隔离与治理、程序性记忆、存储架构；与 open-memex 高度重合，九点借鉴已记进 open-memex §18 Phase 5 | ★★★★☆ |
+| 78 | [embeddings-explained-guide.md](./embeddings-explained-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/erHVvyUb) | Ayesha Shafique《Embeddings Explained in 30 seconds》导读：8 点速查表 + 治理 3 点（向量可还原、语言选型、模型选型定栈）；原图细读已记，图文件未存进本站 | ★★★☆☆ |
+| 79 | [langgraph-mcp-architecture-guide.md](./langgraph-mcp-architecture-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/eQdQwpF2) | Zarnappa Earnoor《LangGraph + MCP》导读：五层生产架构，LangGraph 管编排、MCP 管连接，两者互补；原图细读已记，图文件未存进本站 | ★★★☆☆ |
 
 ## 四、方法论文档（17，X 帖提炼）
 
