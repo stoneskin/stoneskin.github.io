@@ -4,7 +4,7 @@
 
 *2026-11-29 · [English Version](./skills-adapted-en.md)*
 
-这是 [AI Skills](./skills.md) 里“想吸收”的那批热门 skill 的改编版：按我的规矩——**参考不直装，吸收重写自维护**——对照上游重写过，只留合身的部分，改了什么写在每个文件顶部的注释里。11 个 skill + 一份 AGENTS.md，全都托管在本页下面，装上就能用。
+这是 [AI Skills](./skills.md) 里“想吸收”的那批热门 skill 的改编版：按我的规矩——**参考不直装，吸收重写自维护**——对照上游重写过，只留合身的部分，改了什么写在每个文件顶部的注释里。13 个 skill + 一份 AGENTS.md，全都托管在本页下面，装上就能用。
 
 ## 一键安装
 
@@ -12,7 +12,7 @@
 curl -fsSL https://raw.githubusercontent.com/stoneskin/stoneskin.github.io/master/writings/ai-toolbox/adapted-skills/install.sh | bash
 ```
 
-装 11 个 skill + AGENTS.md 到自动识别的 skills 目录（依次找 Claude Code `~/.claude/skills`、Copilot `~/.copilot/skills`、Codex `~/.codex/skills`；三个都没有就默认 Claude Code 并打印说明）。已有的同名 skill 目录默认跳过不覆盖，想覆盖加 `--force`；只想看看会装什么，加 `--dry-run`。脚本绝不用 sudo。
+装 13 个 skill + AGENTS.md 到自动识别的 skills 目录（依次找 Claude Code `~/.claude/skills`、Copilot `~/.copilot/skills`、Codex `~/.codex/skills`；三个都没有就默认 Claude Code 并打印说明）。已有的同名 skill 目录默认跳过不覆盖，想覆盖加 `--force`；只想看看会装什么，加 `--dry-run`。脚本绝不用 sudo。
 
 换位置：
 
@@ -28,6 +28,8 @@ bash install.sh --dir <路径>
 |---|---|---|---|
 | [deep-research](./adapted-skills/deep-research/SKILL.md) | 六阶段研究流水线，每条结论必须引源，来源分四档 | [robertnowell/deep-research](https://github.com/robertnowell/deep-research/blob/main/skills/deep-research/SKILL.md) @feb53f2 | 重写：门禁改成“自查清单”（上游自带的 validate.py 是空的，假来源也能通过）；来源台账只引打开读过的；加“开始前”一节与费用上限；报告存 `~/deep-research` |
 | [doc-probe](./adapted-skills/doc-probe/SKILL.md) | 追问到底：学习验收与需求澄清两处自动激发，问到原理/实现/trade-off 三层讲清为止 | [stoneskin/muse-agent-harness](https://github.com/stoneskin/muse-agent-harness/blob/main/skills/doc-probe/SKILL.md) @3ff2667（`skills/doc-probe`，原名 local-questioning） | 自研 skill：补 YAML 头、改名；正文原样 |
+| [dune-init](./adapted-skills/dune-init/SKILL.md) | 初始化笼子：只在用户点名时跑一次，用官方语法器按区间删注释并挂上检查；空项目再接 1 个官方 Lint | [可乐AI实验室《删掉注释！提升Vibe Coding效率，降低token消耗》](https://www.youtube.com/watch?v=YFu_EjlTk_w)（2026-11-24；skill 文件经 Drive 分享包取得） | 按 skill 写作清单重排成步骤 + 完成标准；删注释的保留区间、六家 Agent 钩子矩阵、高危 API 与目录边界原文保留；只人手触发 |
+| [grokbot-governance](./adapted-skills/grokbot-governance/SKILL.md) | 多 Bot 团队的总则：主 Bot 收口派单、代码归口编码通道、互审按风险分级、四段式交付、两次打回就熔断 | [可乐AI实验室《删掉注释！提升Vibe Coding效率，降低token消耗》](https://www.youtube.com/watch?v=YFu_EjlTk_w)（2026-11-24；Grok Bot 团队全域总则经 Drive 分享包取得） | 治理文档改写成 skill；角色泛化（Cursor→编码通道，Grok Bot→主 Bot 团队）；事权边界、互审分级、四段式交付、三要素立规矩与熔断阈值原文保留 |
 | [handoff](./adapted-skills/handoff/SKILL.md) | 把当前进度与上下文整理成 Markdown 交接文档，末尾点名下一个会话该用的 skill | [mattpocock/skills](https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md) @bbadaa6（`skills/productivity/handoff`） | 吸收重写：存到工作区之外、不复述已有产物并脱敏、未决问题不许下个会话自作主张 |
 | [improve-codebase-architecture](./adapted-skills/improve-codebase-architecture/SKILL.md) | 给代码库做架构体检，找出值得加深的模块，出可视化报告；只调查，不改代码 | [mattpocock/skills](https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md) @bbadaa6（`skills/engineering/improve-codebase-architecture`） | 上游的 codebase-design 折进本目录当参考文件；报告放仓库外；重构走仓库自己的流程 |
 | [ponytail](./adapted-skills/ponytail/SKILL.md) | 像最懒的资深工程师一样思考：能不加的抽象就不加，改动最小、一次读懂 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md) @ebd8654（`skills/ponytail`） | 规则正文原样；description 改单行、“整个会话”改“本次对话内”、加优先级一节；没装 hooks、状态栏和统计 |

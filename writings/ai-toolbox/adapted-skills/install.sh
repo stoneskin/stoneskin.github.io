@@ -2,7 +2,7 @@
 # install.sh — 一键安装 Stone 的改编版 AI Skills + AGENTS.md
 #
 # 来源：https://stoneskin.github.io/writings/ai-toolbox/skills-adapted.html
-# 11 个改编版 skill（热门 skill 按“参考不直装，吸收重写自维护”的规矩改写）
+# 13 个改编版 skill（热门 skill 按“参考不直装，吸收重写自维护”的规矩改写）
 # + AGENTS.md（Stone 的 agent 操作原则，作参考文件）。
 #
 # 用法：
@@ -33,8 +33,8 @@ BASE_PATH="writings/ai-toolbox/adapted-skills"
 RAW_BASE="${SKILLS_RAW_BASE:-https://raw.githubusercontent.com/${REPO}/${BRANCH}/${BASE_PATH}}"
 API_BASE="${SKILLS_API_BASE:-https://api.github.com/repos/${REPO}/contents/${BASE_PATH}}"
 
-# 11 个改编版 skill（新名字：doc-probe、skill-discovery-first）
-SKILLS="deep-research doc-probe handoff improve-codebase-architecture ponytail ponytail-debt ponytail-review requesting-code-review skill-discovery-first test-driven-development verification-before-completion"
+# 13 个改编版 skill（新名字：doc-probe、skill-discovery-first）
+SKILLS="deep-research doc-probe dune-init grokbot-governance handoff improve-codebase-architecture ponytail ponytail-debt ponytail-review requesting-code-review skill-discovery-first test-driven-development verification-before-completion"
 
 DEST=""
 DRY_RUN=0
