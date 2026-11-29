@@ -52,7 +52,7 @@ Seasoned software architect and tech leader with **20+ years** of experience in 
 
 ## AI Toolbox
 
-[AI Toolbox](./writings/ai-toolbox/index-en.md) / [AI 工具箱](./writings/ai-toolbox/index.md) — tools I actually use or have seriously evaluated, usage and rating scored separately. 21 entries plus 6 more listed under "Others". Skills live on their own page: [AI Skills](./writings/ai-toolbox/skills-en.md) / [AI 技能](./writings/ai-toolbox/skills.md) — skills I use plus the 10 most popular AI Skills. / 我用过或认真评估过的 AI 工具，使用强度与评价分开打分；21 项，另有 6 项列在“其他”。Skills 单独一页：[AI Skills](./writings/ai-toolbox/skills-en.md) / [AI 技能](./writings/ai-toolbox/skills.md)，含自用 skills 与全球最热门 10 个 AI Skills。(2026-11)
+[AI Toolbox](./writings/ai-toolbox/index-en.md) / [AI 工具箱](./writings/ai-toolbox/index.md) — tools I actually use or have seriously evaluated, usage and rating scored separately. 21 entries plus 6 more listed under "Others". Skills live on their own page: [AI Skills](./writings/ai-toolbox/skills-en.md) / [AI 技能](./writings/ai-toolbox/skills.md) — skills I use plus the 10 most popular AI Skills. / 我用过或认真评估过的 AI 工具，使用强度与评价分开打分；21 项，另有 6 项列在“其他”。Skills 单独一页：[AI Skills](./writings/ai-toolbox/skills-en.md) / [AI 技能](./writings/ai-toolbox/skills.md)，含自用 skills 与全球最热门 10 个 AI Skills。(2026-11) Adapted versions have their own page too: [Adapted AI Skills](./writings/ai-toolbox/skills-adapted-en.md) / [改编版 AI Skills](./writings/ai-toolbox/skills-adapted.md) — 11 adapted skills plus AGENTS.md, with a one-line installer. / 改编版另有一页：[Adapted AI Skills](./writings/ai-toolbox/skills-adapted-en.md) / [改编版 AI Skills](./writings/ai-toolbox/skills-adapted.md)，11 个改编版 skill + AGENTS.md，带一键安装。
 
 ## Experience
 

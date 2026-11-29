@@ -4,7 +4,7 @@
 
 *2026-11-04 · [中文版](./index.md)*
 
-Only AI tools I have used, seriously evaluated, or that are popular enough to be worth knowing. **Usage and rating are scored separately**: usage is how much I actually use a tool; rating is my recommendation — for tools I haven't used, the rating is based on reputation and public material, not hands-on testing. ★★★★★ highly recommended, ★★★★☆ worth using/trying, ★★★☆☆ worth a look, ★★☆☆☆ evaluated, not adopted. At most 5 full entries per category; overflow goes in an "Others" line with names only. Continuously updated; v4 has 21 entries, plus 6 more listed under "Others". Skills live on their own page: [AI Skills](./skills-en.md).
+Only AI tools I have used, seriously evaluated, or that are popular enough to be worth knowing. **Usage and rating are scored separately**: usage is how much I actually use a tool; rating is my recommendation — for tools I haven't used, the rating is based on reputation and public material, not hands-on testing. ★★★★★ highly recommended, ★★★★☆ worth using/trying, ★★★☆☆ worth a look, ★★☆☆☆ evaluated, not adopted. At most 5 full entries per category; overflow goes in an "Others" line with names only. Continuously updated; v4 has 21 entries, plus 6 more listed under "Others". Skills live on their own page: [AI Skills](./skills-en.md). Adapted versions: [Adapted AI Skills](./skills-adapted-en.md).
 
 ## 1. Code Understanding & Graphs
 
