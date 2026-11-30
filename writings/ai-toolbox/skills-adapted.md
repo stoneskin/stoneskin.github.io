@@ -42,7 +42,7 @@ bash install.sh --dir <路径>
 
 ## 二、AGENTS.md：Agent 操作原则
 
-[AGENTS.md](./adapted-skills/AGENTS.md) 是我给自己的 agent 写的操作手册（harness v0.3 原则集）：先想再写、简单优先、手术刀修改、做完等于在线验证通过、断言带证据，等等。原文照录，仅作托管；一键安装脚本会把它装到 skills 目录顶层当参考文件。
+[AGENTS.md](./adapted-skills/AGENTS.md) 是我给自己的 agent 写的操作手册（harness v0.4 原则集）：先想再写、简单优先、手术刀修改、做完等于在线验证通过、断言带证据，等等。原文照录，仅作托管；一键安装脚本会把它装到 skills 目录顶层当参考文件。
 
 ---
 
