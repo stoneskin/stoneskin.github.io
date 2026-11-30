@@ -42,7 +42,7 @@ Prefer not to pipe curl into bash? Install manually: clone this site's repo (`ht
 
 ## 2. AGENTS.md: Agent Operating Principles
 
-[AGENTS.md](./adapted-skills/AGENTS.md) is the operating manual I wrote for my own agents (harness v0.3 principles): think before coding, simplest first, surgical edits, done means verified online, claims carry evidence, and more. Reproduced verbatim, hosted for reference; the install script places it at the top level of the skills directory.
+[AGENTS.md](./adapted-skills/AGENTS.md) is the operating manual I wrote for my own agents (harness v0.4 principles): think before coding, simplest first, surgical edits, done means verified online, claims carry evidence, and more. Reproduced verbatim, hosted for reference; the install script places it at the top level of the skills directory.
 
 ---
 
