@@ -2,7 +2,7 @@
 
 [← 返回首页](../index.md)
 
-*2026-12-02 · [English Version](./where-things-go-en.md)*
+*2026-12-02 · [English Version](./dont-let-ai-remember-wrong-place-en.md)*
 
 前几天 OpenCode 干了一件让我哭笑不得的事。
 

@@ -2,7 +2,7 @@
 
 [← Back to home](../index.md)
 
-*2026-12-02 · [中文版](./where-things-go-zh.md)*
+*2026-12-02 · [中文版](./dont-let-ai-remember-wrong-place-zh.md)*
 
 OpenCode did something to me the other day that was funny and annoying in equal measure.
 
