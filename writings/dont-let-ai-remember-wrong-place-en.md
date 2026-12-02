@@ -8,7 +8,7 @@ OpenCode did something to me the other day that was funny and annoying in equal 
 
 I had told it to always reply in Chinese, even when I write in English — because sometimes I can't type Chinese. That rule lived in its memory. Then, in the middle of a long session, it auto-compacted, and when it came back everything had flipped: I wrote English, it replied in English; I wrote Chinese, it replied in Chinese. I asked if it had forgotten the language setting. It said it got it wrong during compression.
 
-That isn't the model being dumb. That's how compaction works: older conversation is replaced by a summary, and the summary is lossy. Instruction files (AGENTS.md) are different — after compaction, OpenCode re-reads the latest version from disk and makes it the session baseline, verbatim. The docs say it plainly: "Compaction is lossy."
+That isn't the model being dumb. That's how compaction works: older conversation is replaced by a summary, and the summary is lossy. Instruction files (AGENTS.md) are different — after compaction, OpenCode re-reads the latest version from disk and makes it the session baseline, verbatim. The docs say it plainly [3]: "Compaction is lossy."
 
 So the question isn't "how did it forget." It's "why did I put that rule in the wrong place."
 
@@ -26,9 +26,9 @@ By those three questions, there are seven homes.
 
 ## The seven homes
 
-**Instruction files (AGENTS.md / CLAUDE.md): standing rules.** This is the only home that comes back verbatim after compaction. Keep only short, durable rules and facts that every task needs — "always reply in Chinese", "run the tests before committing", "don't touch /etc". More is worse: the longer the file, the less reliably the agent follows it. Claude Code's own guidance is under 200 lines per file. What doesn't fit becomes a skill, loaded on demand.
+**Instruction files (AGENTS.md / CLAUDE.md): standing rules.** This is the only home that comes back verbatim after compaction. Keep only short, durable rules and facts that every task needs — "always reply in Chinese", "run the tests before committing", "don't touch /etc". More is worse: the longer the file, the less reliably the agent follows it. Claude Code's own guidance [1] is under 200 lines per file. What doesn't fit becomes a skill, loaded on demand.
 
-**Long-term memory: facts and preferences about a person.** Who you are, what you do, what you like and dislike — across sessions, kept, and changeable. "Changeable" is the key part: when a preference changes, the new one must win. Zep has the classic example: a user loves Adidas, the shoes break, they switch to Puma, and ask "what sneakers should I buy?" Pure RAG returns the old "loves Adidas" fact, because it is the closest semantic match, completely ignoring that the preference changed. So memory needs an invalidation mechanism: when a fact is corrected, the old one must be marked invalid, not just appended to.
+**Long-term memory: facts and preferences about a person.** Who you are, what you do, what you like and dislike — across sessions, kept, and changeable. "Changeable" is the key part: when a preference changes, the new one must win. Zep has the classic example [5]: a user loves Adidas, the shoes break, they switch to Puma, and ask "what sneakers should I buy?" Pure RAG returns the old "loves Adidas" fact, because it is the closest semantic match, completely ignoring that the preference changed. So memory needs an invalidation mechanism: when a fact is corrected, the old one must be marked invalid, not just appended to.
 
 **Documentation: decisions and reasons.** "We chose SQLite because…" — a decision plus its reasoning. Humans and the agent both read it, but not on every turn. Put it in a design doc and leave a one-line pointer in the instruction file. Rationale stuffed into the instruction file is the most common form of bloat, and it makes the agent follow the file less reliably.
 
@@ -42,15 +42,15 @@ By those three questions, there are seven homes.
 
 ## Two numbers worth remembering
 
-Two sets of numbers from 2026 preprints are worth keeping.
+Two sets of numbers from 2026 preprints — papers posted publicly before peer review — are worth keeping.
 
-The first is from Salle et al., who measured OpenCode's compaction: the first compaction already drops about a third of a task's anti-cheating rules, and how-to instructions are dropped about six times more often than specifications of what to build. A dropped rule never comes back — each summary is written from the previous summary.
+The first is from Salle et al. [8], who measured OpenCode's compaction: the first compaction already drops about a third of a task's anti-cheating rules, and how-to instructions are dropped about six times more often than specifications of what to build. A dropped rule never comes back — each summary is written from the previous summary.
 
-The second is from Liu et al.: lifting standing rules out of retrieved notes and into a labelled block at the top of context raised rule application from 52.6% to 94.7%. That is where my language rule belongs — not as one entry in memory, but as a block at the top of a file.
+The second is from Liu et al. [9]: lifting standing rules out of retrieved notes and into a labelled block at the top of context raised rule application from 52.6% to 94.7%. That is where my language rule belongs — not as one entry in memory, but as a block at the top of a file.
 
 ## How to tell memory from RAG
 
-There is a simple five-question test (Supermemory's):
+There is a simple five-question test [6]:
 
 1. Is the answer the same for every user? Yes → RAG.
 2. Does it depend on what this user said or did before? Yes → memory.
@@ -63,7 +63,7 @@ And four tests for whether your RAG setup already covers memory: change a prefer
 ## Ways to put things in the wrong home
 
 - **Rules left to compaction.** What happened to me. A rule that lives only in conversation or memory survives compaction only as a paraphrase in the summary, and once the paraphrase is dropped, it is gone.
-- **Memory bloat.** Stuffing everything into memory, or writing a 400-line instruction file, and the agent ends up following none of it. Anthropic calls it context rot: the more tokens, the worse accurate recall gets.
+- **Memory bloat.** Stuffing everything into memory, or writing a 400-line instruction file, and the agent ends up following none of it. Anthropic calls it context rot [1]: the more tokens, the worse accurate recall gets.
 - **Stale memory poisoning.** A user migrates from Python 3.10 to 3.12, and the agent still generates 3.10-specific code. The memory wasn't wrong — it was old, and confident about it.
 - **TODOs used as memory.** Decisions and preferences stuffed into a TODO list get checked off and lost.
 - **Instructions treated as enforcement.** A file that says "never do X" is context, not configuration — the agent can weigh it against other context and ignore it. Constraints that must never happen need hooks, permission checks, or code, not sentences.
@@ -74,7 +74,7 @@ open-memex is my local-first memory layer. Applied to it, the divide-the-work ru
 
 **First, memory is the capture layer, not the destination.** Memory → document → knowledge base is one road: what memory catches gets distilled into a document, shared, and becomes a knowledge base. open-memex is both a place to store things and a transition point toward documents and RAG. But promotion has a bar: only memories that generalize, are verified, and are meant to be shared move up; the document links back to the memories it came from; and promotion is a human decision, not an automatic one.
 
-**Second, memory needs an admission checklist.** Mem0 lists six criteria, and they work as-is: will this be useful in a future request? How fast does it go stale? Did the user state it, or did the model infer it? Should it be stored at all? How long should it live? Does it need to survive the session? If you can't name a future situation where it helps, don't store it.
+**Second, memory needs an admission checklist.** Mem0 lists six criteria [4], and they work as-is: will this be useful in a future request? How fast does it go stale? Did the user state it, or did the model infer it? Should it be stored at all? How long should it live? Does it need to survive the session? If you can't name a future situation where it helps, don't store it.
 
 **Third, imports should aggregate, not store one entry per note.** When importing notes from Obsidian, don't store one tiny memory entry per note — each memory is very short, and a pile of near-identical fragments crowds out the one that matters at retrieval time. Aggregate by topic into a structured file, and at import time deduplicate, resolve contradictions, and filter. Importing is itself one "capture → curate" step.
 
@@ -91,4 +91,17 @@ Put things where they belong, and the agent remembers when it should remember, f
 
 ---
 
-*Sources: Anthropic, "Effective context engineering for AI agents" and "Effective harnesses for long-running agents"; OpenCode, "Compaction"; Mem0, "Types of AI Agent Memory"; Zep, "Stop Using RAG for Agent Memory"; Supermemory, "RAG vs agent memory"; Maximem, "Agent Memory vs RAG"; Salle et al., "Benchmarks Are Surprisingly Compaction-Friendly" (arXiv:2610.31778, preprint); Liu et al., "RAG in a Trenchcoat" (arXiv:2611.22179, preprint); Palatekit, "Skills or instruction files". The combined "seven homes" table is synthesized from multiple sources, not quoted from any single one.*
+**Sources**
+
+1. Anthropic, "Effective context engineering for AI agents"
+2. Anthropic, "Effective harnesses for long-running agents"
+3. OpenCode, "Compaction"
+4. Mem0, "Types of AI Agent Memory"
+5. Zep, "Stop Using RAG for Agent Memory"
+6. Supermemory, "RAG vs agent memory"
+7. Maximem, "Agent Memory vs RAG"
+8. Salle et al., "Benchmarks Are Surprisingly Compaction-Friendly" (arXiv:2610.31778)
+9. Liu et al., "RAG in a Trenchcoat" (arXiv:2611.22179)
+10. Palatekit, "Skills or instruction files"
+
+The combined "seven homes" table is synthesized from multiple sources, not quoted from any single one.

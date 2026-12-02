@@ -8,7 +8,7 @@
 
 我让它回消息永远用中文，哪怕我写英文——因为我有时候打不了中文。这条规则存在它的记忆里。结果一个长会话跑下来，它中途自动 compact 了一下，回来就变了：我说英文它回英文，我说中文它回中文。我问它是不是忘了语言设定，它说，压缩的时候搞错了。
 
-这不是它笨。这是 compact 的机制：旧对话被换成一份摘要，摘要是有损的。而指令文件（AGENTS.md）不一样，compact 之后 OpenCode 会从磁盘重读最新版，原样当作会话的基线。官方文档自己写着："Compaction is lossy"——压缩是有损的。
+这不是它笨。这是 compact 的机制：旧对话被换成一份摘要，摘要是有损的。而指令文件（AGENTS.md）不一样，compact 之后 OpenCode 会从磁盘重读最新版，原样当作会话的基线。官方文档[3]自己写着："Compaction is lossy"——压缩是有损的。
 
 所以问题不是"它怎么忘了"，而是"我把这条规则放错了地方"。
 
@@ -26,9 +26,9 @@
 
 ## 七个家
 
-**指令文件（AGENTS.md / CLAUDE.md）：住常驻规则。** 这是唯一 compact 后原样回来的地方。只放短的、耐用的、每个任务都要的规则和事实——"永远用中文回"、"提交前先跑测试"、"别动 /etc"。放多了反而坏事：文件一长，agent 反而更不遵守。Claude Code 的官方建议是每个文件 200 行以内。放不下的，写成 skill、按需加载。
+**指令文件（AGENTS.md / CLAUDE.md）：住常驻规则。** 这是唯一 compact 后原样回来的地方。只放短的、耐用的、每个任务都要的规则和事实——"永远用中文回"、"提交前先跑测试"、"别动 /etc"。放多了反而坏事：文件一长，agent 反而更不遵守。Claude Code 的官方建议[1]是每个文件 200 行以内。放不下的，写成 skill、按需加载。
 
-**长期记忆：住关于人的事实和偏好。** 你是谁、做什么、喜欢什么、讨厌什么——跨会话、得留着、还得能改。关键是"能改"：偏好变了，新的必须赢旧的。Zep 有个经典例子：用户爱 Adidas，鞋穿坏了换 Puma，问"该买什么鞋"，纯 RAG 会把"爱 Adidas"那条旧事实捞回来，因为它语义最像，完全不管偏好已经变了。所以记忆必须有作废机制：一条事实被纠正时，旧的要标记失效，不能只追加。
+**长期记忆：住关于人的事实和偏好。** 你是谁、做什么、喜欢什么、讨厌什么——跨会话、得留着、还得能改。关键是"能改"：偏好变了，新的必须赢旧的。Zep 有个经典例子[5]：用户爱 Adidas，鞋穿坏了换 Puma，问"该买什么鞋"，纯 RAG 会把"爱 Adidas"那条旧事实捞回来，因为它语义最像，完全不管偏好已经变了。所以记忆必须有作废机制：一条事实被纠正时，旧的要标记失效，不能只追加。
 
 **文档：住决定和理由。** "我们选 SQLite 是因为……"这种决定加理由，人和 agent 都要读，但不需要每回合都读。写进设计文档，指令文件里留一行指针就行。理由写进指令文件，是最常见的 bloat——agent 反而更不遵守。
 
@@ -44,13 +44,13 @@
 
 有两组数字值得记。
 
-第一组来自一篇 2026 年的预印本（Salle 等人，测的是 OpenCode 的 compact）：第一次 compact 就丢掉约三分之一的防作弊类规则，而且"怎么做"类指令被丢的概率，是"造什么"类规格的约 6 倍。丢掉的规则不会再回来——因为每份摘要都是照着上一份摘要写的。
+第一组来自一篇 2026 年的预印本[8]（未经同行评审、作者自行公开的论文），测的是 OpenCode 的 compact：第一次 compact 就丢掉约三分之一的防作弊类规则，而且"怎么做"类指令被丢的概率，是"造什么"类规格的约 6 倍。丢掉的规则不会再回来——因为每份摘要都是照着上一份摘要写的。
 
-第二组来自另一篇 2026 年的预印本（Liu 等人）：把长期规则从检索笔记里提出来，放到上下文顶部一个带标签的块里，规则执行率从 52.6% 升到 94.7%。这就是我那条语言规则该待的地方——不是记忆里的一条，而是文件顶部的一个块。
+第二组来自另一篇 2026 年的预印本[9]：把长期规则从检索笔记里提出来，放到上下文顶部一个带标签的块里，规则执行率从 52.6% 升到 94.7%。这就是我那条语言规则该待的地方——不是记忆里的一条，而是文件顶部的一个块。
 
 ## Memory 和 RAG 怎么分
 
-有个简单的五问（Supermemory 的）：
+有个简单的五问[6]：
 
 1. 答案对每个用户都一样吗？是 → RAG。
 2. 取决于这个用户以前说过/做过什么吗？是 → 记忆。
@@ -63,7 +63,7 @@
 ## 放错家的几种死法
 
 - **规则丢给 compact**：就是我这次踩的。只存在对话/记忆里的规则，compact 一来就只剩摘要里的改写，改写再丢就没了。
-- **记忆臃肿**：什么都往记忆里塞，或者指令文件写到几百行，最后 agent 反而什么都不遵守。Anthropic 的说法是 context rot：token 越多，准确回忆越差。
+- **记忆臃肿**：什么都往记忆里塞，或者指令文件写到几百行，最后 agent 反而什么都不遵守。Anthropic 的说法[1]是 context rot：token 越多，准确回忆越差。
 - **过期记忆中毒**：用户从 Python 3.10 升到 3.12，agent 还按 3.10 生成代码——记忆没错过，只是旧了，还带着自信。
 - **TODO 当记忆用**：决定和偏好塞进 TODO，勾掉就丢了。
 - **把指令当 enforcement**：文件里写"绝不做 X"，agent 照样可能做——指令是上下文，不是强制配置。非做不可的约束得用 hook、权限检查、代码去拦。
@@ -74,7 +74,7 @@ open-memex 是我的本地记忆层。这套分家规则落到它头上，是三
 
 **第一，记忆是抓取层，不是终点。** 记忆 → 文档 → 知识库是一条路：记忆里抓到的东西，提炼成文档，分享出去，变成知识库。open-memex 既是存的地方，也是通向文档和 RAG 的过渡点。但升级有门槛：只有能泛化、核实过、打算分享的才往上走；文档要链回它是从哪几条记忆来的；升级由人定，不是自动的。
 
-**第二，记忆要有准入清单。** Mem0 列了六条，拿来就能用：以后会不会再用到？多久过期？是用户说的还是模型猜的？敏不敏感？留多久？要不要活过这次会话？答不上来"以后哪次用得上"的，就别存。
+**第二，记忆要有准入清单。** Mem0 列了六条[4]，拿来就能用：以后会不会再用到？多久过期？是用户说的还是模型猜的？敏不敏感？留多久？要不要活过这次会话？答不上来"以后哪次用得上"的，就别存。
 
 **第三，导入要汇总，不要一条一存。** 从 Obsidian 导笔记进来的时候，不要一条笔记存一条记忆——每条记忆都很短，存一堆碎条，检索时十条差不多的把真正那条挤掉。应该按主题汇总成结构化的文件，导入时去重、解矛盾、过滤。导入本身就是一次"抓 → 理"。
 
@@ -91,4 +91,17 @@ open-memex 是我的本地记忆层。这套分家规则落到它头上，是三
 
 ---
 
-*来源：Anthropic《Effective context engineering for AI agents》《Effective harnesses for long-running agents》；OpenCode《Compaction》；Mem0《Types of AI Agent Memory》；Zep《Stop Using RAG for Agent Memory》；Supermemory《RAG vs agent memory》；Maximem《Agent Memory vs RAG》；Salle et al.《Benchmarks Are Surprisingly Compaction-Friendly》(arXiv:2610.31778，预印本)；Liu et al.《RAG in a Trenchcoat》(arXiv:2611.22179，预印本)；Palatekit《Skills or instruction files》。其中"七个家"的总表是按多家来源综合的，不是某一家原文。*
+**来源**
+
+1. Anthropic《Effective context engineering for AI agents》
+2. Anthropic《Effective harnesses for long-running agents》
+3. OpenCode《Compaction》
+4. Mem0《Types of AI Agent Memory》
+5. Zep《Stop Using RAG for Agent Memory》
+6. Supermemory《RAG vs agent memory》
+7. Maximem《Agent Memory vs RAG》
+8. Salle et al.《Benchmarks Are Surprisingly Compaction-Friendly》(arXiv:2610.31778)
+9. Liu et al.《RAG in a Trenchcoat》(arXiv:2611.22179)
+10. Palatekit《Skills or instruction files》
+
+其中"七个家"的总表是按多家来源综合的，不是某一家原文。
