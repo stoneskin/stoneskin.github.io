@@ -1,4 +1,4 @@
-# Where Things Go: How Memory, Instructions, and Docs Divide the Work
+# Don't Let Your AI Remember in the Wrong Place: How Memory, Instructions, and Docs Divide the Work
 
 [← Back to home](../index.md)
 
