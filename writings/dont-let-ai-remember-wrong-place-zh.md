@@ -4,9 +4,9 @@
 
 *2026-12-02 · [English Version](./dont-let-ai-remember-wrong-place-en.md)*
 
-前几天 OpenCode 干了一件让我哭笑不得的事。
+前几天 OpenCode 干了一件让我烦心的事。
 
-我让它回消息永远用中文，哪怕我写英文——因为我有时候打不了中文。这条规则存在它的记忆里。结果一个长会话跑下来，它中途自动 compact 了一下，回来就变了：我说英文它回英文，我说中文它回中文。我问它是不是忘了语言设定，它说，压缩的时候搞错了。
+我让它回消息永远用中文，即使我写英文——因为我有时候打不了中文。这条规则存在它的记忆里。结果一个长会话跑下来，它中途自动 compact 了一下，回来就变了：我说英文它回英文，我说中文它回中文。我问它是不是忘了语言设定，它回答说是压缩的时候搞错了。
 
 这不是它笨。这是 compact 的机制：旧对话被换成一份摘要，摘要是有损的。而指令文件（AGENTS.md）不一样，compact 之后 OpenCode 会从磁盘重读最新版，原样当作会话的基线。官方文档[3]自己写着："Compaction is lossy"——压缩是有损的。
 
@@ -22,7 +22,7 @@
 2. **谁读**——人读、agent 读，还是都读？人读的东西要写成人能读的样子。
 3. **会不会变**——新版本要不要赢旧版本？会变的东西得有作废机制，不然旧的永远阴魂不散。
 
-按这三件事，东西有七个家。
+按这三个标准，要存的东西可以有七个家。
 
 ## 七个家
 
@@ -42,11 +42,11 @@
 
 ## 几个数字
 
-有两组数字值得记。
+有两组数字值得注意。
 
-第一组来自一篇 2026 年的预印本[8]（未经同行评审、作者自行公开的论文），测的是 OpenCode 的 compact：第一次 compact 就丢掉约三分之一的防作弊类规则，而且"怎么做"类指令被丢的概率，是"造什么"类规格的约 6 倍。丢掉的规则不会再回来——因为每份摘要都是照着上一份摘要写的。
+第一组来自一篇 2026 年的 arXiv文章[8]（未经同行评审、作者自行公开的论文），测的是 OpenCode 的 compact：第一次 compact 就丢掉约三分之一的防作弊类规则，而且"怎么做"类指令被丢的概率，是"造什么"类规格的约 6 倍。丢掉的规则不会再回来——因为每份摘要都是照着上一份摘要写的。
 
-第二组来自另一篇 2026 年的预印本[9]：把长期规则从检索笔记里提出来，放到上下文顶部一个带标签的块里，规则执行率从 52.6% 升到 94.7%。这就是我那条语言规则该待的地方——不是记忆里的一条，而是文件顶部的一个块。
+第二组来自另一篇 2026 年的 arXiv文章[9]：把长期规则从检索笔记里提出来，放到上下文顶部一个带标签的块里，规则执行率从 52.6% 升到 94.7%。这就是我那条语言规则该待的地方——不是记忆里的一条，而是文件顶部的一个块。
 
 ## Memory 和 RAG 怎么分
 
@@ -93,15 +93,15 @@ open-memex 是我的本地记忆层。这套分家规则落到它头上，是三
 
 **来源**
 
-1. Anthropic《Effective context engineering for AI agents》
-2. Anthropic《Effective harnesses for long-running agents》
-3. OpenCode《Compaction》
-4. Mem0《Types of AI Agent Memory》
-5. Zep《Stop Using RAG for Agent Memory》
-6. Supermemory《RAG vs agent memory》
-7. Maximem《Agent Memory vs RAG》
-8. Salle et al.《Benchmarks Are Surprisingly Compaction-Friendly》(arXiv:2610.31778)
-9. Liu et al.《RAG in a Trenchcoat》(arXiv:2611.22179)
-10. Palatekit《Skills or instruction files》
+1. Anthropic《[Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)》
+2. Anthropic《[Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)》
+3. OpenCode《[Compaction](https://opencode.ai/docs/compaction)》
+4. Mem0《[Types of AI Agent Memory](https://mem0.ai/library/agent-memory/how-memory-shapes-us-a-deep-dive-into-the-types-of-memory)》
+5. Zep《[Stop Using RAG for Agent Memory](https://www.getzep.com/blog/stop-using-rag-for-agent-memory/)》
+6. Supermemory《[RAG vs agent memory](https://SuperMemory.ai/blog/rag-vs-agent-memory/)》
+7. Maximem《[Agent Memory vs RAG](https://www.maximem.ai/blog/agent-memory-vs-rag)》
+8. Salle et al.《[Benchmarks Are Surprisingly Compaction-Friendly](https://arxiv.org/abs/2610.31778)》(arXiv:2610.31778)
+9. Liu et al.《[RAG in a Trenchcoat](https://arxiv.org/abs/2611.22179)》(arXiv:2611.22179)
+10. Palatekit《[Skills or instruction files](https://palatekit.com/en/learn)》
 
 其中"七个家"的总表是按多家来源综合的，不是某一家原文。

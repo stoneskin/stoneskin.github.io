@@ -4,9 +4,9 @@
 
 *2026-12-02 · [中文版](./dont-let-ai-remember-wrong-place-zh.md)*
 
-OpenCode did something to me the other day that was funny and annoying in equal measure.
+OpenCode did something annoying to me the other day.
 
-I had told it to always reply in Chinese, even when I write in English — because sometimes I can't type Chinese. That rule lived in its memory. Then, in the middle of a long session, it auto-compacted, and when it came back everything had flipped: I wrote English, it replied in English; I wrote Chinese, it replied in Chinese. I asked if it had forgotten the language setting. It said it got it wrong during compression.
+I had told it to always reply in Chinese, even when I write in English — because sometimes I can't type Chinese. That rule lived in its memory. Then, in the middle of a long session, it auto-compacted, and when it came back everything had flipped: I wrote English, it replied in English; I wrote Chinese, it replied in Chinese. I asked if it had forgotten the language setting. It answered that it got it wrong during compression.
 
 That isn't the model being dumb. That's how compaction works: older conversation is replaced by a summary, and the summary is lossy. Instruction files (AGENTS.md) are different — after compaction, OpenCode re-reads the latest version from disk and makes it the session baseline, verbatim. The docs say it plainly [3]: "Compaction is lossy."
 
@@ -22,7 +22,7 @@ After looking around, the answer comes down to three questions:
 2. **Who reads it** — a human, the agent, or both? Things humans read need to be written for humans.
 3. **Does it change** — and must the new version beat the old one? Things that change need a way to expire. Otherwise the old version haunts you forever.
 
-By those three questions, there are seven homes.
+By these three criteria, the things to store can have seven homes.
 
 ## The seven homes
 
@@ -40,9 +40,9 @@ By those three questions, there are seven homes.
 
 **RAG: shared, slowly changing knowledge.** Policies, manuals, docs, code — the same copy for everyone, re-indexed when it changes. RAG is not memory: it doesn't know who you are, and it doesn't know which version is current.
 
-## Two numbers worth remembering
+## Two numbers worth noting
 
-Two sets of numbers from 2026 preprints — papers posted publicly before peer review — are worth keeping.
+Two sets of numbers from 2026 arXiv papers — papers posted publicly before peer review — are worth noting.
 
 The first is from Salle et al. [8], who measured OpenCode's compaction: the first compaction already drops about a third of a task's anti-cheating rules, and how-to instructions are dropped about six times more often than specifications of what to build. A dropped rule never comes back — each summary is written from the previous summary.
 
@@ -93,15 +93,15 @@ Put things where they belong, and the agent remembers when it should remember, f
 
 **Sources**
 
-1. Anthropic, "Effective context engineering for AI agents"
-2. Anthropic, "Effective harnesses for long-running agents"
-3. OpenCode, "Compaction"
-4. Mem0, "Types of AI Agent Memory"
-5. Zep, "Stop Using RAG for Agent Memory"
-6. Supermemory, "RAG vs agent memory"
-7. Maximem, "Agent Memory vs RAG"
-8. Salle et al., "Benchmarks Are Surprisingly Compaction-Friendly" (arXiv:2610.31778)
-9. Liu et al., "RAG in a Trenchcoat" (arXiv:2611.22179)
-10. Palatekit, "Skills or instruction files"
+1. Anthropic, "[Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)"
+2. Anthropic, "[Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)"
+3. OpenCode, "[Compaction](https://opencode.ai/docs/compaction)"
+4. Mem0, "[Types of AI Agent Memory](https://mem0.ai/library/agent-memory/how-memory-shapes-us-a-deep-dive-into-the-types-of-memory)"
+5. Zep, "[Stop Using RAG for Agent Memory](https://www.getzep.com/blog/stop-using-rag-for-agent-memory/)"
+6. Supermemory, "[RAG vs agent memory](https://SuperMemory.ai/blog/rag-vs-agent-memory/)"
+7. Maximem, "[Agent Memory vs RAG](https://www.maximem.ai/blog/agent-memory-vs-rag)"
+8. Salle et al., "[Benchmarks Are Surprisingly Compaction-Friendly](https://arxiv.org/abs/2610.31778)" (arXiv:2610.31778)
+9. Liu et al., "[RAG in a Trenchcoat](https://arxiv.org/abs/2611.22179)" (arXiv:2611.22179)
+10. Palatekit, "[Skills or instruction files](https://palatekit.com/en/learn)"
 
 The combined "seven homes" table is synthesized from multiple sources, not quoted from any single one.
