@@ -28,6 +28,8 @@
 
 ### 七步流程（对照原图）
 
+中文图解：[大模型如何工作：七步流程图](how-llms-work-diagram.html)（中文主标、英文术语对照，含 Transformer 放大图与可交互的解码实验；与原图同一步骤、同一组示例数字）。
+
 1. **Text Input**：用户原始文本（prompt、问题、指令，对话上下文也可包含在内）。
 2. **Tokenization**：拆成模型可读的 Token（词 / 子词 / 标点），每个 Token 映成一个数字 ID。原图示例："What are the benefits of regular exercise?" → Token IDs 1025 389 279 4526 315 762 612（示例数字，非真实分词结果）。
 3. **Token Embeddings**：Token ID 转成稠密数值向量，编码语义含义，加位置信息（d_model 维上下文表示）。
