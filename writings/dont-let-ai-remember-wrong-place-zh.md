@@ -102,6 +102,6 @@ open-memex 是我的本地记忆层。这套分家规则落到它头上，是三
 7. Maximem《[Agent Memory vs RAG](https://www.maximem.ai/blog/agent-memory-vs-rag)》
 8. Salle et al.《[Benchmarks Are Surprisingly Compaction-Friendly](https://arxiv.org/abs/2610.31778)》(arXiv:2610.31778)
 9. Liu et al.《[RAG in a Trenchcoat](https://arxiv.org/abs/2611.22179)》(arXiv:2611.22179)
-10. Palatekit《[Skills or instruction files](https://palatekit.com/en/learn)》
+10. Palatekit《[Skills or instruction files](https://palatekit.com/en/learn/skills-vs-instructions)》
 
 其中"七个家"的总表是按多家来源综合的，不是某一家原文。

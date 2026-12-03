@@ -102,6 +102,6 @@ Put things where they belong, and the agent remembers when it should remember, f
 7. Maximem, "[Agent Memory vs RAG](https://www.maximem.ai/blog/agent-memory-vs-rag)"
 8. Salle et al., "[Benchmarks Are Surprisingly Compaction-Friendly](https://arxiv.org/abs/2610.31778)" (arXiv:2610.31778)
 9. Liu et al., "[RAG in a Trenchcoat](https://arxiv.org/abs/2611.22179)" (arXiv:2611.22179)
-10. Palatekit, "[Skills or instruction files](https://palatekit.com/en/learn)"
+10. Palatekit, "[Skills or instruction files](https://palatekit.com/en/learn/skills-vs-instructions)"
 
 The combined "seven homes" table is synthesized from multiple sources, not quoted from any single one.
