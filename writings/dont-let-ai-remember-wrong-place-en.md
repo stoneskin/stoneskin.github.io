@@ -12,7 +12,7 @@ That isn't the model being dumb. That's how compaction works: older conversation
 
 So the question isn't "how did it forget." It's "why did I put that rule in the wrong place."
 
-## Where things go depends on three questions
+## Where things go: three questions to ask
 
 That incident made me think seriously about a question: what actually belongs in memory? Rules, preferences, facts, decisions, task status — where does each live? In an instruction file, long-term memory, documentation, a spec, a TODO list, a database, or RAG?
 
