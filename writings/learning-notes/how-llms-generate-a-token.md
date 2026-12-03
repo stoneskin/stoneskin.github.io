@@ -2,9 +2,9 @@
 
 [← 返回目录](index.html)
 
-> 原文导读见 [Ethan 恩宇《理解大模型如何生成一个 Token》导读](../ai-learning/ethan-how-llms-generate-tokens-guide.html)；本篇是按导读材料重写的学习笔记（不复述原文）。
+> 原文导读见 [《理解大模型如何生成一个 Token》导读](../ai-learning/ethan-how-llms-generate-tokens-guide.html)；本篇是按导读材料重写的学习笔记（不复述原文）。
 
-> 原图：Jithin V Raj《How LLMs Work? (Only for Reference & Research)》七步流程图——[原图链接](https://pbs.twimg.com/media/HX_JJGra0AAkJUC?format=jpg&name=large)，原帖：https://x.com/jithinvraj/status/2125638717771751883 。本文的出发材料是 Ethan 恩宇的长文《理解大模型如何生成一个 Token》（https://x.com/UPing123zzz/status/2125810811088273806），但不复述它：下面是从原理出发重写的一篇，图是那张图，话是我自己的。
+> 原图：Jithin V Raj《How LLMs Work? (Only for Reference & Research)》七步流程图——[原图链接](https://pbs.twimg.com/media/HX_JJGra0AAkJUC?format=jpg&name=large)，原帖：https://x.com/jithinvraj/status/2125638717771751883 。本文的出发材料是《理解大模型如何生成一个 Token》一文（https://x.com/UPing123zzz/status/2125810811088273806），但不复述它：下面是从原理出发重写的一篇，图是那张图，话是我自己的。
 
 ## 开场：你问一句，回答是怎么"长"出来的
 
@@ -154,7 +154,7 @@ KV Cache（键值缓存）是省 Decode 这笔账的办法：把已经算过的 
 2. **为什么长跑 agent 特别吃资源**：agent 每调一次工具，返回结果就进上下文，上下文只增不减；跑得越久，Prefill 越重、KV 越大、每步越慢。工具调用频繁的 agent，成本结构和"问一句答一句"的聊天完全不同。
 3. **省成本的三招各省的是哪笔账**：Prompt Caching（提示词缓存）省的是重复 Prefill——同样的系统提示词、同一批文档，不用每轮重算；Context Compaction（上下文压缩）省的是 KV Cache 和每步扫描——把旧对话摘要掉，上下文瘦下来；Context Offloading（上下文卸载）是把不常用的上下文挪出显存、需要时再取回，省的是显存占用。名字不同，省的账不同。
 
-对照你手上的东西：thinktank 的 panel 跑一次，是多个模型各跑一遍 Prefill + Decode，成本账要按这个算；DMT 的本地小模型跑在 5070 Ti（16GB 显存）上，KV Cache 占多少显存，直接决定能挂多长的上下文。
+对照手上的项目：thinktank 的 panel 跑一次，是多个模型各跑一遍 Prefill + Decode，成本账要按这个算；DMT 的本地小模型跑在 5070 Ti（16GB 显存）上，KV Cache 占多少显存，直接决定能挂多长的上下文。
 
 ---
 
@@ -187,7 +187,7 @@ KV Cache（键值缓存）是省 Decode 这笔账的办法：把已经算过的 
 
 ## 六、学完自测：六个概念，你能讲出来吗
 
-按你的验收标准：讲不明白 = 没学明白。每个概念一句话，能对着别人讲出来才算过关：
+按验收标准：讲不明白 = 没学明白。每个概念一句话，能对着别人讲出来才算过关：
 
 1. **Tokenization（分词）**：文本怎么切成 Token，Token ID 是什么？——"切法是子词算法，因模型而异；ID 只是编号，含义在下一步。"
 2. **Embedding（词嵌入）**：向量里的"意思"从哪来？——"意思相近的词在向量空间里离得近；位置信息是另外加进去的。"
@@ -243,7 +243,7 @@ KV Cache（键值缓存）是省 Decode 这笔账的办法：把已经算过的 
 
 ## 来源
 
-- Ethan 恩宇《理解大模型如何生成一个 Token》，X 长文，2026-11-26：https://x.com/UPing123zzz/status/2125810811088273806
+- 《理解大模型如何生成一个 Token》，X 长文，2026-11-26：https://x.com/UPing123zzz/status/2125810811088273806
 - Jithin V Raj《How LLMs Work? (Only for Reference & Research)》，七步流程图原帖：https://x.com/jithinvraj/status/2125638717771751883 ——[原图直链](https://pbs.twimg.com/media/HX_JJGra0AAkJUC?format=jpg&name=large)
 - Salle et al.《Benchmarks Are Surprisingly Compaction-Friendly》(arXiv:2610.31778)：https://arxiv.org/abs/2610.31778
 - Liu et al.《RAG in a Trenchcoat》(arXiv:2611.22179)：https://arxiv.org/abs/2611.22179
