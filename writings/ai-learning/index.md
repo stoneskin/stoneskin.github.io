@@ -41,7 +41,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 18 | — | [Fine Tuning: A Deep Dive](https://newsletter.systemdesign.one/p/llm-fine-tuning-guide-with-lora-and-qlora) | Fine Tuning Deep Dive：领域数据微调提准确率；什么时候该微调 vs RAG/prompt 就够 | ★☆☆☆☆ |
 | 19 | — | [21 Reinforcement Learning (RL) Concepts Explained Simply](https://newsletter.systemdesign.one/p/what-is-reinforcement-learning) | 21 个强化学习概念：agent 在环境里行动、靠 reward 调策略；RLHF 就是 RL 的一种应用 | ★☆☆☆☆ |
 
-## 三、论文 / 长文详解（23）
+## 三、论文 / 长文详解（40）
 
 | 编号 | 本地总结 | 原文 | 说明 | 推荐度 |
 |---|---|---|---|---|
@@ -87,6 +87,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 77 | [meow-memory-subsystem-guide.md](./meow-memory-subsystem-guide.html) | [X 长文](https://x.com/meow2149/status/2126748351265968611) | meow《Agent 长期记忆系统九部分设计》导读：准入、分层、双路径写入、主动检索、后台整合、时序与遗忘、隔离与治理、程序性记忆、存储架构；与 open-memex 高度重合，九点借鉴已记进 open-memex §18 Phase 5 | ★★★★☆ |
 | 78 | [embeddings-explained-guide.md](./embeddings-explained-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/erHVvyUb) | Ayesha Shafique《Embeddings Explained in 30 seconds》导读：8 点速查表 + 治理 3 点（向量可还原、语言选型、模型选型定栈）；原图细读已记，图文件未存进本站 | ★★★☆☆ |
 | 79 | [langgraph-mcp-architecture-guide.md](./langgraph-mcp-architecture-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/eQdQwpF2) | Zarnappa Earnoor《LangGraph + MCP》导读：五层生产架构，LangGraph 管编排、MCP 管连接，两者互补；原图细读已记，图文件未存进本站 | ★★★☆☆ |
+| 80 | [sim-memory-guide.md](./sim-memory-guide.html) | [arXiv 论文](https://arxiv.org/abs/2611.18856) | Google《Self-Improvement Memory Enables Continual Recursive Self-Improvement》导读：CRSI + SIM，harness 优化从旧 harness 继续、权重冻结；coding 十组 +2.36 分（p=0.003）；只记 root cause 输给完整 SIM | ★★★★☆ |
 
 ## 四、方法论文档（17，X 帖提炼）
 
