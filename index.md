@@ -2,7 +2,7 @@
 
 **AI Solutions Architect | Tech Lead | AWS Cloud Specialist**
 
-Seasoned software architect and tech leader with **20+ years** of experience in .NET web development, system architecture, and cloud solutions. Currently **Expert Software Engineer (Tech Lead, Tiger Team)** at iPipeline (a Roper Technologies company), leading the migration of Ping Identity services from on-prem to AWS. Creator of [open-memex](./open-memex/), a local-first memory layer for AI coding agents.
+Seasoned software architect and tech leader with **20+ years** of experience in .NET web development, system architecture, and cloud solutions. Currently **Expert Software Engineer (Tech Lead)** at iPipeline (a Roper Technologies company), leading AI platform work and still owning Ping identity services after leading their migration from on-prem to AWS (delivered Nov 2026). Creator of [open-memex](./open-memex/), a local-first memory layer for AI coding agents.
 
 📧 stoneskin@gmail.com · 💻 [GitHub](https://github.com/stoneskin){:target="_blank"} · 🔗 [LinkedIn](https://www.linkedin.com/in/stoneskin/){:target="_blank"} · 📄 [Resume](./wsun/resume_c.md){:target="_blank"} ([PDF](./wsun/resume_c.pdf){:target="_blank"})
 
@@ -10,7 +10,7 @@ Seasoned software architect and tech leader with **20+ years** of experience in 
 
 ## Current Focus
 
-- **Tiger Team – Ping Identity AWS Migration (iPipeline, 2025–2026):** technical lead for lifting PingAccess, PingFederate, PingDirectory and PingDelegatedAdmin into a dedicated AWS account — CloudFormation IaC, GitHub Actions CI/CD with OIDC (no long-lived keys), blue/green zero-downtime cut-over, 500-concurrent-user load-test harness.
+- **AI platform & identity (iPipeline):** Tech Lead for AI platform work; still owns Ping identity services after leading their AWS migration (delivered Nov 2026) — PingAccess, PingFederate, PingDirectory and PingDelegatedAdmin lifted into a dedicated AWS account with CloudFormation IaC, GitHub Actions CI/CD with OIDC (no long-lived keys), blue/green zero-downtime cut-over, 500-concurrent-user load-test harness.
 - **open-memex:** open-source, local-first memory layer for AI coding agents — Markdown as source of truth, SQLite FTS5 search, MCP server + CLI + editor integrations. Published on npm. ([project page](./open-memex/) · [repo](https://github.com/stoneskin/open-memex){:target="_blank"})
 - **iPipeline's Ping/OAuth identity expert** — go-to resource for PingFederate, PingAccess, PingDirectory and enterprise SSO (SAML/OAuth) integrations.
 
