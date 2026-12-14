@@ -3,7 +3,7 @@
 [← 返回首页](../../index.html)
 
 
-*整理：2026-12-12 · 共 89 份（基础 19 + 专题 70）*
+*整理：2026-12-14 · 共 96 份（基础 19 + 专题 77）*
 *文件名链到本地总结，原文链到出处；下表 98 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 78 行；清单 79 份里 77 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 78 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
 
 
@@ -13,7 +13,7 @@
 
 | 编号 | 本地总结 | 原文 | 说明 | 推荐度 |
 |---|---|---|---|---|
-| — | [ai-learning-resources.md](./ai-learning-resources.html) | —（自建清单） | **总清单**：共 89 份（基础 19 + 专题 58），分级标注，专题按 7 组归类；与私仓清单同步。 | — |
+| — | [ai-learning-resources.md](./ai-learning-resources.html) | —（自建清单） | **总清单**：共 96 份（基础 19 + 专题 77），分级标注，专题按 7 组归类；与私仓清单同步。 | — |
 
 ## 二、基础十九篇（19）
 
@@ -111,7 +111,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 52 | [cost-optimization-strategies-guide.md](./cost-optimization-strategies-guide.html) | [X 原帖](https://x.com/alexxubyte/status/2117302471156781430) | ByteByteGo《Top 6 Cost Optimization Strategies in AI Systems》导读：AI 系统成本优化六策——提示词缓存、模型路由、批量接口、语义缓存、精简上下文、用小模型；原图 GIF 已重绘为矢量图 | ★★★☆☆ |
 | 53 | [xiaohui-verification-skill-summary.md](./xiaohui-verification-skill-summary.html) | [X 原帖](https://x.com/xiaohuiyuan/status/2118496773706797338) | 晓辉博士《Skill 自迭代能力改造指南》导读：先验证再迭代——黄金样例 + 脚本检查 + 反馈日志，skill 自迭代的操作手册；与 yetone Agent Loop 咬合 | ★★★★☆ |
 
-## 五、工程原则与习惯（4）
+## 五、工程原则与习惯（5）
 
 | 编号 | 本地总结 | 原文 | 说明 | 推荐度 |
 |---|---|---|---|---|
@@ -119,6 +119,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | — | [ai-habits-as-institution-design.md](./ai-habits-as-institution-design.html) | —（小沐整理） | 把 AI 使用习惯做成可迁移的制度（含"白盒生产，黑盒交付"） | ★★★☆☆ |
 | — | [agent-skill-writing-checklist-zh.md](./agent-skill-writing-checklist-zh.html) | mattpocock/skills（writing-for-agents） | 给 Agent 写文档的检查清单（译自原文） | ★★★☆☆ |
 | — | [agents-md-portable-v03.md](./agents-md-portable-v03.html) | —（自建） | AGENTS.md 便携版 v0.3（最新；v0.2 为冻结快照） | ★★★☆☆ |
+| — | [agent-mechanisms-glossary-zh.md](./agent-mechanisms-glossary-zh.html) / [en](./agent-mechanisms-glossary-en.html) | [大神王 X 帖](https://x.com/dashen_wang/status/2132111683413815587) | Agent 机制词表：24 个命名机制 + harness 三义，每条对上自己的规矩或系统（中英双语） | ★★★☆☆ |
 
 ## 六、阅读筛选（1）
 
