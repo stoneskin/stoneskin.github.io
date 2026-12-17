@@ -328,3 +328,27 @@ Google 把"agent 该怎么用 Google 产品"写成 200 多个按需加载的 SKI
 
 - 这份导读只核对了仓库 README 的清单与安装命令，没有逐个读 219 个 skill 的 SKILL.md——重点 skill 的内容以各自原文为准。库外 last30days 一则核对过其 README（2026-11-28），未读其 SKILL.md 与 pipeline 代码。库外 Petar 一则核对过帖子正文与原图（2026-11-28，每库 star 数已核，合计约 1.12M），10 个仓库链接未逐个验证。
 - star 数、skill 数都是 2026-11-28 的快照，仓库仍在快速长，别把本页的数字当现状引用。
+
+## 讲回印证（2026-12-16）
+
+读完导读后免讲回，以下三问为印证稿：原理、实现、trade-off 各一问，答完对照自查。
+
+### 1. Skill、system prompt、MCP 工具三者分工的边界在哪？
+
+System prompt 是常驻身份和规矩，每轮都在、改它影响全局；MCP 工具是能力接口（能调什么 API、读什么数据），不带方法论；Skill 是方法论包（流程、判断标准、模板），按需加载。边界一句话：常驻规矩进 prompt，外部能力进 MCP，做事方法进 skill。
+
+Skill 为什么独立成单元：方法论会演进、要版本化、要跨项目复用。塞进 system prompt 就变成每个项目一份副本，改一处漏三处；独立成 SKILL.md 才能一份货架、多处安装、统一更新。
+
+### 2. 按需加载具体怎么实现，代价是什么？
+
+实现是三级渐进披露：name + description 常驻上下文当触发器（每个 skill 几十个 token），agent 判断相关才读 SKILL.md 正文，正文里引用的脚本与参考文件用到才读。所以几百个 skill 能共存，前提是 description 写得像触发器而不是简介。
+
+代价三个：**误触发**（description 写太宽，不该用时用了）、**漏触发**（写太窄，或用 `disable-model-invocation` 把 skill 从模型可见列表里藏起来——漏触发的极端版，模型根本想不起它）、**description 本身占 context**（量大时靠 Skill Finder 做发现、靠挑选制安装控制常驻量）。
+
+中间解是模型可见 + confirm-before-running：可见保证模型想得起，运行前先跟用户确认防跑错；用户已明确点名要求运行时，视为已确认。防误触发靠确认环节，不靠隐藏。
+
+### 3. 官方库 + Skill Registry 对个人 skill 货架意味着什么？
+
+红利大于牵制。格式标准化让同一批 skill 能装进多个宿主（Copilot、Claude Code、OpenCode）不用为每家改格式，这是最实在的收益。被牵着走的风险主要在治理层：Registry、Eval 这套是大厂定义的玩法，个人货架用 index.json 注册表 + lock 文件 + 钉 commit，就是轻量版的同一思路，不必跟全套。
+
+真正的护城河不在格式，在内容：格式人人可用，自己踩坑踩出来的方法论（追问、评审、交接这类流程）才是官方库里没有的东西。
