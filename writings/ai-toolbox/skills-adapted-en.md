@@ -2,11 +2,57 @@
 
 [← Home](../../index.md)
 
-*2026-11-29 · [中文版](./skills-adapted.md)*
+*2026-11-29 · Updated 2026-12-18 · [中文版](./skills-adapted.md)*
 
-These are adapted versions of the popular skills marked "want to absorb" on my [AI Skills](./skills-en.md) page. My rule is **borrow, don't install verbatim — absorb and rewrite for self-maintenance**: each one was rewritten against its upstream, keeping only what fits; what changed is recorded in the comment at the top of each file. 13 skills plus one AGENTS.md, all hosted under this page, ready to install.
+These are adapted versions of the popular skills marked "want to absorb" on my [AI Skills](./skills-en.md) page. My rule is **borrow, don't install verbatim — absorb and rewrite for self-maintenance**: each one was rewritten against its upstream, keeping only what fits; what changed is recorded in the comment at the top of each file.
 
-## One-line install
+Since 2026-12-16 the maintained versions live on the public shelf [stoneskin/agents-skills](https://github.com/stoneskin/agents-skills): 15 skills, published while they evolve, with fixes and lessons landing there. The 13 copies hosted under this page are the 2026-11-29 snapshot; dune-init and grokbot-governance exist only here, the other 11 keep evolving on the shelf, and the shelf adds easy-helix, jira, todo and github-issues, which this page does not host. Install current versions from the shelf; use this page's one-line installer for the snapshot.
+
+## 1. The agents-skills shelf (maintained)
+
+Each skill on the shelf is a folder with a `SKILL.md`; only its name and description sit in context, and the body loads when the description matches the task. Pick the ones you need, skip the rest. Heavy-process skills are not hidden from the model — a skill the model cannot see is a skill it never remembers — mis-triggering is prevented by confirm-before-running at the top of the skill body; explicitly asking to run it counts as confirmed.
+
+Two install routes, both working on Windows, macOS and Linux:
+
+```bash
+npx skills add stoneskin/agents-skills
+```
+
+Or the Python installer (stdlib only, Python 3.9+; in Windows PowerShell use `curl.exe` — plain `curl` there is an `Invoke-WebRequest` alias and rejects `-O`):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/stoneskin/agents-skills/main/install.py -o install.py
+python3 install.py                    # default: Copilot + Claude Code + OpenCode hosts
+python install.py --skill easy-helix  # one skill; repeat --skill to pick several
+```
+
+The installer shows the shelf's latest commit, the skill list and every destination first, and installs only after you confirm; `--pin SHA` pins a commit, `--dry-run` only shows the plan. Full per-OS commands are in the shelf [README](https://github.com/stoneskin/agents-skills#install).
+
+| Skill | What it does | Origin |
+|---|---|---|
+| [easy-helix](https://github.com/stoneskin/agents-skills/blob/main/skills/easy-helix/SKILL.md) | Ticket-to-plan workflow for large, structural changes: the agent reads the ticket and code first, the human confirms conclusions, answers only truly missing questions, and checks the plan | Original |
+| [jira](https://github.com/stoneskin/agents-skills/blob/main/skills/jira/SKILL.md) | Read, comment on, transition and create Jira issues through the public REST API via bundled scripts; credentials from environment variables or a per-user file, so the token stays out of the agent context | Original |
+| [github-issues](https://github.com/stoneskin/agents-skills/blob/main/skills/github-issues/SKILL.md) | The same tracker role for GitHub: read, comment, close or reopen, and create issues | Original |
+| [todo](https://github.com/stoneskin/agents-skills/blob/main/skills/todo/SKILL.md) | Two-layer TODO.md files (global and per-repo) as the single source of what is next | Original |
+| [skill-discovery-first](https://github.com/stoneskin/agents-skills/blob/main/skills/skill-discovery-first/SKILL.md) | When no installed skill fits, search the installed catalog and the wider ecosystem and adapt an existing skill before building from scratch | Original |
+| [doc-probe](https://github.com/stoneskin/agents-skills/blob/main/skills/doc-probe/SKILL.md) | Probe understanding or requirements in frontier rounds of questions, each carrying the agent's recommended answer, until principle / implementation / trade-offs are all clear | Adapted from mattpocock/skills |
+| [handoff](https://github.com/stoneskin/agents-skills/blob/main/skills/handoff/SKILL.md) | Compact the current session into a handoff document a fresh agent can pick up: state with evidence, decisions, open questions, next step, skills to load next | Adapted from mattpocock/skills |
+| [verification-before-completion](https://github.com/stoneskin/agents-skills/blob/main/skills/verification-before-completion/SKILL.md) | No completion claims without fresh verification evidence: identify the proving command, run it, read the full output, then claim | Adapted from obra/superpowers |
+| [deep-research](https://github.com/stoneskin/agents-skills/blob/main/skills/deep-research/SKILL.md) | Multi-source web research with a source ledger: every claim cites a source that was actually opened and read | Adapted |
+| [improve-codebase-architecture](https://github.com/stoneskin/agents-skills/blob/main/skills/improve-codebase-architecture/SKILL.md) | Survey a codebase for deepening opportunities and present a visual report; investigation only, no code changes | Adapted from mattpocock/skills |
+| [ponytail](https://github.com/stoneskin/agents-skills/blob/main/skills/ponytail/SKILL.md) | Lazy senior dev mode: the smallest change that fully solves the task, explained in one readable pass | Adapted |
+| [ponytail-review](https://github.com/stoneskin/agents-skills/blob/main/skills/ponytail-review/SKILL.md) | Quality review of a change: logic, safety, load, tests, speed, and whether every line is necessary | Adapted |
+| [ponytail-debt](https://github.com/stoneskin/agents-skills/blob/main/skills/ponytail-debt/SKILL.md) | List every `shortcut:` comment as a debt ledger with ceiling and upgrade trigger | Adapted |
+| [requesting-code-review](https://github.com/stoneskin/agents-skills/blob/main/skills/requesting-code-review/SKILL.md) | Dispatch a fresh-context reviewer subagent before merging; the verdict is advice, never an order | Adapted from obra/superpowers |
+| [test-driven-development](https://github.com/stoneskin/agents-skills/blob/main/skills/test-driven-development/SKILL.md) | Test first, watch it fail, then write the code; existing code is set aside, not deleted | Adapted from obra/superpowers |
+
+### What easy-helix is
+
+I gave up on the grill step of our team SDLC harness — answering question after question whose answers were obvious destroyed the feel of programming with AI. easy-helix inverts it: **the agent does the homework, the human grades it**. The agent reads the ticket, the repo and the context itself and presents conclusions with sources; the human appears at two gates only. Gate 1 confirms the conclusions and answers only what cannot be derived (options-first, with a recommendation — no open-ended interrogation). Gate 2 checks the plan: decisions, assumptions, impact, requirement coverage, three self-attacking Challenges, and the Options deliberately left out. No approved plan, no code. Then implement, verify (a self-check report where every claim carries evidence), watch CI after the PR, and a retrospective that writes lessons back into the skill — and changing the skill itself must first pass a frozen exam set, proving the change made it better rather than worse. Large structural changes only; small work is done directly. The tracker is swappable: jira and github-issues are two adapters for the same role.
+
+It is a continuing project, published while it evolves, with real-ticket trials in progress. It depends on no private repo and installs on any PC.
+
+## 2. This page's snapshot (2026-11-29), one-line install
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/stoneskin/stoneskin.github.io/master/writings/ai-toolbox/adapted-skills/install.sh | bash
@@ -22,7 +68,7 @@ bash install.sh --dir <path>
 
 Prefer not to pipe curl into bash? Install manually: clone this site's repo (`https://github.com/stoneskin/stoneskin.github.io`) and copy the skill directories under `writings/ai-toolbox/adapted-skills/` into your skills directory — or download each skill's `SKILL.md` and its reference files individually.
 
-## 1. Adapted Skills
+## 3. Adapted Skills (snapshot)
 
 | Skill | What it does | Upstream | What changed |
 |---|---|---|---|
@@ -40,7 +86,7 @@ Prefer not to pipe curl into bash? Install manually: clone this site's repo (`ht
 | [test-driven-development](./adapted-skills/test-driven-development/SKILL.md) | Test-driven: failing test first, then implementation — a test you never watched fail proves nothing | [obra/superpowers](https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md) @22f0b46 (`skills/test-driven-development`) | Iron Law softened (write the test and watch it fail; set code aside instead of deleting it); test commands are the repo's own; multi-task implementation section added |
 | [verification-before-completion](./adapted-skills/verification-before-completion/SKILL.md) | Before saying "done", verify: exit codes, full output, fresh queries for remote state — evidence next to the claim | [obra/superpowers](https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md) @22f0b46 (`skills/verification-before-completion`) | Core rules unchanged; "On your machine" section added (how to read exit codes and output) |
 
-## 2. AGENTS.md: Agent Operating Principles
+## 4. AGENTS.md: Agent Operating Principles
 
 [AGENTS.md](./adapted-skills/AGENTS.md) is the operating manual I wrote for my own agents (harness v0.4 principles): think before coding, simplest first, surgical edits, done means verified online, claims carry evidence, and more. Reproduced verbatim, hosted for reference; the install script places it at the top level of the skills directory.
 

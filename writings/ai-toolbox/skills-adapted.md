@@ -2,11 +2,57 @@
 
 [← 返回首页](../../index.md)
 
-*2026-11-29 · [English Version](./skills-adapted-en.md)*
+*2026-11-29 · 更新 2026-12-18 · [English Version](./skills-adapted-en.md)*
 
-这是 [AI Skills](./skills.md) 里“想吸收”的那批热门 skill 的改编版：按我的规矩——**参考不直装，吸收重写自维护**——对照上游重写过，只留合身的部分，改了什么写在每个文件顶部的注释里。13 个 skill + 一份 AGENTS.md，全都托管在本页下面，装上就能用。
+这是 [AI Skills](./skills.md) 里“想吸收”的那批热门 skill 的改编版：按我的规矩——**参考不直装，吸收重写自维护**——对照上游重写过，只留合身的部分，改了什么写在每个文件顶部的注释里。
 
-## 一键安装
+2026-12-16 起，维护版搬到了公开货架 [stoneskin/agents-skills](https://github.com/stoneskin/agents-skills)：15 个 skill，边演进边发布，修正和经验都落到货架版。本页下面托管的 13 份是 2026-11-29 的快照，其中 dune-init 与 grokbot-governance 只在本页，其余 11 个在货架上继续维护；货架另有本站没有的 easy-helix、jira、todo、github-issues。装新的去货架，装快照用本页的一键安装。
+
+## 一、agents-skills 货架（维护版）
+
+货架上的每个 skill 是一个带 `SKILL.md` 的目录，平时只有名字和 description 占上下文，任务对上才加载正文。挑需要的装，不需要的跳过。重流程 skill 不藏起来（模型看得见才想得起），靠正文开头的 confirm-before-running 防误触发；点名要求运行即视为已确认。
+
+安装两条路，Windows / macOS / Linux 都通：
+
+```bash
+npx skills add stoneskin/agents-skills
+```
+
+或者 Python 安装器（纯标准库，Python 3.9+；Windows PowerShell 里要用 `curl.exe`，裸 `curl` 是 `Invoke-WebRequest` 别名、不认 `-O`）：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/stoneskin/agents-skills/main/install.py -o install.py
+python3 install.py                  # 默认装 Copilot + Claude Code + OpenCode 三个宿主
+python install.py --skill easy-helix  # 只装一个；--skill 可重复
+```
+
+安装器先显示货架最新 commit、skill 清单和每个落点，确认后才装；`--pin SHA` 钉版本，`--dry-run` 只看计划。各 OS 的完整命令见货架 [README](https://github.com/stoneskin/agents-skills#install)。
+
+| Skill | 是干什么的 | 来源 |
+|---|---|---|
+| [easy-helix](https://github.com/stoneskin/agents-skills/blob/main/skills/easy-helix/SKILL.md) | 大型结构性改动的 ticket-to-plan 工作流：AI 先读 ticket 和代码做作业，人只确认结论、答真正缺失的问题、核对 plan | 自研 |
+| [jira](https://github.com/stoneskin/agents-skills/blob/main/skills/jira/SKILL.md) | 经公开 REST API 读 Jira issue、加评论、流转状态、建单；自带 scripts，凭证走环境变量或 per-user 文件，token 不进 agent context | 自研 |
+| [github-issues](https://github.com/stoneskin/agents-skills/blob/main/skills/github-issues/SKILL.md) | 同一 tracker 角色的 GitHub 版：读、评论、关/重开、建 issue | 自研 |
+| [todo](https://github.com/stoneskin/agents-skills/blob/main/skills/todo/SKILL.md) | 两层 TODO.md（全局 + 每仓）作"下一步做什么"的单一真源 | 自研 |
+| [skill-discovery-first](https://github.com/stoneskin/agents-skills/blob/main/skills/skill-discovery-first/SKILL.md) | 新任务先查有没有现成 skill：先查已装的，再到生态里找能改的，实在没有才从零写 | 自研 |
+| [doc-probe](https://github.com/stoneskin/agents-skills/blob/main/skills/doc-probe/SKILL.md) | 追问到底：学习验收与需求澄清两处自动激发，每题附推荐理解，问到原理/实现/trade-off 三层讲清为止 | 改编自 mattpocock/skills |
+| [handoff](https://github.com/stoneskin/agents-skills/blob/main/skills/handoff/SKILL.md) | 把当前进度整理成新会话能直接接手的交接文档：状态带证据、已定决定、未决问题、下一步该用的 skill | 改编自 mattpocock/skills |
+| [verification-before-completion](https://github.com/stoneskin/agents-skills/blob/main/skills/verification-before-completion/SKILL.md) | 说"做完了"之前先验货：定证明命令、真跑、读全文输出，断言旁边写证据 | 改编自 obra/superpowers |
+| [deep-research](https://github.com/stoneskin/agents-skills/blob/main/skills/deep-research/SKILL.md) | 多源网络研究带来源台账：每条结论引真正打开读过的来源 | 改编 |
+| [improve-codebase-architecture](https://github.com/stoneskin/agents-skills/blob/main/skills/improve-codebase-architecture/SKILL.md) | 给代码库做架构体检，找出值得加深的模块，出可视化报告；只调查，不改代码 | 改编自 mattpocock/skills |
+| [ponytail](https://github.com/stoneskin/agents-skills/blob/main/skills/ponytail/SKILL.md) | 像最懒的资深工程师一样思考：能不加的抽象就不加，改动最小、一次读懂 | 改编 |
+| [ponytail-review](https://github.com/stoneskin/agents-skills/blob/main/skills/ponytail-review/SKILL.md) | 按 ponytail 的标准审一段改动：先核实再报告，只说有证据的 | 改编 |
+| [ponytail-debt](https://github.com/stoneskin/agents-skills/blob/main/skills/ponytail-debt/SKILL.md) | 把代码里所有 `shortcut:` 注释收成一张技术债清单，带上限和升级触发条件 | 改编 |
+| [requesting-code-review](https://github.com/stoneskin/agents-skills/blob/main/skills/requesting-code-review/SKILL.md) | 派一个全新上下文的评审子 agent，在合 PR 之前先审一遍；结论是建议，不是裁决 | 改编自 obra/superpowers |
+| [test-driven-development](https://github.com/stoneskin/agents-skills/blob/main/skills/test-driven-development/SKILL.md) | 测试驱动：先写失败测试再实现；旧代码先放一边，不删 | 改编自 obra/superpowers |
+
+### easy-helix 是什么
+
+我放弃了团队 SDLC harness 的 grill 环节——它让我一题题回答显然有正确答案的问题，破坏了 AI 编程的感受。easy-helix 反过来：**AI 做作业，人做批改**。agent 自己读 ticket、仓库和上下文，给出带来源的结论；人只在两个 Gate 出现：Gate 1 确认结论、答真正推不出来的问题（options-first，给选项加推荐，不开放式追问），Gate 2 核对 plan（决定、假设、影响面、FR 覆盖，外加三条自攻的 Challenges 和没选的 Options）。plan 没批，不写代码。之后 implement、verify（自查报告，断言带证据）、PR 后看 CI、最后 retrospective 把教训写回 skill——改 skill 本身要先过冻结考题集，证明改完真的变好而不是变差。只管大型结构性改动，小活直接做。tracker 可换：jira 和 github-issues 是同一角色的两个 adapter。
+
+它是持续演进的项目，边演进边发布，真实 ticket 试跑进行中；不装任何私有仓依赖，任何 PC 都能装。
+
+## 二、本页快照（2026-11-29）一键安装
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/stoneskin/stoneskin.github.io/master/writings/ai-toolbox/adapted-skills/install.sh | bash
@@ -22,7 +68,7 @@ bash install.sh --dir <路径>
 
 不想 `curl | bash`，手动装也行：clone 本站仓库（`https://github.com/stoneskin/stoneskin.github.io`），把 `writings/ai-toolbox/adapted-skills/` 下的 skill 目录拷到你的 skills 目录；或者逐个下载每个 skill 的 `SKILL.md` 与同目录的参考文件。
 
-## 一、改编版 Skills
+## 三、改编版 Skills（快照）
 
 | Skill | 是干什么的 | 上游来源 | 改了什么 |
 |---|---|---|---|
@@ -40,7 +86,7 @@ bash install.sh --dir <路径>
 | [test-driven-development](./adapted-skills/test-driven-development/SKILL.md) | 测试驱动：先写失败测试再实现，没见过它失败的测试什么也证明不了 | [obra/superpowers](https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md) @22f0b46（`skills/test-driven-development`） | 铁律用缓和版（先写测试看它失败，不删代码重来）；测试命令用仓库自己的；加多任务实现一节 |
 | [verification-before-completion](./adapted-skills/verification-before-completion/SKILL.md) | 说“做完了”之前先验货：退出码、输出全文、远端状态现查，断言旁边写证据 | [obra/superpowers](https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md) @22f0b46（`skills/verification-before-completion`） | 核心规则原样；加“On your machine”一节（退出码与输出的读法） |
 
-## 二、AGENTS.md：Agent 操作原则
+## 四、AGENTS.md：Agent 操作原则
 
 [AGENTS.md](./adapted-skills/AGENTS.md) 是我给自己的 agent 写的操作手册（harness v0.4 原则集）：先想再写、简单优先、手术刀修改、做完等于在线验证通过、断言带证据，等等。原文照录，仅作托管；一键安装脚本会把它装到 skills 目录顶层当参考文件。
 
