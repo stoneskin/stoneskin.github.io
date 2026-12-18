@@ -2,21 +2,21 @@
 
 [← Home](../../index.md)
 
-*2026-11-15 · [中文版](./skills.md)*
+*2026-11-15 · Updated 2026-12-18 · [中文版](./skills.md)*
 
 Agent Skills are capability packs for AI: a prompt + scripts + reference docs, loaded on demand, costing no context when unused. Only skills I actually use, have seriously evaluated, or that are popular enough to be worth knowing. **Usage and rating are scored separately**: usage is how much I actually use a skill; rating is my recommendation — for skills I haven't used, the rating is based on reputation and public material, not hands-on testing. ★★★★★ highly recommended, ★★★★☆ worth using/trying, ★★★☆☆ worth a look, ★★☆☆☆ evaluated, not adopted. At most 5 full entries per category; overflow goes in an "Others" line with names only. Tools are on the other page: [AI Toolbox](./index-en.md).
 
-Adapted versions have their own page: [Adapted AI Skills](./skills-adapted-en.md) — the popular skills marked "want to absorb" above, rewritten against their upstreams, 13 skills plus AGENTS.md, with a one-line installer.
+Adapted versions have their own page: [Adapted AI Skills](./skills-adapted-en.md) — the popular skills marked "want to absorb" above, rewritten against their upstreams. Since 2026-12-16 the maintained versions live on the public shelf [stoneskin/agents-skills](https://github.com/stoneskin/agents-skills) (15 skills, including the homegrown easy-helix, jira, todo and github-issues); the 13 copies on this site are the 2026-11-29 snapshot.
 
 ## 1. Skills I Use
 
 | Skill | Usage | Rating | Comment |
 |---|---|---|---|
 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | Regular use | ★★★★★ | Diagram skill: 45 diagram types, self-contained HTML + inline SVG, zero external dependencies; drew the Pi architecture diagrams (static + animated loop versions); deletion is the highest-quality move — every node earns its place. |
-| [thinktank writing](https://github.com/stoneskin/muse-thinktank) | Regular use | ★★★★☆ | thinktank seed skill: structures bilingual writing context (LinkedIn articles, docs), triggered by 写作/write/article; where essay and tech-article writing context comes from. |
-| [thinktank stock-analysis](https://github.com/stoneskin/muse-thinktank) | Regular use | ★★★★☆ | thinktank seed skill: pulls technicals via tt/stock_context.py into shared context before the jury reviews; the execution layer of "data before draft". |
-| [thinktank code-review](https://github.com/stoneskin/muse-thinktank) | Regular use | ★★★★☆ | thinktank seed skill: the standing pre-review step, its output feeds shared context for the jury. |
-| local-questioning | Regular use | ★★★★☆ | Homegrown questioning method (local version of grill-me): auto-triggers for learning check-ins and for clarifying requirements before building — learning until principle/implementation/trade-offs are all clear, requirements until there is nothing left to guess, so review does not surface a wrong build; never uses the word "grill". |
+| [easy-helix](https://github.com/stoneskin/agents-skills/blob/main/skills/easy-helix/SKILL.md) | Regular use · in trials | ★★★★★ | Homegrown ticket-to-plan workflow replacing the team harness grill: the agent reads the ticket and code first, the human only confirms conclusions at Gate 1 and checks the plan at Gate 2, options-first with no open-ended interrogation; changing the skill itself must pass a frozen exam set. A continuing project, real-ticket trials in progress. |
+| [agents-skills](https://github.com/stoneskin/agents-skills) | Regular use | ★★★★★ | My public skill shelf: 15 skills published while they evolve, installable on any PC via install.py or npx; heavy-process skills stay visible to the model, guarded by confirm-before-running. |
+| [thinktank seed skills](https://github.com/stoneskin/muse-thinktank) | Regular use | ★★★★☆ | Three thinktank seed skills: writing (bilingual writing context), stock-analysis (technicals into shared context before the jury), code-review (the standing pre-review step); all output feeds shared context. |
+| [doc-probe](https://github.com/stoneskin/agents-skills/blob/main/skills/doc-probe/SKILL.md) | Regular use | ★★★★☆ | Homegrown questioning method (formerly local-questioning): auto-triggers for learning check-ins and for clarifying requirements before building, each question carrying a recommended answer — learning until principle/implementation/trade-offs are all clear, requirements until there is nothing left to guess, so review does not surface a wrong build; never uses the word "grill". |
 
 ## 2. Popular Skills: Discovery, Questioning & Handoff
 
