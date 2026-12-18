@@ -10,8 +10,9 @@ Seasoned software architect and tech leader with **20+ years** of experience in 
 
 ## Current Focus
 
-- **AI platform & identity (iPipeline):** Tech Lead for AI platform work; still owns Ping identity services after leading their AWS migration (delivered Nov 2026) — PingAccess, PingFederate, PingDirectory and PingDelegatedAdmin lifted into a dedicated AWS account with CloudFormation IaC, GitHub Actions CI/CD with OIDC (no long-lived keys), blue/green zero-downtime cut-over, 500-concurrent-user load-test harness.
+- **AI platform & identity (iPipeline):** Tech Lead for AI platform work; still owns Ping identity services after leading their AWS migration (delivered Nov 2026) — PingAccess, PingFederate, PingDirectory and PingDelegatedAdmin lifted into a dedicated AWS account with CloudFormation IaC, GitHub Actions CI/CD with OIDC (no long-lived keys), blue/green zero-downtime cut-over, 500-concurrent-user load-test harness. Current project: PingPilot, an AI agent that triages identity service-desk requests with a human correcting in the loop (design/POC stage).
 - **open-memex:** open-source, local-first memory layer for AI coding agents — Markdown as source of truth, SQLite FTS5 search, MCP server + CLI + editor integrations. Published on npm. ([project page](./open-memex/) · [repo](https://github.com/stoneskin/open-memex){:target="_blank"})
+- **easy-helix & agents-skills:** a lightweight ticket-to-plan workflow for coding agents — the agent does the homework, the human grades at two gates, options-first instead of interrogation — plus a public shelf of 15 on-demand agent skills, published while they evolve. ([shelf](https://github.com/stoneskin/agents-skills){:target="_blank"} · [write-up](./writings/ai-toolbox/skills-adapted-en.md))
 - **iPipeline's Ping/OAuth identity expert** — go-to resource for PingFederate, PingAccess, PingDirectory and enterprise SSO (SAML/OAuth) integrations.
 
 ## Tech Stack
@@ -30,6 +31,8 @@ Seasoned software architect and tech leader with **20+ years** of experience in 
 |---------|-------------|
 | [open-memex](./open-memex/) | Local-first memory layer for AI coding agents (MCP server + CLI, published on npm) |
 | [muse-thinktank](https://github.com/stoneskin/muse-thinktank){:target="_blank"} | Multi-model deliberation orchestrator — one question to N models in parallel, dual judges cross-validate, synth merges into a verdict (zero dependencies, Apache-2.0) |
+| [agents-skills](https://github.com/stoneskin/agents-skills){:target="_blank"} | Public shelf of 15 on-demand agent skills (adapted + homegrown), published while they evolve; install on any PC via install.py or npx |
+| [easy-helix](https://github.com/stoneskin/agents-skills/blob/main/skills/easy-helix/SKILL.md){:target="_blank"} | Ticket-to-plan workflow for coding agents: agent does the homework, human grades at two gates, options-first; changing the skill itself must pass a frozen exam set |
 | [python-minecraft](https://github.com/stoneskin/python-minecraft){:target="_blank"} | Learn Python through Minecraft — tutorials & code samples (★41) |
 | [mcpi-e](https://github.com/stoneskin/mcpi-e){:target="_blank"} | Python API for Minecraft: Pi Edition / RaspberryJuicy plugin (★15) |
 | [ChineseCharactersRecognitionApp](https://github.com/MlcccCodingClass/ChineseCharactersRecognitionApp){:target="_blank"} | Chinese character recognition web app, donated to Main Line Chinese Culture Center; mentored student contributors |
