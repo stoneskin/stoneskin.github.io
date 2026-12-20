@@ -106,3 +106,18 @@ RAG、GraphRAG、短期状态、长期记忆。工具：Azure AI Search 或 Qdra
 - 工具选型是 Azure 重的（APIM、AKS、Azure AI Search、Azure DevOps），和 Stone 的栈（AWS 为主）不一样；收的是分层本身，不是照搬工具。
 - 附图已细读并嵌入精读层：手绘 9 层图与正文一致，Trust Layer、kill switch、eval 门禁、agent 身份都在图里；255 条评论未读，评论区可能有补充和反驳，没核。
 - 作者没给任何"这套架构跑了多大流量"的证据——分层的合理性靠常识支撑，不靠实测背书。
+
+### Stone 的批注（2026-12-19 讲回）
+
+和原文/导读不同或补强的地方：
+
+1. **定位**：这相当于围绕 model 的 harness，但是企业服务层的东西——模型只是 9 块之一，需要其他 8 个 box 一起工作。
+2. **Channels**：入口可以有多个（API、web UI、event），最好收成一个统一 trigger。
+3. **AI Gateway**：集中管模型调用——谁能调、调多少、花多少钱、走哪个模型，缓存和路由也在这里。
+4. **模型层**：不是选一个最好的模型大家一起用，而是按不同要求调用合适的模型；编排层安排多模型/主模型/子模型的启动与结束，不是一个模型从头跑到尾。
+5. **Tools 与 MCP 非绝对**：MCP 的目的是让工具能被所有模型调用、作统一接口；专用系统的工具（如 PingPilot 的 action runner）可以选择 MCP，也可以不用——定义成外部工具还是内部工具到时再决定，不是绝对的事情。
+6. **Knowledge 与 memory 分开看**：knowledge 从 RAG 来，PingPilot 可以把以前做过的 tickets 作 knowledge base 套用，会很快；memory 更短，一般就一个任务，shared memory 帮不同 agent 拿到需要的上下文。
+7. **异步骨干是必须的**：长任务不可能让一个 HTTP 调用等 10 分钟，必须 event-driven + worker，而不是一个 request 干等。
+8. **信任层横切全构架**：每次输入输出 guardrail 验证；模型出错如何处理——转人工或 fallback 换模型；kill switch 停掉出错的 agent；每个动作都有 log / eval trace；每个 agent 有自己的身份，哪个 agent 做了什么都必须有记录。
+9. **CI/CD 的数据量前提**：门禁 + 小部分 deployment 验证结果更好还是更坏、不好自动 rollback，前提是必须有验证好坏的标准，而且数据量要大才能做到；小数据估计还是得人来判好坏。
+10. **用法**：至少可以用来对照自己设计的 AI 都有哪些、哪些步骤需要还是不需要——做一个对照表很好用。
