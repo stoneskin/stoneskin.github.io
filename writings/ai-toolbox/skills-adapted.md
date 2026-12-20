@@ -30,7 +30,7 @@ python install.py --skill easy-helix  # 只装一个；--skill 可重复
 
 | Skill | 是干什么的 | 来源 |
 |---|---|---|
-| [easy-helix](https://github.com/stoneskin/agents-skills/blob/main/skills/easy-helix/SKILL.md) | 大型结构性改动的 ticket-to-plan 工作流：AI 先读 ticket 和代码做作业，人只确认结论、答真正缺失的问题、核对 plan | 自研 |
+| [easy-helix](https://github.com/stoneskin/agents-skills/blob/main/skills/easy-helix/SKILL.md) | agentic SDLC loop：ticket 到 merge 的 PR 一个循环（gather、confirm、spec、plan、implement、verify、CI、复盘）；agent 做作业，人做决定：启动、两个 Gate 批改、批准 merge、最后验收；只对大型结构性改动启用 | 自研 |
 | [jira](https://github.com/stoneskin/agents-skills/blob/main/skills/jira/SKILL.md) | 经公开 REST API 读 Jira issue、加评论、流转状态、建单；自带 scripts，凭证走环境变量或 per-user 文件，token 不进 agent context | 自研 |
 | [github-issues](https://github.com/stoneskin/agents-skills/blob/main/skills/github-issues/SKILL.md) | 同一 tracker 角色的 GitHub 版：读、评论、关/重开、建 issue | 自研 |
 | [todo](https://github.com/stoneskin/agents-skills/blob/main/skills/todo/SKILL.md) | 两层 TODO.md（全局 + 每仓）作"下一步做什么"的单一真源 | 自研 |
@@ -48,7 +48,7 @@ python install.py --skill easy-helix  # 只装一个；--skill 可重复
 
 ### easy-helix 是什么
 
-我放弃了团队 SDLC harness 的 grill 环节——它让我一题题回答显然有正确答案的问题，破坏了 AI 编程的感受。easy-helix 反过来：**AI 做作业，人做批改**。agent 自己读 ticket、仓库和上下文，给出带来源的结论；人只在两个 Gate 出现：Gate 1 确认结论、答真正推不出来的问题（options-first，给选项加推荐，不开放式追问），Gate 2 核对 plan（决定、假设、影响面、FR 覆盖，外加三条自攻的 Challenges 和没选的 Options）。plan 没批，不写代码。之后 implement、verify（自查报告，断言带证据）、PR 后看 CI、最后 retrospective 把教训写回 skill——改 skill 本身要先过冻结考题集，证明改完真的变好而不是变差。只管大型结构性改动，小活直接做。tracker 可换：jira 和 github-issues 是同一角色的两个 adapter。
+我放弃了团队 SDLC harness 的 grill 环节——它让我一题题回答显然有正确答案的问题，破坏了 AI 编程的感受。easy-helix 反过来：**AI 做作业，人做批改**。agent 自己读 ticket、仓库和上下文，给出带来源的结论；人做决定：启动、批准 merge、最后验收或打回，中途只在两个 Gate 批改：Gate 1 确认结论、答真正推不出来的问题（options-first，给选项加推荐，不开放式追问），Gate 2 核对 plan（决定、假设、影响面、FR 覆盖，外加三条自攻的 Challenges 和没选的 Options）。plan 没批，不写代码。之后 implement、verify（自查报告，断言带证据）、PR 后看 CI、最后 retrospective 把教训写回 skill——改 skill 本身要先过冻结考题集，证明改完真的变好而不是变差。只管大型结构性改动，小活直接做。tracker 可换：jira 和 github-issues 是同一角色的两个 adapter。
 
 它是持续演进的项目，边演进边发布，真实 ticket 试跑进行中；不装任何私有仓依赖，任何 PC 都能装。
 

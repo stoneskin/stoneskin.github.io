@@ -13,7 +13,7 @@ Agent Skills 是给 AI 用的能力包：一段提示词 + 脚本 + 参考文档
 | Skill | 使用强度 | 评价 | 点评 |
 |---|---|---|---|
 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | 常用 | ★★★★★ | 画图 skill：45 种图型，自包含 HTML + 内联 SVG，零外部依赖；Pi 架构图（静态 + 动态 loop 版）就是它画的；删繁是最高质量的动作，每个节点都要配得上位置。 |
-| [easy-helix](https://github.com/stoneskin/agents-skills/blob/main/skills/easy-helix/SKILL.md) | 常用 · 试跑中 | ★★★★★ | 自研 ticket-to-plan 工作流，替代团队 harness 的 grill：AI 先读 ticket 和代码做作业，人只在 Gate 1 确认结论、Gate 2 核对 plan，options-first 不开放式追问；改 skill 本身先过冻结考题集。持续演进项目，真实 ticket 试跑进行中。 |
+| [easy-helix](https://github.com/stoneskin/agents-skills/blob/main/skills/easy-helix/SKILL.md) | 常用 · 试跑中 | ★★★★★ | 自研 agentic SDLC loop，替代团队 harness 的 grill：ticket 到 merge 的 PR 一个循环，agent 做作业，人做决定（启动、两个 Gate 批改、批准 merge、最后验收），options-first 不开放式追问；改 skill 本身先过冻结考题集。持续演进项目，真实 ticket 试跑进行中。 |
 | [agents-skills](https://github.com/stoneskin/agents-skills) | 常用 | ★★★★★ | 我的公开 skill 货架：15 个 skill 边演进边发布，install.py / npx 任意 PC 安装；重流程 skill 不藏、靠 confirm-before-running 防误触发。 |
 | [thinktank seed skills](https://github.com/stoneskin/muse-thinktank) | 常用 | ★★★★☆ | thinktank 种子 skill 三件：writing（双语写作上下文）、stock-analysis（先拉技术面数据再喂评审团）、code-review（评审固定前置）；输出都进共享 context。 |
 | [doc-probe](https://github.com/stoneskin/agents-skills/blob/main/skills/doc-probe/SKILL.md) | 常用 | ★★★★☆ | 自研追问方法（原名 local-questioning）：学习验收与需求澄清两处自动激发，每题附推荐理解——学习问到原理/实现/trade-off 三层讲清为止，动手前把需求问清，免得 review 才发现做错；不用 "grill" 这个词。 |
