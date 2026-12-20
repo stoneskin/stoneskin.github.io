@@ -6,7 +6,7 @@
 
 These are adapted versions of the popular skills marked "want to absorb" on my [AI Skills](./skills-en.md) page. My rule is **borrow, don't install verbatim — absorb and rewrite for self-maintenance**: each one was rewritten against its upstream, keeping only what fits; what changed is recorded in the comment at the top of each file.
 
-Since 2026-12-16 the maintained versions live on the public shelf [stoneskin/agents-skills](https://github.com/stoneskin/agents-skills): 15 skills, published while they evolve, with fixes and lessons landing there. The 13 copies hosted under this page are the 2026-11-29 snapshot; dune-init and grokbot-governance exist only here, the other 11 keep evolving on the shelf, and the shelf adds easy-helix, jira, todo and github-issues, which this page does not host. Install current versions from the shelf; use this page's one-line installer for the snapshot.
+Since 2026-12-16 the maintained versions live on the public shelf [stoneskin/agents-skills](https://github.com/stoneskin/agents-skills) ([rendered docs](https://stoneskin.github.io/agents-skills/)): 15 skills, published while they evolve, with fixes and lessons landing there. The 13 copies hosted under this page are the 2026-11-29 snapshot; dune-init and grokbot-governance exist only here, the other 11 keep evolving on the shelf, and the shelf adds easy-helix, jira, todo and github-issues, which this page does not host. Install current versions from the shelf; use this page's one-line installer for the snapshot.
 
 ## 1. The agents-skills shelf (maintained)
 

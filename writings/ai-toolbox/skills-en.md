@@ -6,7 +6,7 @@
 
 Agent Skills are capability packs for AI: a prompt + scripts + reference docs, loaded on demand, costing no context when unused. Only skills I actually use, have seriously evaluated, or that are popular enough to be worth knowing. **Usage and rating are scored separately**: usage is how much I actually use a skill; rating is my recommendation — for skills I haven't used, the rating is based on reputation and public material, not hands-on testing. ★★★★★ highly recommended, ★★★★☆ worth using/trying, ★★★☆☆ worth a look, ★★☆☆☆ evaluated, not adopted. At most 5 full entries per category; overflow goes in an "Others" line with names only. Tools are on the other page: [AI Toolbox](./index-en.md).
 
-Adapted versions have their own page: [Adapted AI Skills](./skills-adapted-en.md) — the popular skills marked "want to absorb" above, rewritten against their upstreams. Since 2026-12-16 the maintained versions live on the public shelf [stoneskin/agents-skills](https://github.com/stoneskin/agents-skills) (15 skills, including the homegrown easy-helix, jira, todo and github-issues); the 13 copies on this site are the 2026-11-29 snapshot.
+Adapted versions have their own page: [Adapted AI Skills](./skills-adapted-en.md) — the popular skills marked "want to absorb" above, rewritten against their upstreams. Since 2026-12-16 the maintained versions live on the public shelf [stoneskin/agents-skills](https://github.com/stoneskin/agents-skills) ([rendered docs](https://stoneskin.github.io/agents-skills/), 15 skills, including the homegrown easy-helix, jira, todo and github-issues); the 13 copies on this site are the 2026-11-29 snapshot.
 
 ## 1. Skills I Use
 

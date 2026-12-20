@@ -6,7 +6,7 @@
 
 这是 [AI Skills](./skills.md) 里“想吸收”的那批热门 skill 的改编版：按我的规矩——**参考不直装，吸收重写自维护**——对照上游重写过，只留合身的部分，改了什么写在每个文件顶部的注释里。
 
-2026-12-16 起，维护版搬到了公开货架 [stoneskin/agents-skills](https://github.com/stoneskin/agents-skills)：15 个 skill，边演进边发布，修正和经验都落到货架版。本页下面托管的 13 份是 2026-11-29 的快照，其中 dune-init 与 grokbot-governance 只在本页，其余 11 个在货架上继续维护；货架另有本站没有的 easy-helix、jira、todo、github-issues。装新的去货架，装快照用本页的一键安装。
+2026-12-16 起，维护版搬到了公开货架 [stoneskin/agents-skills](https://github.com/stoneskin/agents-skills)（[在线文档](https://stoneskin.github.io/agents-skills/)）：15 个 skill，边演进边发布，修正和经验都落到货架版。本页下面托管的 13 份是 2026-11-29 的快照，其中 dune-init 与 grokbot-governance 只在本页，其余 11 个在货架上继续维护；货架另有本站没有的 easy-helix、jira、todo、github-issues。装新的去货架，装快照用本页的一键安装。
 
 ## 一、agents-skills 货架（维护版）
 
