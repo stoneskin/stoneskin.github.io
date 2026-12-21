@@ -1,8 +1,8 @@
 # Mr. Sun
 
-**Tech Lead | Software Architect | AWS Cloud Specialist**
+**Tech Lead · Software Architect · AWS Cloud Specialist**
 
-stoneskin@gmail.com | [linkedin.com/in/stoneskin](https://www.linkedin.com/in/stoneskin/) | [github.com/stoneskin](https://github.com/stoneskin/)
+stoneskin@gmail.com · [linkedin.com/in/stoneskin](https://www.linkedin.com/in/stoneskin/) · [github.com/stoneskin](https://github.com/stoneskin/)
 
 ---
 
