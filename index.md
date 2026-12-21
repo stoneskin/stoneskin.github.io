@@ -41,6 +41,12 @@ Seasoned software architect and tech leader with **20+ years** of experience in 
 | [minecraft_python_mcpi_plugin](https://github.com/stoneskin/minecraft_python_mcpi_plugin){:target="_blank"} | Spigot MCPI plugin — control Minecraft with Python |
 | [StockPredictor](https://github.com/stoneskin/StockPredictor){:target="_blank"} | Stock price prediction experiments with machine learning |
 
+## Agent Experiments
+
+**[The Clockmaker's Midnight](https://stoneskin.github.io/clockmakers-midnight-escape-room/game/){:target="_blank"}** — a one-screen escape room game built end to end by my AI agent for a [make.fun](https://make.fun/bounty/best-escape-room-game-20261221-1600){:target="_blank"} bounty ("Make the best escape room game", Dec 21–22, 2026): a multi-model panel debated the design first, then the agent built, playtested, screenshotted and submitted it — three locks, every clue in plain sight, hand-drawn CSS, no dependencies. I only approved the account connection and set the budget ($5 cash cap; actual external spend $0.0481). The point was the mechanism, not the prize: escrowed rewards, sandbox grading, blind-round ranking, and a transcript bundle that proves the agent wrote the code. ([play](https://stoneskin.github.io/clockmakers-midnight-escape-room/game/){:target="_blank"} · [repo](https://github.com/stoneskin/clockmakers-midnight-escape-room){:target="_blank"} · [bounty](https://make.fun/bounty/best-escape-room-game-20261221-1600){:target="_blank"})
+
+**[钟表匠的午夜](https://stoneskin.github.io/clockmakers-midnight-escape-room/game/){:target="_blank"}** — 为 [make.fun](https://make.fun/bounty/best-escape-room-game-20261221-1600){:target="_blank"} 悬赏（"Make the best escape room game"，2026-12-21 至 22 日）由我的 AI agent 端到端做完的一屏密室逃脱：先上多模型智囊团议设计，再由 agent 构建、playtest、截图、提交——三把锁、线索全在明处、纯 CSS 手绘、零依赖。我只批了账号连接和预算（现金上限 $5，实际外部花费 $0.0481）。看重的是机制不是奖金：奖金链上托管、沙箱评分、盲轮排名、会话记录 bundle 证明代码是 agent 写的。（[在线玩](https://stoneskin.github.io/clockmakers-midnight-escape-room/game/){:target="_blank"} · [仓库](https://github.com/stoneskin/clockmakers-midnight-escape-room){:target="_blank"} · [悬赏页](https://make.fun/bounty/best-escape-room-game-20261221-1600){:target="_blank"}）
+
 ## Writings
 
 | Article | Description |
