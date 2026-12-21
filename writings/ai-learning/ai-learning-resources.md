@@ -131,7 +131,7 @@
 - **Anthropic《Building effective agents》**【对照正文】（第 99 份，Stone 2026-12-17 批入） — Anthropic 地基文，清单此前缺：workflow（预定代码路径）vs 自主 agent 循环的分界，路由、并行、编排器-工人、评估器-优化器等模式。PingPilot 的 Analyzer 只读 / Action Runner 确定性切分、#95 只读探索与写流水线分开，都是这篇框架的落地。文集 #98 重点单收；导读与摘要学习时补。 [原文](https://www.anthropic.com/research/building-effective-agents)
 - **Anthropic《Code execution with MCP》**【对照正文】（第 100 份，Stone 2026-12-17 批入） — 让 agent 写代码调用 MCP 工具而非逐个 tool call，整理帖数字 token 消耗 15 万降到 2 千（降 98.7%）。open-memex 是 MCP server、工具面会长大，这篇是工具面膨胀时的标准解法。文集 #98 重点单收；数字为整理帖转述，学习时核原文。导读与摘要学习时补。 [原文](https://www.anthropic.com/research/code-execution-with-mcp)
 - **Anthropic《Scaling Managed Agents》**【对照正文】（第 101 份，Stone 2026-12-17 批入） — 把「大脑」（harness）与「手」（容器/执行环境）解耦的托管 agent 架构。harness-landing 底座选型与 PingPilot 部署形态的官方对照。文集 #98 重点单收；导读与摘要学习时补。 [原文](https://www.anthropic.com/research/managed-agents)
-- **Anthropic《Demystifying evals for AI agents》**【对照正文】（第 102 份，Stone 2026-12-17 批入） — agent 评测拆解：代码评分、LLM 裁判、多轮轨迹校准。evals 是深度押注三处之一，与 #62 Who Verifies the Verifier、thinktank 评测、Pi 条目 eval 体系互补。文集 #98 重点单收；导读与摘要学习时补。 [原文](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+- **Anthropic《Demystifying evals for AI agents》**【对照正文】（第 102 份，Stone 2026-12-17 批入） — agent 评测拆解：代码评分、LLM 裁判、多轮轨迹校准。evals 是深度押注三处之一，与 #62 Who Verifies the Verifier、thinktank 评测、Pi 条目 eval 体系互补。文集 #98 重点单收；清单补充：akshay_pachaar《Agent eval techniques I'd learn if I were to ship agents to production》（2026-12-19，Stone 2026-12-21 定并入本条）15 项速查——1 Error Analysis、2 Golden Datasets、3 Code-Based Graders、4 LLM-as-a-Judge、5 Rubric-Based Grading、6 Judge Calibration（对人工标注）、7 Outcome Verification（终态检查）、8 Trajectory Evals、9 Tool-Call Accuracy、10 pass@k vs pass^k、11 User Simulation（多轮）、12 Agent-as-a-Judge、13 Capability vs Regression Evals、14 Prompt Injection Red-Teaming、15 Online Evals（生产 trace）。核心一条：agent 永不自评——自评带同一盲区、LLM 裁判偏爱自家生成；裁判换模型、fresh context、只看任务+rubric+最终结果。学本条时对着 15 项勾。保留：清单为本条大纲的复述、无新方法，文末引作者 opik（Comet 开源 eval 平台）自修复 harness 文章带推广。 [原帖](https://x.com/akshay_pachaar/status/2134273676266844426) 导读与摘要学习时补。 [原文](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
 
 ### 框架与平台
 
@@ -243,6 +243,7 @@ Stone 是动手型学习者，这 19 篇全是文章、没有动手项。建议�
 ---
 
 ## 变更记录
+- **2026-12-21**：站内清单同步私仓——agent eval 15 项清单并入第 102 份作速查补充，不单占号。清单仍 103 份。
 - **2026-12-21**：站内清单同步私仓——Ratel《2027 年，如何成为一名合格的 FDE》并入第 87 份作中文对照补充，不单占号。清单仍 103 份。
 - **2026-12-21**：站内清单同步私仓——《Loop Engineering》信息图并入第 89 份作图例补充，不单占号。清单仍 103 份。
 - **2026-12-21**：站内清单同步私仓——《10 Modern AI System Design Projects》并入第 72 份作 system design 题型清单补充，不单占号。清单仍 103 份。
