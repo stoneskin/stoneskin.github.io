@@ -34,6 +34,8 @@
 - **异构协作（Heterogeneous Collaboration）** — 聪明的、便宜的、跑得快的模型混在一起，各干各的。对应：thinktank 多模型分工（cheap 档 panel + judge）、opencode-fuse。
 - **图谱的图谱（Graph of Graphs）** — 让知识图谱参与管理自身的开发和迭代。对应：暂无直接对应；graphify 是确定性图层，未做到自管理。
 
+- **循环待办（Loop Backlog）** — 把 agent loop 从代码变成数据：当前 instruction（in progress）与已完成清单（done，带结果）存在 backlog 里，每条走 Start→Run→Finish，Start 与 Run 之间的间隙供人批准改写、别的 agent 接管、进程重启恢复。对应：easy-helix Gate（批准间隙）、生产 agent 审批分级、断点反馈、handoff 交接；代价是一致性义务——同时一条 in progress、started 未 finished 的恢复、多方写同一 loop 的协调。出处：Mijuraaa《Loop Backlog – Design Patterns for AI Agents》2026-12-20 https://x.com/Mijuraaa/status/2134754860369076294 （原名 Loop Breakpoint，相关 pattern：HITL、Loop Handoff）。
+
 ## 组织与治理
 
 - **组织即代码（Organization as Code）** — 把岗位、职责、权限和协作关系写成可执行的代码。对应：AGENTS.md 规矩集 + easy-helix kit（rules/skills 可安装）。
@@ -48,4 +50,5 @@
 
 ## 变更记录
 
+- **2026-12-21**：加「循环待办（Loop Backlog）」一条（Mijuraaa 2026-12-20 pattern 文章），归能力与协作组。
 - **2026-12-14**：建页上站，首批 24 条（大神王 2026-12-13 X 帖）+ 概念分法 Harness 三义一条（7K船长 2026-12-14 X 帖）。按迭代与评测 / 可靠性与容错 / 能力与协作 / 组织与治理四组排，每条对上我自己的规矩或系统，无对应者标明。
