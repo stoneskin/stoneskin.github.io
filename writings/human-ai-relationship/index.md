@@ -76,6 +76,7 @@
 - 25. [Agent memory 的六阶段框架：先问为什么需要记忆（2026-10-16）](./25-a-six-stage-framework-for-agent-memory-ask-why-memory-is.md)
 - 26. [Vibe Coding 的四个习惯：模型是公共品，harness 是护城河（2026-10-16）](./26-four-habits-of-vibe-coding-models-are-commodities-harness.md)
 - 27. [原则越短，模型越要聪明：pstack 的"工程原则"压缩（2026-10-16）](./27-the-shorter-the-principle-the-smarter-the-model-must-be.md)
+- 37. [会写代码，离赚钱还差一整条链（2026-12-21）](./37-knowing-how-to-code-is-a-whole-chain-away-from-making-money.md)
 
 ---
 
