@@ -34,6 +34,8 @@ A reference page for named mechanisms: terms circulating in agent engineering, e
 - **Heterogeneous Collaboration** — Smart, cheap, and fast models mixed together, each doing what it is good at. Counterpart: thinktank's multi-model division of labor (cheap panel plus judge), opencode-fuse.
 - **Graph of Graphs** — Let a knowledge graph participate in managing its own development and iteration. Counterpart: none yet; graphify is a deterministic graph layer, not self-managing.
 
+- **Loop Backlog** — Turn the agent loop from code into data: the current instruction (in progress) and the finished ones (done, with results) live in a backlog; each moves Start → Run → Finish, and the gap between Start and Run is where a person approves or edits, another agent takes over, or a restarted process resumes. Counterpart: easy-helix Gates (the approval gap), production-agent approval tiers, breakpoint feedback, handoff. The cost is a consistency obligation: one instruction in progress at a time, recovery for started-but-never-finished instructions, and coordination when several parties write the same loop. Source: Mijuraaa, "Loop Backlog – Design Patterns for AI Agents", 2026-12-20, https://x.com/Mijuraaa/status/2134754860369076294 (originally published as Loop Breakpoint; related patterns: HITL, Loop Handoff).
+
 ## Organization and governance
 
 - **Organization as Code** — Write roles, responsibilities, permissions, and collaboration relationships as executable code. Counterpart: the AGENTS.md rule set plus the easy-helix kit (installable rules and skills).
@@ -48,4 +50,5 @@ A reference page for named mechanisms: terms circulating in agent engineering, e
 
 ## Changelog
 
+- **2026-12-21**: Added Loop Backlog (Mijuraaa's 2026-12-20 pattern article) under capability and collaboration.
 - **2026-12-14**: Page created on the site: the first 24 entries (dashen_wang's 2026-12-13 X post) plus the three-meanings-of-harness entry (7K Sparrow's 2026-12-14 X post). Grouped as iteration and evaluation / reliability and fault tolerance / capability and collaboration / organization and governance, each mapped to my own rules or systems, with gaps marked.
