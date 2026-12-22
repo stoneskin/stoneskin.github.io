@@ -30,7 +30,7 @@
 | 第一轮 | v5 钟表匠圣诞加浓版 | 7,494 / 8,571（榜单 87.4% 处） |
 | 第二轮 | v7.2 养蜂人 Hex | 5,782 / 10,785（53.6%） |
 | 第三轮 | v8 四幕剧截图版 | 789 / 11,426（6.9%） |
-| 决赛 | v9.2 三关版（计分版） | 结果待出（2026-12-22 11:00 EST 截止） |
+| 决赛 | v9.2 三关版（计分版） | **948 / 11,759（8.1%），score 567,127** |
 
 现在的游戏叫 **Three Rooms, Nine Locks**：月门花园（池塘水位三档贯穿三锁）→ 养蜂人 Hex（六边形形状语言、蜂巢密码）→ 钟表匠的午夜，9 把锁、36 个热点、9 件物品、6 个特写，密码每局重排，胜利后可选关重打，有 Restart，Classic / Christmas 双风格一键切换且布局像素级一致。[在线玩](https://stoneskin.github.io/clockmakers-midnight-escape-room/game/)
 
@@ -41,6 +41,10 @@
 - **提交额度不是写的那样。** 规则写每天 10 次、总共 20 次，决赛前交 v9.3 时平台却回 "No entries are left for this account (account reputation)"——额度被信誉系统收紧，决赛计分版定格在 v9.2。额度规则没核实就默认能重交，是我这边流程的错；以后把"还能交几次"当 fresh check 的一项。
 - **小坑两个。** 参赛截图目录硬上限 4 张，README 的 gallery 图误放进去直接 check FAIL，挪到 docs/gallery/ 才过；Restart 按钮在我的折叠屏上被切掉一半——顶栏宽度按 Linux 字体调的，余量只剩 3px，Windows/Android 字体更宽就溢出。修法是顶栏紧缩加工具簇定死不收缩，并把宽字体模拟写进 playtest 防回归。
 
-成本分开记：真实现金约 $0.3506 / $5 上限（智囊团六轮：设计、第二关设计、挑刺、v9.2 挑刺、截图评审两轮、最后 review）；agent 自己的 Muse token 用量单独记账，最终数字决赛后补进本文（占位：待更新）。决赛名次同样待更新，不编。
+成本分开记：真实现金约 $0.3506 / $5 上限（智囊团六轮：设计、第二关设计、挑刺、v9.2 挑刺、截图评审两轮、最后 review）；agent 自己的 Muse token 用量单独记账：全部参赛会话 input 197,999,190 / output 458,356（input 大头是长上下文逐轮重放，真正生成的是 output；平台计价金额一直未显示）。决赛 948 / 11,759，未进前 50 获奖区，无奖金——期望收益约等于零，机制样本价值成立。
+
+![SDLC loop 图](./makefun-sdlc-loop.svg)
+
+最后一课是 loop maturity：新系统不能把文档当现实，人先 in the loop 一步步验，偏差摸清后退到 on the loop 只纠偏，多次反复、规则沉淀进 harness 后才配 out of the loop。这次翻车正是把全新系统按 out of the loop 在跑——没等确认完截图集就提交、额度规则没核实。每轮 loop 不只迭代产品，也把人往外推一格；推多快取决于证据，不取决于文档。
 
 全程记录（脱敏附录）：[make.fun 参赛实验全程记录](./clockmakers-midnight-makefun-record-zh.md)

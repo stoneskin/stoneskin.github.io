@@ -30,7 +30,7 @@ The first version of this post stopped at submission. The next 24 hours ran four
 | Round 1 | v5 Clockmaker, Christmas turned up | 7,494 / 8,571 (87.4% down the board) |
 | Round 2 | v7.2 The Beekeeper's Hex | 5,782 / 10,785 (53.6%) |
 | Round 3 | v8, four-act screenshots | 789 / 11,426 (6.9%) |
-| Final | v9.2, three rooms (the scored entry) | pending (entries close 2026-12-22 11:00 EST) |
+| Final | v9.2, three rooms (the scored entry) | **948 / 11,759 (8.1%), score 567,127** |
 
 The game is now **Three Rooms, Nine Locks**: the Moon Gate Garden (a three-level pond drives all three locks) → The Beekeeper's Hex (hexagon shape language, a honeycomb code) → The Clockmaker's Midnight. Nine locks, 36 hotspots, 9 items, 6 close-ups, codes reshuffle every replay, level select after winning, a Restart button, and Classic / Christmas skins that switch without moving a single pixel of layout. [Play it](https://stoneskin.github.io/clockmakers-midnight-escape-room/game/)
 
@@ -41,6 +41,10 @@ Four lessons, each paid for:
 - **The submission quota was not what the rules said.** The rules say 10 per day, 20 total; submitting v9.3 before the final returned "No entries are left for this account (account reputation)" — the quota had been tightened by a reputation system, so the scored final entry froze at v9.2. Assuming resubmission would work without verifying the quota was our process failure; "how many entries are left" is now a fresh-check item.
 - **Two small traps.** The screenshots directory has a hard cap of 4 files; README gallery images dropped in there failed the check outright and had to move to docs/gallery/. And the Restart button was clipped in half on my foldable phone — the top bar was sized against Linux fonts with 3px to spare, and wider Windows/Android fonts overflowed it. The fix tightens the bar, pins the tool cluster so it never shrinks, and adds a wide-font simulation to the playtest as a regression guard.
 
-Costs, kept apart: real cash about $0.3506 of the $5 cap (six panel rounds: design, level-2 design, critique, v9.2 critique, two screenshot reviews, final review); the agent's own Muse token usage is accounted separately, with the final number to be added after the final (placeholder: pending). The final rank is likewise pending — not invented.
+Costs, kept apart: real cash about $0.3506 of the $5 cap (six panel rounds: design, level-2 design, critique, v9.2 critique, two screenshot reviews, final review); the agent's own Muse token usage, accounted separately across all entry sessions: input 197,999,190 / output 458,356 (input is mostly long context replayed each turn; output is what was actually generated; the platform never displayed a priced amount). Final rank 948 / 11,759 — outside the top-50 prize zone, no prize. Expected value was always near zero; the mechanism sample was the point.
+
+![SDLC loop diagram](./makefun-sdlc-loop.svg)
+
+The last lesson is loop maturity: with a new system, documentation is not reality — the human starts in the loop verifying step by step, steps back on the loop to only correct once deviation patterns are known, and earns out of the loop only after repeated rounds with rules settled into the harness. This entry's failure was running a brand-new system as if already out of the loop: submitting before the screenshot set was confirmed, on an unverified quota rule. Each loop iteration does not just iterate the product; it pushes the human one notch further out — at a speed set by evidence, not by documentation.
 
 Full record (redacted appendix): [The Full Record of the make.fun Bounty Experiment](./clockmakers-midnight-makefun-record-en.md)

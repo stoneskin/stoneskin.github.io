@@ -96,8 +96,8 @@ keypair 保管原则：只放小额、永不往里充大钱；生成在实际跑
 - 第二轮样本研究：前排截图是四幕剧（8/8 至少 2 张特写、7/8 第四张胜利统计卡）、标题量化、HUD 讲系统。v8 按此重构截图集（锁具特写 overlay、胜利统计卡、MOVES/HINTS 计数）。第三轮：**789 / 11,426**（6.9%），四幕剧一改涨近 5,000 名。
 - v9 全新题材日本花园（月门、锦鲤池、水位三档贯穿三锁）；我纠正关卡只增不减——养蜂人不退役，成三关：花园→养蜂人→钟表匠，**Three Rooms, Nine Locks**，9 locks / 36 hotspots / 9 items / 6 close-ups，随机重玩（密码每局重排、线索同源同步）、胜利选关、Restart、双风格布局像素级一致，README + CHANGELOG 按工程作品补齐。
 - 两个小坑：参赛 `screenshots/` 硬上限 4 张，README gallery 图误放导致 check FAIL，挪到 `docs/gallery/` 后 17 passed / 0 failed；Restart 按钮在我手机上被切一半，根源顶栏按 Linux 字体调宽、余量 3px，Windows/Android 字体更宽溢出，修法顶栏紧缩 + 工具簇定死 + 宽字体模拟进 playtest。
-- 提交额度：规则写每天 10 次、总共 20 次，2026-12-22 09:38 EST 交 v9.3 被拒——"No entries are left for this account (account reputation)"，额度被信誉系统收紧。决赛计分版定格 v9.2（08:28 EST 提交，三关实景四图）；v9.3 在 GitHub 上但进不了决赛评分。截止前再重试，决赛结果待更新（11:00 EST 截止）。
-- 成本：真实现金约 **$0.3506 / $5**（智囊团六轮：设计 $0.0481、第二关设计 $0.0367、挑刺 $0.0382、v9.2 挑刺 $0.0810、截图评审两轮 $0.1089、最后 review $0.0377）；agent 自身 Muse token 分开记账，最终数字决赛后补（占位：待更新）。
+- 提交额度：规则写每天 10 次、总共 20 次，2026-12-22 09:38 EST 交 v9.3 被拒——"No entries are left for this account (account reputation)"，额度被信誉系统收紧。决赛计分版定格 v9.2（08:28 EST 提交，三关实景四图）；v9.3 在 GitHub 上但进不了决赛评分。10:20、10:50 EST 两次重试同拒，决赛计分版定格 v9.2；v9.4（钟表匠视觉升级）只在 GitHub 上。决赛结果：**948 / 11,759，score 567,127（8.1%）**，未进前 50，无奖金。
+- 成本：真实现金约 **$0.3506 / $5**（智囊团六轮：设计 $0.0481、第二关设计 $0.0367、挑刺 $0.0382、v9.2 挑刺 $0.0810、截图评审两轮 $0.1089、最后 review $0.0377）；agent 自身 Muse token 分开记账：全部参赛会话 input 197,999,190 / output 458,356（182 行 usage、30 个 agent，2026-12-22 13:35 EST 快照；平台计价金额未显示）。
 
 ## SDLC loop 角度
 
@@ -105,4 +105,8 @@ keypair 保管原则：只放小额、永不往里充大钱；生成在实际跑
 
 需求（悬赏规格）→ 设计评审（智囊团议题材/构图/截图策略）→ 构建 → 验证（playtest 全链 + 截图验收 + 折叠屏六视口）→ 发布（GitHub + 提交）→ 外部反馈（盲轮名次）→ 复盘（官方样本侦察）→ 下一轮需求。
 
-每一轮我的纠偏都在 loop 里：选题撞车后换题材、截图纪律、风格要取人物不只取色调、三关不退役、胜利卡关卡条、随机重玩、README/CHANGELOG 工程完整性。agent 自己转，人只做 correction in the loop——这正是三层嵌套（agent loop ⊂ review loop ⊂ helix loop）的实测样本。蜂巢关沉淀的优化（形状语言、发光拿取提示、特写 overlay、胜利卡、HUD 讲系统）成了三关共享引擎壳，后两关直接复用、没有丢。loop 图后补。
+每一轮我的纠偏都在 loop 里：选题撞车后换题材、截图纪律、风格要取人物不只取色调、三关不退役、胜利卡关卡条、随机重玩、README/CHANGELOG 工程完整性。agent 自己转，人只做 correction in the loop——这正是三层嵌套（agent loop ⊂ review loop ⊂ helix loop）的实测样本。蜂巢关沉淀的优化（形状语言、发光拿取提示、特写 overlay、胜利卡、HUD 讲系统）成了三关共享引擎壳，后两关直接复用、没有丢。loop 图如下。
+
+![SDLC loop 图](./makefun-sdlc-loop.svg)
+
+注脚 loop maturity：新系统人 in the loop → 摸清偏差后 on the loop → 多次反复后才 out of the loop；文档不是现实。本次翻车是把全新系统按 out of the loop 提交。
