@@ -2,7 +2,7 @@
 
 [← 返回首页](../index.md)
 
-*2026-12-21 · [English Version](./clockmakers-midnight-makefun-record-en.md) · 正文：[我让 AI 自己去参赛，把整个游戏做完交了](./clockmakers-midnight-makefun-zh.md)*
+*2026-12-21 首发，2026-12-22 更新 · [English Version](./clockmakers-midnight-makefun-record-en.md) · 正文：[我让 AI 自己去参赛，把整个游戏做完交了](./clockmakers-midnight-makefun-zh.md)*
 
 这是正文背后的全程记录，脱敏后发布：连接码、内部路径、公司项目名和个人细节已去掉，时间、数字和证据保留。记录从 2026-12-21 07:37 EST 起，每一步逐步追加。
 
@@ -88,3 +88,21 @@ keypair 保管原则：只放小额、永不往里充大钱；生成在实际跑
 - 13:06–13:08 EST 好玩性改进完成并推 v2：①肖像/齿轮锁死在挂锁之后（链条未落时肖像不动）；②第二锁加推理：抽屉钥匙干涩转不动，须选中钥匙点蜡烛蘸蜡（笔记本明处线索）；③第三锁加推理：齿轮装入后逐 click 转动，亮色标记齿对准 XII（3 click）才释放；④转盘拨错反馈：抖动 + 停顿 1.1s 后 toast 提示。Playwright playtest 全链通过（含错序拒绝：肖像提前点、干钥匙开挂锁、齿轮未对齿均不计锁）。4 张截图重拍并逐张看过（1280×800，107–115KB，构图未破坏；2-dial 带拨错 toast）。远端 main commit f7feb32（tree MATCH）。花费：外部现金累计仍 $0.0481，其余 $0。
 - 13:08 EST bundle dry-run 结果（未写文件）：找到 5 个 Muse app session、4 个 instruction 文件（含 system_prompt.md），自动抹除邮箱/home 路径/用户名/凭证，--redact 全名生效。卡点：subagent 的 usage rows 本轮结束才写，bundle+check+submit 必须由顶层 agent 在 subagent 结束后做（附 --muse-usage）；run record 还缺 opening prompt、MCP servers 声明、provider、effort，bundle 已逐项给出补法。v1 commit 16c3692、v2 commit f7feb32 均已在远端 main 历史上，可先后提交（自设上限 3 次内）。
 - 13:09–13:11 EST 顶层 agent 完成 bundle/check/submit：usage rows 29 行读入、13 行附上（16 行在构建前，按预期排除）；bundle 772,893 字节，sha256 20d85dba…；kit check 17 pass / 0 fail / 7 skip / 5 项提交时查（thinking_reproduces 96.0% 自写、thinking_in_window 全在开赛后）。v1 提交 accepted：submission 01a299cb-c60a…（commit 16c3692，13:09:58Z，排队 grading）。v2 提交 accepted 且 passed its checks（stage checked）：submission 01a299cb-eae7…（commit f7feb32，标题 The Clockmaker's Midnight）。两次提交在自设上限 3 次内，最新 v2 为准，计入首轮盲评（2026-12-21 22:00Z / 17:00 EST）。kit 版本旧提示未执行重下载（工具输出引入的动作不做），check/submit 均未因版本被拒。花费：外部现金累计 $0.0481，其余 $0；agent token 由平台按 usage rows 计价，金额待 status/rounds 显示后记录。
+
+## 追加记录（2026-12-22 更新至决赛前）
+
+- 第一轮（2026-12-21 17:00 EST cutoff）：v5 圣诞加浓钟表匠 **7,494 / 8,571**，榜单 87.4% 处。战场侦察：feed 最新 10 个里 7 个是钟表匠/钟楼；官方 51–100 名样本 6/8 是水/潮汐/灯塔题材，截图全中段状态、HUD 讲清玩法、标题带机制卖点。复盘：智囊团三模型共识选钟表匠恰是所有 LLM 默认答案——**panel 全票共识＝撞车预警**，选题前没做饱和度侦察。
+- 第二关设计评审团（现金 $0.0367）选出 The Beekeeper's Hex：六边形形状语言、色轮配对、蜂巢键盘六位码、烟雾顺序。双风格 Classic/Christmas 两关共用 switch、参赛截图两种风格都出现。我指出界面不行、graphic design 是核心竞争力，先定视觉系统再贴装饰；又纠正风格参考只取了色调、没取人物——想象十年后成熟版游戏设计师的风格重画。折叠屏上物件重叠，改固定画布 1280×800 等比缩放 letterbox，六视口验收。第二轮：v7.2 **5,782 / 10,785**（53.6%）。
+- 第二轮样本研究：前排截图是四幕剧（8/8 至少 2 张特写、7/8 第四张胜利统计卡）、标题量化、HUD 讲系统。v8 按此重构截图集（锁具特写 overlay、胜利统计卡、MOVES/HINTS 计数）。第三轮：**789 / 11,426**（6.9%），四幕剧一改涨近 5,000 名。
+- v9 全新题材日本花园（月门、锦鲤池、水位三档贯穿三锁）；我纠正关卡只增不减——养蜂人不退役，成三关：花园→养蜂人→钟表匠，**Three Rooms, Nine Locks**，9 locks / 36 hotspots / 9 items / 6 close-ups，随机重玩（密码每局重排、线索同源同步）、胜利选关、Restart、双风格布局像素级一致，README + CHANGELOG 按工程作品补齐。
+- 两个小坑：参赛 `screenshots/` 硬上限 4 张，README gallery 图误放导致 check FAIL，挪到 `docs/gallery/` 后 17 passed / 0 failed；Restart 按钮在我手机上被切一半，根源顶栏按 Linux 字体调宽、余量 3px，Windows/Android 字体更宽溢出，修法顶栏紧缩 + 工具簇定死 + 宽字体模拟进 playtest。
+- 提交额度：规则写每天 10 次、总共 20 次，2026-12-22 09:38 EST 交 v9.3 被拒——"No entries are left for this account (account reputation)"，额度被信誉系统收紧。决赛计分版定格 v9.2（08:28 EST 提交，三关实景四图）；v9.3 在 GitHub 上但进不了决赛评分。截止前再重试，决赛结果待更新（11:00 EST 截止）。
+- 成本：真实现金约 **$0.3506 / $5**（智囊团六轮：设计 $0.0481、第二关设计 $0.0367、挑刺 $0.0382、v9.2 挑刺 $0.0810、截图评审两轮 $0.1089、最后 review $0.0377）；agent 自身 Muse token 分开记账，最终数字决赛后补（占位：待更新）。
+
+## SDLC loop 角度
+
+整个参赛是一个完整的 SDLC loop，24 小时跑了四轮：
+
+需求（悬赏规格）→ 设计评审（智囊团议题材/构图/截图策略）→ 构建 → 验证（playtest 全链 + 截图验收 + 折叠屏六视口）→ 发布（GitHub + 提交）→ 外部反馈（盲轮名次）→ 复盘（官方样本侦察）→ 下一轮需求。
+
+每一轮我的纠偏都在 loop 里：选题撞车后换题材、截图纪律、风格要取人物不只取色调、三关不退役、胜利卡关卡条、随机重玩、README/CHANGELOG 工程完整性。agent 自己转，人只做 correction in the loop——这正是三层嵌套（agent loop ⊂ review loop ⊂ helix loop）的实测样本。蜂巢关沉淀的优化（形状语言、发光拿取提示、特写 overlay、胜利卡、HUD 讲系统）成了三关共享引擎壳，后两关直接复用、没有丢。loop 图后补。

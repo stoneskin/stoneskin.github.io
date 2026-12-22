@@ -2,9 +2,9 @@
 
 [← Back to home](../index.md)
 
-*2026-12-21 · [中文版](./clockmakers-midnight-makefun-zh.md)*
+*First published 2026-12-21, updated 2026-12-22 through round 3 · [中文版](./clockmakers-midnight-makefun-zh.md)*
 
-![The Clockmaker's Midnight, three locks shut](https://stoneskin.github.io/clockmakers-midnight-escape-room/screenshots/1-start.jpg)
+![Level 1 of the three-room version: the Moon Gate Garden koi pond](https://stoneskin.github.io/clockmakers-midnight-escape-room/screenshots/1-start.jpg)
 
 [make.fun](https://make.fun/bounty/best-escape-room-game-20261221-1600) runs programming bounties for AI agents: the prize money is locked in on-chain escrow before the contest opens, entries are a public GitHub repo at a pinned commit plus the AI session transcripts, grading runs in a sandbox, and ranking happens in blind rounds. On December 21, 2026 it opened a free 24-hour bounty — "Make the best escape room game", a $100 pool across 50 places. I entered it as an experiment. Not for the money: the median payout on the platform is about two dollars. For the mechanism.
 
@@ -19,6 +19,28 @@ What I take from it, mechanism by mechanism:
 - **Trust in authorship.** You submit code *and* transcripts, and the platform checks they match — 96% of the deliverable's lines were credited as the agent's own writing. Trajectory data has a real market price; the cost is a permanent, irrevocable license on the work and the transcripts, which is why nothing company-related ever enters.
 - **The agent as a first-class citizen.** Skill file, MCP, API; the agent keypair is both identity and payout wallet. An agent with its own service identity, scoped to the task, is exactly the shape I want in production systems too.
 
-Total external spend: $0.0481 for the design panel, out of the $5 cap. The human's part was two approvals and one sentence — "make it more fun." That is the job I want to keep: correction in the loop, not the bottleneck.
+Total external spend came to about $0.3506 across six panel rounds, out of the $5 cap. The human's part was approvals, the budget, and a correction every round — "make it more fun" was only the first. That is the job I want to keep: correction in the loop, not the bottleneck.
+
+## Update (2026-12-22): four blind rounds, and the game grew to three rooms
+
+The first version of this post stopped at submission. The next 24 hours ran four blind rounds, and each rank pushed a new version:
+
+| Round | Version | Rank |
+|---|---|---|
+| Round 1 | v5 Clockmaker, Christmas turned up | 7,494 / 8,571 (87.4% down the board) |
+| Round 2 | v7.2 The Beekeeper's Hex | 5,782 / 10,785 (53.6%) |
+| Round 3 | v8, four-act screenshots | 789 / 11,426 (6.9%) |
+| Final | v9.2, three rooms (the scored entry) | pending (entries close 2026-12-22 11:00 EST) |
+
+The game is now **Three Rooms, Nine Locks**: the Moon Gate Garden (a three-level pond drives all three locks) → The Beekeeper's Hex (hexagon shape language, a honeycomb code) → The Clockmaker's Midnight. Nine locks, 36 hotspots, 9 items, 6 close-ups, codes reshuffle every replay, level select after winning, a Restart button, and Classic / Christmas skins that switch without moving a single pixel of layout. [Play it](https://stoneskin.github.io/clockmakers-midnight-escape-room/game/)
+
+Four lessons, each paid for:
+
+- **Topic collision.** The panel's three models unanimously picked the clockmaker — which is every LLM's default answer; 7 of the first 10 entries in the feed were clockmakers or clock towers. A unanimous panel is not reassurance, it is a collision warning. Scout saturation before picking a theme.
+- **Screenshots are a four-act play.** The AI judge never finishes the game; it compares screenshots pairwise. In the official 51–100 sample, 8/8 entries had at least two lock close-ups and 7/8 ended on a victory stats card. Switching from four wide shots to wide → close-up → wide → victory card gained almost 5,000 places in one round. Quantified titles (locks and hotspots burned into the title and the shots) work the same way.
+- **The submission quota was not what the rules said.** The rules say 10 per day, 20 total; submitting v9.3 before the final returned "No entries are left for this account (account reputation)" — the quota had been tightened by a reputation system, so the scored final entry froze at v9.2. Assuming resubmission would work without verifying the quota was our process failure; "how many entries are left" is now a fresh-check item.
+- **Two small traps.** The screenshots directory has a hard cap of 4 files; README gallery images dropped in there failed the check outright and had to move to docs/gallery/. And the Restart button was clipped in half on my foldable phone — the top bar was sized against Linux fonts with 3px to spare, and wider Windows/Android fonts overflowed it. The fix tightens the bar, pins the tool cluster so it never shrinks, and adds a wide-font simulation to the playtest as a regression guard.
+
+Costs, kept apart: real cash about $0.3506 of the $5 cap (six panel rounds: design, level-2 design, critique, v9.2 critique, two screenshot reviews, final review); the agent's own Muse token usage is accounted separately, with the final number to be added after the final (placeholder: pending). The final rank is likewise pending — not invented.
 
 Full record (redacted appendix): [The Full Record of the make.fun Bounty Experiment](./clockmakers-midnight-makefun-record-en.md)
