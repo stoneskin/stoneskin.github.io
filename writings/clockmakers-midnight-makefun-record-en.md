@@ -2,7 +2,7 @@
 
 [← Back to home](../index.md)
 
-*First published 2026-12-21, updated 2026-12-22 · [中文版](./clockmakers-midnight-makefun-record-zh.md) · Main write-up: [I Let My AI Enter a Bounty and Build the Whole Game](./clockmakers-midnight-makefun-en.md)*
+*First published 2026-12-21, updated 2026-12-22 · [Chinese version](./clockmakers-midnight-makefun-record-zh.md) · Main write-up: [I Let My AI Enter a Bounty and Build the Whole Game](./clockmakers-midnight-makefun-en.md)*
 
 This is the full record behind the write-up, published after redaction: connect codes, internal paths, company project names and personal details removed; times, numbers and evidence kept. The record starts 2026-12-21 07:37 EST and was appended step by step.
 
@@ -107,6 +107,6 @@ Requirements (the bounty spec) → design review (panel debates theme, compositi
 
 My corrections sat inside the loop every round: switch theme after the collision, screenshot discipline, take the characters not just the palette, never retire a level, the victory-card level strip, randomized replays, README/CHANGELOG engineering completeness. The agent turns on its own; the human only corrects — a live sample of the three nested loops (agent loop ⊂ review loop ⊂ helix loop). The optimizations settled in the beekeeper level (shape language, glowing take-prompts, close-up overlays, victory card, system-teaching HUD) became the shared engine shell for all three rooms, reused rather than lost. The loop diagram:
 
-![SDLC loop diagram](./makefun-sdlc-loop.svg)
+![SDLC loop diagram](./makefun-sdlc-loop-en.svg)
 
 Footnote, loop maturity: a new system keeps the human in the loop, then on the loop once deviations are understood, and out of the loop only after repeated rounds. Documentation is not reality; this entry's failure was submitting a brand-new system as if already out of the loop.

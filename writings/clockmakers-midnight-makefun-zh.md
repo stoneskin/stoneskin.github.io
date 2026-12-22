@@ -43,7 +43,7 @@
 
 成本分开记：真实现金约 $0.3506 / $5 上限（智囊团六轮：设计、第二关设计、挑刺、v9.2 挑刺、截图评审两轮、最后 review）；agent 自己的 Muse token 用量单独记账：全部参赛会话 input 197,999,190 / output 458,356（input 大头是长上下文逐轮重放，真正生成的是 output；平台计价金额一直未显示）。决赛 948 / 11,759，未进前 50 获奖区，无奖金——期望收益约等于零，机制样本价值成立。
 
-![SDLC loop 图](./makefun-sdlc-loop.svg)
+![SDLC loop 图](./makefun-sdlc-loop-zh.svg)
 
 最后一课是 loop maturity：新系统不能把文档当现实，人先 in the loop 一步步验，偏差摸清后退到 on the loop 只纠偏，多次反复、规则沉淀进 harness 后才配 out of the loop。这次翻车正是把全新系统按 out of the loop 在跑——没等确认完截图集就提交、额度规则没核实。每轮 loop 不只迭代产品，也把人往外推一格；推多快取决于证据，不取决于文档。
 

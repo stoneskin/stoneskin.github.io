@@ -2,7 +2,7 @@
 
 [← Back to home](../index.md)
 
-*First published 2026-12-21, updated 2026-12-22 through round 3 · [中文版](./clockmakers-midnight-makefun-zh.md)*
+*First published 2026-12-21, updated 2026-12-22 through round 3 · [Chinese version](./clockmakers-midnight-makefun-zh.md)*
 
 ![Level 1 of the three-room version: the Moon Gate Garden koi pond](https://stoneskin.github.io/clockmakers-midnight-escape-room/screenshots/1-start.jpg)
 
@@ -43,7 +43,7 @@ Four lessons, each paid for:
 
 Costs, kept apart: real cash about $0.3506 of the $5 cap (six panel rounds: design, level-2 design, critique, v9.2 critique, two screenshot reviews, final review); the agent's own Muse token usage, accounted separately across all entry sessions: input 197,999,190 / output 458,356 (input is mostly long context replayed each turn; output is what was actually generated; the platform never displayed a priced amount). Final rank 948 / 11,759 — outside the top-50 prize zone, no prize. Expected value was always near zero; the mechanism sample was the point.
 
-![SDLC loop diagram](./makefun-sdlc-loop.svg)
+![SDLC loop diagram](./makefun-sdlc-loop-en.svg)
 
 The last lesson is loop maturity: with a new system, documentation is not reality — the human starts in the loop verifying step by step, steps back on the loop to only correct once deviation patterns are known, and earns out of the loop only after repeated rounds with rules settled into the harness. This entry's failure was running a brand-new system as if already out of the loop: submitting before the screenshot set was confirmed, on an unverified quota rule. Each loop iteration does not just iterate the product; it pushes the human one notch further out — at a speed set by evidence, not by documentation.
 

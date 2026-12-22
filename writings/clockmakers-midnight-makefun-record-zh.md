@@ -107,6 +107,6 @@ keypair 保管原则：只放小额、永不往里充大钱；生成在实际跑
 
 每一轮我的纠偏都在 loop 里：选题撞车后换题材、截图纪律、风格要取人物不只取色调、三关不退役、胜利卡关卡条、随机重玩、README/CHANGELOG 工程完整性。agent 自己转，人只做 correction in the loop——这正是三层嵌套（agent loop ⊂ review loop ⊂ helix loop）的实测样本。蜂巢关沉淀的优化（形状语言、发光拿取提示、特写 overlay、胜利卡、HUD 讲系统）成了三关共享引擎壳，后两关直接复用、没有丢。loop 图如下。
 
-![SDLC loop 图](./makefun-sdlc-loop.svg)
+![SDLC loop 图](./makefun-sdlc-loop-zh.svg)
 
 注脚 loop maturity：新系统人 in the loop → 摸清偏差后 on the loop → 多次反复后才 out of the loop；文档不是现实。本次翻车是把全新系统按 out of the loop 提交。
