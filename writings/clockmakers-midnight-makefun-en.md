@@ -48,3 +48,5 @@ Costs, kept apart: real cash about $0.3506 of the $5 cap (six panel rounds: desi
 The last lesson is loop maturity: with a new system, documentation is not reality — the human starts in the loop verifying step by step, steps back on the loop to only correct once deviation patterns are known, and earns out of the loop only after repeated rounds with rules settled into the harness. This entry's failure was running a brand-new system as if already out of the loop: submitting before the screenshot set was confirmed, on an unverified quota rule. Each loop iteration does not just iterate the product; it pushes the human one notch further out — at a speed set by evidence, not by documentation.
 
 Full record (redacted appendix): [The Full Record of the make.fun Bounty Experiment](./clockmakers-midnight-makefun-record-en.md)
+
+Companion piece (the practice and the lessons): [Twenty-Four Hours, Four Loops, One Complete Game: What an Agent SDLC Actually Looks Like](./agent-sdlc-loop-makefun-en.md)
