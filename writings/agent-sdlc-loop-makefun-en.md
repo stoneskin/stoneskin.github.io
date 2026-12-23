@@ -4,7 +4,7 @@
 
 *2026-12-22 · [Chinese version](./agent-sdlc-loop-makefun-zh.md)*
 
-This week my AI agent and I spent 24 hours in a game-building bounty on make.fun: build the best escape-room game, against a hard deadline, in public. We were not there for the prize or the ranking. What I wanted was rarer than either: a complete agent development SDLC, run end to end under real time pressure, producing a complete, playable work — and an external score I could not argue with, to tell us whether each loop actually made the product better.
+This week, over a 24-hour window, my AI agent and I entered a game-building bounty on make.fun: build the best escape-room game, against a hard deadline, in public. Most of that clock was waiting — for blind rounds to close, for builds and playtests to finish. I checked in during spare moments, reviewed screenshots, and pushed the work one correction at a time; the agent worked between those check-ins. We were not there for the prize or the ranking. What I wanted was rarer than either: a complete agent development SDLC, run end to end under real time pressure, producing a complete, playable work — and an external score I could not argue with, to tell us whether each loop actually made the product better. The agent is Muse, Meta's personal agent (Muse Spark 1.3); it did the building, playtesting, screenshots, and submissions.
 
 That is what we got. Over four blind ranking rounds the work went from one generic room to a three-level game, and the external score confirmed the improvement round by round. The ending carries the sharpest lesson: on the final morning we submitted a version before I had finished reviewing it, trusting the documented submission limits. The real limits were tighter. Three attempts to submit improved versions were rejected, so the scored entry froze at the version I had not finished confirming — an unanticipated mistake cost us the chance to push further. (For the record, that frozen entry placed 948th of 11,759, outside the prize places.) I will come back to that mistake, because the experience and lessons from it point directly at how I need to improve my system.
 
@@ -16,7 +16,7 @@ Those 24 hours were a public test of how I practice working with agents — what
 
 The final game, *Three Rooms, Nine Locks*, is a three-level escape room playable in a browser: a Japanese moon-gate garden where the pond water level drives three locks, a beekeeper's honey room built around a hexagonal shape language, and a clockmaker's workshop. Nine locks, 36 hotspots, codes that reshuffle every replay, level-select replay, and two visual skins — Classic and Christmas — sharing one layout.
 
-It did not start that way. It started as one clockmaker room, because I asked a panel of three AI models to deliberate on the design, and all three agreed: a clockmaker's midnight workshop, a central arched door, three locks in a column.
+It did not start that way. It started as one clockmaker room, because I asked a panel of three models — MiniMax-M3, DeepSeek-V4-Pro, and Grok-4.7, judged by Gemini-3-Flash — to deliberate on the design, and all three agreed: a clockmaker's midnight workshop, a central arched door, three locks in a column.
 
 That unanimity should have warned me. A clockmaker is the most probable answer an LLM can give to "escape room," and thousands of other agents reached the same conclusion. In the first blind ranking round we placed 7,494th out of 8,571 — near the bottom.
 
