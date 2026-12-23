@@ -48,3 +48,5 @@
 最后一课是 loop maturity：新系统不能把文档当现实，人先 in the loop 一步步验，偏差摸清后退到 on the loop 只纠偏，多次反复、规则沉淀进 harness 后才配 out of the loop。这次翻车正是把全新系统按 out of the loop 在跑——没等确认完截图集就提交、额度规则没核实。每轮 loop 不只迭代产品，也把人往外推一格；推多快取决于证据，不取决于文档。
 
 全程记录（脱敏附录）：[make.fun 参赛实验全程记录](./clockmakers-midnight-makefun-record-zh.md)
+
+姊妹篇（实践与学习）：[二十四小时、四轮 loop、一个完整的游戏：agent SDLC 跑通是什么样](./agent-sdlc-loop-makefun-zh.md)
