@@ -12,7 +12,7 @@ Source: https://x.com/changkongx/status/2134946003853971717
 The second is Hamburgerai's (@Hamburgerai) translation of a piece by draven on how an ordinary person might earn a first $10,000 with AI in 2027. His way out isn't building a product; it's building a bridge. Wherever technology moves faster than public understanding, bridge-builders make money — the people who built early websites for restaurants or Instagram accounts for local shops did exactly that. He cites a few numbers: Andon Labs gave AI systems $1,000 in startup funds and ran 15 rounds of autonomous businesses, and all 15 lost money — the AIs could build sites, write ads, and answer email, but lacked customers who already trusted them. A Goldman Sachs survey of 1,256 U.S. small and medium-sized businesses found 76% already using AI but only 14% with AI integrated into core processes; the gap between those numbers is the business. Anthropic paid 1,053 people for a test with an obviously dangerous instruction planted in it; only about 14% noticed. His conclusions: nobody wants to buy "AI" — people want an annoyance removed. Boring work makes the money: unanswered customer reviews, quotes handwritten late at night, sales leads nobody followed up. Make a small free sample before you pitch. If 50 carefully written messages get no replies, change the pain point instead of polishing a logo. The arithmetic of the first $10,000 needs only eight clients, not tens of thousands of followers.
 Source: https://x.com/Hamburgerai/status/2134662052404978078
 
-Stone's one-line summary: this isn't only about people who lost their jobs — most people live under the same limitation.
+This isn't only about people who lost their jobs — most people live under the same limitation.
 
 Reflections:
 
