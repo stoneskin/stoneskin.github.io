@@ -3,7 +3,7 @@
 [← 返回首页](../../index.html)
 
 
-*整理：2026-12-17 · 共 104 份（基础 19 + 专题 85）*
+*整理：2026-12-17 · 共 105 份（基础 19 + 专题 86）*
 *文件名链到本地总结，原文链到出处；下表 99 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 79 行；清单 79 份里 77 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 79 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
 
 
@@ -89,6 +89,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 79 | [langgraph-mcp-architecture-guide.md](./langgraph-mcp-architecture-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/eQdQwpF2) | Zarnappa Earnoor《LangGraph + MCP》导读：五层生产架构，LangGraph 管编排、MCP 管连接，两者互补；原图细读已记，图文件未存进本站 | ★★★☆☆ |
 | 80 | [sim-memory-guide.md](./sim-memory-guide.html) | [arXiv 论文](https://arxiv.org/abs/2611.18856) | Google《Self-Improvement Memory Enables Continual Recursive Self-Improvement》导读：CRSI + SIM，harness 优化从旧 harness 继续、权重冻结；coding 十组 +2.36 分（p=0.003）；只记 root cause 输给完整 SIM | ★★★★☆ |
 | 102 | [demystifying-evals-guide.md](./demystifying-evals-guide.html) | [原文](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | Anthropic《Demystifying evals for AI agents》导读：outcome vs transcript 评分分工、capability 毕业成 regression 两池制、pass@k vs pass^k（PingPilot 要 pass^k）；冻结考题机制的官方口径校准 | ★★★★☆ |
+| 105 | [uber-ai-native-guide.md](./uber-ai-native-guide.html) | [原文](https://x.com/praveenTweets/status/2135804411939373299) | Praveen Neppalli《Uber 2026 AI-native 之旅》导读：问题接力链（采用→成本→Software Factory→ADR 安全→7,000 skills→Agentic Pods→Vibe），90%+ PR 来自 agent，workflow 是安全单位；五条线对照表 | ★★★★☆ |
 
 ## 四、方法论文档（17，X 帖提炼）
 
