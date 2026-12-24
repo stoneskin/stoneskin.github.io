@@ -1,10 +1,10 @@
-# 37. Knowing how to code is a whole chain away from making money (2026-12-21)
+# 37. What is a one-person company still missing to make money? (2026-12-21)
 
 [← Back to index](./index-en.md) · [中文版](./37-knowing-how-to-code-is-a-whole-chain-away-from-making-money.md)
 
 ---
 
-Two posts about the one-person company in the same week: one diagnosis, one prescription. Together they make a whole picture.
+I recently read two posts about the one-person company (OPC): one gives the diagnosis, the other writes the prescription. Read together, they get interesting.
 
 The first is by changkongx (@changkongx), addressed to people who want to run a one-person company. The programmer who loses a job and goes solo always builds the same first products: English-learning apps, habit check-ins, bookkeeping, note tools. Not because those needs don't exist, but because those ideas sit closest to one's own cognitive boundary — handy, buildable, plausibly wanted. The real shortfall isn't technical; it's the whole commercial chain: demand insight (who pays for what), product abstraction (trade-offs, not feature piles), commercialization (pricing, acquisition, distribution), customer service and ongoing operations. Coding is one link in that chain, but the most deterministic one with the most positive feedback, so people pour everything into it and avoid the unfamiliar links. Add solo decision-making with self-approval, and you get half a year of building in seclusion, then a launch nobody uses. His remedy reverses the order: validate real demand in communities and competitor comment sections first, test willingness to pay as lightly as possible, then build.
 Source: https://x.com/changkongx/status/2134946003853971717
