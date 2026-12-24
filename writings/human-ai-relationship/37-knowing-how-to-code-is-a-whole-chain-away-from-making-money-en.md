@@ -14,7 +14,7 @@ Source: https://x.com/Hamburgerai/status/2134662052404978078
 
 This isn't only about people who lost their jobs — most people live under the same limitation.
 
-Reflections:
+Here is what I think:
 
 - The limitation isn't caused by unemployment; unemployment just removes the cover. Corporate division of labor completes the chain for you — product managers judge demand, marketing and sales acquire customers, support absorbs the complaints, salary underwrites the cost of being wrong. You own only the most deterministic link, and over time you mistake that link for the whole. The cruelty of going solo isn't that nobody helps you code; it's that every other link suddenly lands on you, and every one of them gives feedback slower and harsher than code does.
 - Put the two pieces together and the way out is clear: changkongx explains why people die (they can build, they can't sell), draven explains how to live (don't build a product, build a bridge; what you sell isn't AI, it's an annoyance removed). Building has become extremely cheap; trust has not. Fifteen AI businesses all lost money for lack of customers who trusted them. That is the shared floor under both pieces: **scarcity has moved from "can you build it" to "does anyone trust you enough to pay."**
