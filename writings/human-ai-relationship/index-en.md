@@ -76,6 +76,7 @@ Three things, unpacked: clear intent — know what you want, so you can spot whe
 - 25. [A six-stage framework for agent memory: ask why memory is needed first (2026-10-16)](./25-a-six-stage-framework-for-agent-memory-ask-why-memory-is-en.md)
 - 26. [Four habits of Vibe Coding: models are commodities, harness is the moat (2026-10-16)](./26-four-habits-of-vibe-coding-models-are-commodities-harness-en.md)
 - 27. [The shorter the principle, the smarter the model must be: pstack's "engineering principles" compression (2026-10-16)](./27-the-shorter-the-principle-the-smarter-the-model-must-be-en.md)
+- 37. [What is a one-person company still missing to make money? (2026-12-21)](./37-knowing-how-to-code-is-a-whole-chain-away-from-making-money-en.md)
 
 ---
 
