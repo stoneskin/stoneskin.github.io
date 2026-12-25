@@ -3,7 +3,7 @@
 [← 返回首页](../../index.html)
 
 
-*整理：2026-12-17 · 共 105 份（基础 19 + 专题 86）*
+*整理：2026-12-17 · 共 106 份（基础 19 + 专题 87）*
 *文件名链到本地总结，原文链到出处；下表 99 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 79 行；清单 79 份里 77 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 79 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
 
 
@@ -91,6 +91,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 99 | [building-effective-agents-guide.md](./building-effective-agents-guide.html) | [原文](https://www.anthropic.com/research/building-effective-agents) | Anthropic《Building effective agents》导读：workflow vs agent 看控制流归属、复杂度阶梯（单次调用→五种 workflow 模式→自主 agent）、ground truth 与停止条件、三原则（简单/透明/ACI）；五种模式对照表 + PingPilot/easy-helix 映射 | ★★★★☆ |
 | 102 | [demystifying-evals-guide.md](./demystifying-evals-guide.html) | [原文](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | Anthropic《Demystifying evals for AI agents》导读：outcome vs transcript 评分分工、capability 毕业成 regression 两池制、pass@k vs pass^k（PingPilot 要 pass^k）；冻结考题机制的官方口径校准 | ★★★★☆ |
 | 105 | [uber-ai-native-guide.md](./uber-ai-native-guide.html) | [原文](https://x.com/praveenTweets/status/2135804411939373299) | Praveen Neppalli《Uber 2026 AI-native 之旅》导读：问题接力链（采用→成本→Software Factory→ADR 安全→7,000 skills→Agentic Pods→Vibe），90%+ PR 来自 agent，workflow 是安全单位；五条线对照表 | ★★★★☆ |
+| 106 | —（导读学习时补） | [原文](https://x.com/i/article/2114299133674565632) | m4lka《Harness, Loops, Graphs》：harness/loop/graph 是梯子不是菜单，7 级从 Chat 到系统每层学习；检查只和最弱证据一样强、按撤销代价设门、教训落在拥有它的层 | ★★★★☆ |
 
 ## 四、方法论文档（17，X 帖提炼）
 
