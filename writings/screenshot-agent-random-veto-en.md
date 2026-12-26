@@ -1,4 +1,6 @@
-# Random Won for Two Days, Then the Score Flipped
+# Building a Screenshot-Only Game Agent
+
+*An eval harness experiment — board-reading accuracy across 17 models, and an agent that plays chess*
 
 [← Home](../index.md)
 
@@ -103,7 +105,7 @@ them are different things.
 ## Measure reading on its own first
 
 So reading was split out and benchmarked alone: 3 positions,
-the same screenshots, FEN output only, 16 models from
+the same screenshots, FEN output only, 17 models from
 flagship to cheapest tier.
 
 ![Chess board-reading accuracy vs cost per read](./screenshot-agent-reading-accuracy-cost.png)
