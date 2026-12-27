@@ -3,8 +3,8 @@
 [← 返回首页](../../index.html)
 
 
-*整理：2026-12-17 · 共 107 份（基础 19 + 专题 88）*
-*文件名链到本地总结，原文链到出处；下表 100 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 80 行；清单 80 份里 78 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 80 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
+*整理：2026-12-27 · 共 110 份（基础 19 + 专题 91）*
+*文件名链到本地总结，原文链到出处；下表 103 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 83 行；清单 83 份里 81 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 80 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
 
 
 ---
@@ -94,6 +94,9 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 105 | [uber-ai-native-guide.md](./uber-ai-native-guide.html) | [原文](https://x.com/praveenTweets/status/2135804411939373299) | Praveen Neppalli《Uber 2026 AI-native 之旅》导读：问题接力链（采用→成本→Software Factory→ADR 安全→7,000 skills→Agentic Pods→Vibe），90%+ PR 来自 agent，workflow 是安全单位；五条线对照表 | ★★★★☆ |
 | 106 | —（导读学习时补） | [原文](https://x.com/i/article/2114299133674565632) | m4lka《Harness, Loops, Graphs》：harness/loop/graph 是梯子不是菜单，7 级从 Chat 到系统每层学习；检查只和最弱证据一样强、按撤销代价设门、教训落在拥有它的层 | ★★★★☆ |
 | 107 | —（导读学习时补） | [原文](https://x.com/i/article/2136869084155572224) | 我喜欢秋天《一文读懂 Agent RSI（Harness 自进化）》：六层谱系（GEPA prompt→记忆→工作流→程序→自身代码→进化机制）、GEPA 反思变异+逐样本 Pareto、四红线（隐藏测试集/多维门控/防 prompt 膨胀/安全锁代码层） | ★★★★☆ |
+| 108 | —（导读学习时补） | [原文](https://blog.cloudflare.com/code-mode-mcp/) | Cloudflare《Code Mode》+ Anthropic《Code execution with MCP》配对：2,500+ endpoint 收进 search/execute 两 tool 约 1,000 token、渐进披露 150k→2k；与 #101 脑手分离同构，PingPilot runner 与 Code Mode 两极对照 | ★★★★☆ |
+| 109 | —（导读学习时补） | [原文](https://www.anthropic.com/institute/scaling-agents) | Anthropic《Evidence from scaling agents》+ political economy：43,000 agent vs 5,300 员工、第三条 scaling 轴 λ 0.38–0.91、规则只加不删；接 #101 与 PingPilot 权限设计 | ★★★★☆ |
+| 110 | —（导读学习时补） | [原文](https://arxiv.org/abs/2512.08296) | Google/MIT《Towards a Science of Scaling Agent Systems》：串行多代理 -39%~-70%、误差放大 17.2× vs 4.4×、45% 饱和阈值、87% 选对架构；easy-helix 拆分判据 | ★★★★☆ |
 
 ## 四、方法论文档（17，X 帖提炼）
 
