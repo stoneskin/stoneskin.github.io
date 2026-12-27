@@ -3,8 +3,8 @@
 [← 返回首页](../../index.html)
 
 
-*整理：2026-12-27 · 共 110 份（基础 19 + 专题 91）*
-*文件名链到本地总结，原文链到出处；下表 103 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 83 行；清单 83 份里 81 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 80 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
+*整理：2026-12-27 · 共 111 份（基础 19 + 专题 92）*
+*文件名链到本地总结，原文链到出处；下表 104 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 84 行；清单 84 份里 82 份有行（#35、#54 只在清单；#23、#27、#28 各占导读 + 摘要两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 80 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）*
 
 
 ---
@@ -97,6 +97,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 108 | —（导读学习时补） | [原文](https://blog.cloudflare.com/code-mode-mcp/) | Cloudflare《Code Mode》+ Anthropic《Code execution with MCP》配对：2,500+ endpoint 收进 search/execute 两 tool 约 1,000 token、渐进披露 150k→2k；与 #101 脑手分离同构，PingPilot runner 与 Code Mode 两极对照 | ★★★★☆ |
 | 109 | —（导读学习时补） | [原文](https://www.anthropic.com/institute/scaling-agents) | Anthropic《Evidence from scaling agents》+ political economy：43,000 agent vs 5,300 员工、第三条 scaling 轴 λ 0.38–0.91、规则只加不删；接 #101 与 PingPilot 权限设计 | ★★★★☆ |
 | 110 | —（导读学习时补） | [原文](https://arxiv.org/abs/2512.08296) | Google/MIT《Towards a Science of Scaling Agent Systems》：串行多代理 -39%~-70%、误差放大 17.2× vs 4.4×、45% 饱和阈值、87% 选对架构；easy-helix 拆分判据 | ★★★★☆ |
+| 111 | —（导读学习时补） | [原帖](https://x.com/FishWoWaterA/status/2137102686830899375) | 我喜欢秋天《Context Engineering：Codex 与 Claude Code Compaction》：允许遗忘但须可找回、可恢复性决定压缩上限；Codex 三路径源码级拆解、Claude Code 分层压缩、评估五指标不看压缩率 | ★★★★☆ |
 
 ## 四、方法论文档（17，X 帖提炼）
 
