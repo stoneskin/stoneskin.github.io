@@ -1,8 +1,8 @@
 # Cloudflare《Code Mode》+ Anthropic《Code execution with MCP》导读
 
-［← 返回学习清单］(./index.md)
+[← 返回学习清单](./index.html)
 
-> **原文**：Cloudflare，2026-02-20，［Code Mode: give agents an entire API in 1,000 tokens］(https://blog.cloudflare.com/code-mode-mcp/)；Anthropic，2025-11-04，［Code execution with MCP: Building more efficient agents］(https://www.anthropic.com/research/code-execution-with-mcp)（清单 #100 已收，本条配对读）
+> **原文**：Cloudflare，2026-02-20，[Code Mode: give agents an entire API in 1,000 tokens](https://blog.cloudflare.com/code-mode-mcp/)；Anthropic，2025-11-04，[Code execution with MCP: Building more efficient agents](https://www.anthropic.com/research/code-execution-with-mcp)（清单 #100 已收，本条配对读）
 > **分级**：［对照正文］——Cloudflare 的 search/execute 机制与 Anthropic 的渐进披露、隐私 tokenize 两处值得对着原文读；token 数字与营销口径、Get started 配置段摘要即可，本页已写到能独立成立
 > **编号**：第 108 份
 > **口径提醒**：两篇都是厂商讲自家方案的一手账。Cloudflare 的 99.9% 对的是假想基线（见精读层第 5 节），Anthropic 的 98.7% 是示例场景；数字看机制不看百分比。两家独立收敛到同一解法，这一点本身比任何单个数字更可信。
