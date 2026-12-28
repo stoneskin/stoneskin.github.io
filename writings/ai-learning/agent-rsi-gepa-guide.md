@@ -1,8 +1,8 @@
 # 我喜欢秋天《一文读懂 Agent RSI（Harness 自进化）》导读
 
-［← 返回学习清单］(./index.md)
+[← 返回学习清单](./index.html)
 
-> **原文**：我喜欢秋天（@FishWoWaterA），2026-12-26，［万字长文：一文读懂 Agent RSI（Harness 自进化）——六层谱系、GEPA 完整推演与工程落地教程］(https://x.com/i/article/2136869084155572224)；一手核对：Agrawal et al.，［GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning］(https://arxiv.org/abs/2507.19457)（arXiv:2507.19457，ICLR 2026 Oral）
+> **原文**：我喜欢秋天（@FishWoWaterA），2026-12-26，[万字长文：一文读懂 Agent RSI（Harness 自进化）——六层谱系、GEPA 完整推演与工程落地教程](https://x.com/i/article/2136869084155572224)；一手核对：Agrawal et al.，[GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457)（arXiv:2507.19457，ICLR 2026 Oral）
 > **分级**：［对照正文］——六层谱系的修改半径、GEPA 逐样本 Pareto 与四红线值得对着原文读；教学示例的构造矩阵与落地清单细节摘要即可，本页已写到能独立成立
 > **编号**：第 107 份
 > **口径提醒**：原文是教程向二手综合、无一手实验，六层谱系是作者按思想整理的坐标系、论文间未必有继承关系；GEPA 数字本页已核到原论文 Table 1/3（Qwen3-8B），口径见精读层第 5 节。原文表格/图为图片，文本抓取读不到——本页数字以论文为准，不以图为准。
