@@ -138,3 +138,7 @@ Managed Agents 是 meta-harness：对"Claude 未来需要什么具体 harness"�
 ### 11. 细读指引
 
 对照正文时重点抠三处原句：开头 "harnesses encode assumptions about what Claude can't do on its own" 与 context anxiety 例子；第三刀 "make sure the tokens are never reachable from the sandbox" 及窄 scope 为什么不够的推理；第 5 节 "only guarantee that the session is durable and available for interrogation"——保证清单越短，接口活得越久。讲回时能讲清三问（假设过期判据、三接口保证边界、凭证结构隔离）加一处 PingPilot 对照，即算过关。
+
+### Stone 的讲回判断（2026-12-26，据记录转述）
+
+讲回清账时 Stone 的判断：brain/hands 解耦靠 session/harness/sandbox 三个接口，凭证绑资源与 vault、不进 sandbox，session 是日志不是 context。这套形状是他给 PingPilot 定 runner 边界与 easy-helix Gate 2 衰减的参照。
