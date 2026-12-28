@@ -116,3 +116,5 @@ Cloudflare 横向对比一节值得扫：client-side Code Mode 要 agent 自带 
 ### 10. 细读指引
 
 对照正文抠三处：Cloudflare "The footprint stays fixed, no matter how many API endpoints exist"——卖点是固定性不是百分比；Anthropic "LLMs are adept at writing code" 一句——全部论证的地基，模型写代码能力就是编排载体的选型依据；Anthropic 结尾代价段——厂商明说 sandbox/限额/监控是实现成本。讲回时能讲清三问（省什么、代价转移到哪、何时不用）加一处 PingPilot 两极对照，即算过关。
+
+个人判断见学习笔记：[工具太多怎么办：动态 list、白名单 runner，还是 Code Mode](../learning-notes/tool-list-vs-code-mode-note.html)。
