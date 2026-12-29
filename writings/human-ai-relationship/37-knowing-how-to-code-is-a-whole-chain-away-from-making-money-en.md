@@ -4,6 +4,8 @@
 
 ---
 
+![Coding is one link in the chain: demand, coding, pricing, distribution, support, trust — coding gets all the attention because its feedback is fastest](../essay-37-chain-en.webp)
+
 I recently read two posts about the one-person company (OPC): one gives the diagnosis, the other writes the prescription. Read together, they get interesting.
 
 The first is by changkongx (@changkongx), addressed to people who want to run a one-person company. The programmer who loses a job and goes solo always builds the same first products: English-learning apps, habit check-ins, bookkeeping, note tools. Not because those needs don't exist, but because those ideas sit closest to one's own cognitive boundary — handy, buildable, plausibly wanted. The real shortfall isn't technical; it's the whole commercial chain: demand insight (who pays for what), product abstraction (trade-offs, not feature piles), commercialization (pricing, acquisition, distribution), customer service and ongoing operations. Coding is one link in that chain, but the most deterministic one with the most positive feedback, so people pour everything into it and avoid the unfamiliar links. Add solo decision-making with self-approval, and you get half a year of building in seclusion, then a launch nobody uses. His remedy reverses the order: validate real demand in communities and competitor comment sections first, test willingness to pay as lightly as possible, then build.
