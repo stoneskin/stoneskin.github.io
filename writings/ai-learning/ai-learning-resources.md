@@ -255,6 +255,7 @@ Stone 是动手型学习者，这 19 篇全是文章、没有动手项。建议�
 ---
 
 ## 变更记录
+- **2026-12-29（#94 已读 + 讲回）**：站内清单同步私仓——第 94 份 Anthropic《The components of agent memory》Stone 原文与摘要都读过，状态已推待读→已读；讲回落导读「Stone 讲回」节（dreaming 离线整理是唯一印象深刻处，先想到 Agent/OpenCode/GitHub CI 如何实现，open-memex 无离线整理、session 前后触发稳定性不够；小沐补充分开标注）；目录补 #94 行（导读此前已上站、目录漏行）并校准目录计数；离线整理方案 Stone 拍板写进 open-memex backlog。清单仍 113 份。
 - **2026-12-28（DAIR digest 折进）**：DAIR.AI《Top AI Papers of the Week》（2026-12-27，10 篇）Stone 定折进为主、不占新号——Swarms 并入 #110、Self-Induced Livelock 并入 #111、RHE 并入 #107、MemoraX W1 并入 #77（数字为 digest 转述口径、未核一手）；PAWL skill 扣留对照机制记 agents-skills TODO 候选；其余 5 篇候选池一行记录与完整拆解见私仓 summaries/dair-ai-top-papers-digest-2026-12-27.md。清单仍 113 份。
 - **2026-12-28**：补第 113 份 Ehrenberg et al.《Senior SWE-bench》（Stone 经 @ChuckBass8808 帖批入并建导读——需求 underspecified 是常态、正确≠品味两轴，easy-helix 设计前提的实证）。新增后清单共 113 份（基础 19 + 专题 94）。
 - **2026-12-27（晚）**：补第 111 份 FishWoWaterA《Context Engineering：Codex 与 Claude Code Compaction》（Stone 批入——压缩机制本身，允许遗忘但须可找回）；宝玉 shift left 解释帖并入 #81 作中文解释配读（Stone 强调讲得清楚、不是零增量）；X Pulse《8 种核心 Agent 记忆架构》不占号、并入 #77 作 open-memex 对照记录；awesome-evals 八份值得收的并入 #102 作选材池记录、不逐份占号。新增后清单共 111 份（基础 19 + 专题 92）。
