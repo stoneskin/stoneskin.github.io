@@ -134,3 +134,26 @@ Stone 原文与摘要都读了一遍，定为已读。他的讲回：
 - 前提缺口：dreaming 对照纠错要 transcript 全量可回查（provenance）；open-memex 现在只存提炼条目，这一前提还没齐。
 
 Stone 已拍板：把离线整理方案写进 open-memex backlog（另行落，不在本导读展开）。
+
+## 对照阅读：Amit Shekhar《The Complete Guide to Agent Memory》（2026-12-30 并入，不占新号）
+
+> **来源**：Amit Shekhar（@amitiitbhu）2026-12-29 X 长文，[原文链接](https://x.com/amitiitbhu/status/2137892584437829668)。入门教程口径，数字均为转引（Mem0、Reflexion、LongMemEval 等各论文/厂商公开口径），无一手新测量；并入本条作对照阅读，#94 状态不变。
+
+叙事结构是 remember / forget / learn 三分：working / session / long-term 三层（长期再分 semantic / episodic / procedural，老化方式不同）；写入带 user / source / conversation / importance / valid_from / valid_until 字段，任务中 tool 写 + 任务后后台抽；遗忘四法（compaction、decay、replacement、deletion 级联删派生物）；学习三法（reflection、Reflexion 式失败 lesson、Voyager 式 skill 库）；多 agent 共享记忆的谁写 / 谁读 / 谁改三规则；失败模式与 LongMemEval 五能力测试收尾。
+
+与本条及 open-memex 对照：
+
+- **dreaming 印证**：文中「任务后后台抽笔记 + reflection 每日 job」正是本条 dreaming 离线整理、也是 Stone 讲回里点出的缺口——两篇独立指向同一结论：整理不该挂在 session 前后，离线跑。
+- **provenance 印证**：写入字段里的 conversation（回原文指针）与 deletion 必须级联删原文 / 摘要 / embedding / 派生 lesson，正是本条「transcript 是纠错 ground truth」的前提缺口——没有 provenance，纠错和删除都做不干净。
+- **分工差异**：本条是厂商一手实验（判断归模型、整理归离线，有对照数据）；Amit 这篇是教学拼图（Generative Agents / MemGPT / Reflexion / Voyager 串联），价值在 remember / forget / learn 的对外讲解顺序，不在新机制。#77 架构蓝图 + 本条实验 + 这篇叙事，三者对照读即可，不必单独占号。
+
+## 对照阅读：Nova《Personal Agent 的长期记忆该如何设计？》（2026-12-30 并入，不占新号）
+
+> **来源**：Nova（@yang_unplugged，前字节 AI 产品经理）2026-12-30 X 长文，[原文链接](https://x.com/yang_unplugged/status/2138170802310922482)。产品实践经验沉淀，启发式而非测量；开头「原子记忆准确率与召回率均达 90%+」无样本、无方法、无基线，属自报数字，不能引用。范围是生活型 Personal Agent（含主动推荐场景），与 open-memex 的工作 / 编码 agent 记忆有错位，推荐场景那部分不迁移；并入本条作对照阅读，#94 状态不变。
+
+7 个问题要点：①分类颗粒度——别建人工分类树 / 聚类，让模型按「目标 / 项目」生成话题组（跑步 + 跑鞋 + 饮食合并为「半马备赛」，不拆三组）；②存储层与活跃层拆开——存储不限量记一生，注入只挑风格类 + 近 2–3 个月话题，分清「老但一直在用」和「老且不用了」；③冲突处理——负反馈单独列出让模型容易看到，活跃层记录前后变化，冲突分三类（见下）；④不要过度推断——忠实记录表达，推断属性做推荐不如直接用原始信息，错推伤害极大；⑤更新时回读全部历史再决定删 / 复写 / 新增；⑥更新频率防抖降噪——别每天更新，攒几天跨日合并；⑦让模型自己设计记忆流程当前不靠谱（引 DejaVuBench，见 #102 池）。
+
+与本条及 open-memex 对照——框架层与本条、#77、Amit 对照重叠（存储 vs 注入拆开 ≈ zones + 注入预算，不过度推断与敏感属性不推断同向），真增量两条机制，Amit 与本条都没写细：
+
+- **负反馈一等公民 + 冲突三分类**：「别再推了」单独成层，且区分伪兴趣证伪 / 审美与认知升级 / 阶段性暂停与约束。open-memex 现在处理「用户否定旧记忆」没有显式分类，阶段性暂停（「最近三个月别推 X」）和永久证伪混在一起会误杀。capture 与 dreaming 都用得上，已抽进 open-memex 设计候选。
+- **dreaming 节奏的防抖 + 防漂移**：跨日复现才算真关注，单日噪音沉底；LLM 重写是有损压缩，每天重压一个月细节磨糊（drift），重写次数本身是损耗。这补上 Stone 讲回里 dreaming 条目缺的 cadence 设计，与 VOI 两问是同一把尺子的时间维度版，已抽进 open-memex 设计候选。
