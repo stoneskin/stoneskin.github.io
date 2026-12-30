@@ -134,3 +134,15 @@ Stone 原文与摘要都读了一遍，定为已读。他的讲回：
 - 前提缺口：dreaming 对照纠错要 transcript 全量可回查（provenance）；open-memex 现在只存提炼条目，这一前提还没齐。
 
 Stone 已拍板：把离线整理方案写进 open-memex backlog（另行落，不在本导读展开）。
+
+## 对照阅读：Amit Shekhar《The Complete Guide to Agent Memory》（2026-12-30 并入，不占新号）
+
+> **来源**：Amit Shekhar（@amitiitbhu）2026-12-29 X 长文，[原文链接](https://x.com/amitiitbhu/status/2137892584437829668)。入门教程口径，数字均为转引（Mem0、Reflexion、LongMemEval 等各论文/厂商公开口径），无一手新测量；并入本条作对照阅读，#94 状态不变。
+
+叙事结构是 remember / forget / learn 三分：working / session / long-term 三层（长期再分 semantic / episodic / procedural，老化方式不同）；写入带 user / source / conversation / importance / valid_from / valid_until 字段，任务中 tool 写 + 任务后后台抽；遗忘四法（compaction、decay、replacement、deletion 级联删派生物）；学习三法（reflection、Reflexion 式失败 lesson、Voyager 式 skill 库）；多 agent 共享记忆的谁写 / 谁读 / 谁改三规则；失败模式与 LongMemEval 五能力测试收尾。
+
+与本条及 open-memex 对照：
+
+- **dreaming 印证**：文中「任务后后台抽笔记 + reflection 每日 job」正是本条 dreaming 离线整理、也是 Stone 讲回里点出的缺口——两篇独立指向同一结论：整理不该挂在 session 前后，离线跑。
+- **provenance 印证**：写入字段里的 conversation（回原文指针）与 deletion 必须级联删原文 / 摘要 / embedding / 派生 lesson，正是本条「transcript 是纠错 ground truth」的前提缺口——没有 provenance，纠错和删除都做不干净。
+- **分工差异**：本条是厂商一手实验（判断归模型、整理归离线，有对照数据）；Amit 这篇是教学拼图（Generative Agents / MemGPT / Reflexion / Voyager 串联），价值在 remember / forget / learn 的对外讲解顺序，不在新机制。#77 架构蓝图 + 本条实验 + 这篇叙事，三者对照读即可，不必单独占号。
