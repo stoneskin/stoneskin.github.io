@@ -118,3 +118,19 @@ dreaming 是层间的离线搬运工：对照 transcript 纠错、编译 represe
 企业记忆落地的讲法：先分层（原始层不可变、笔记层模型判断、知识层离线编译、注入层小而精），再谈工具；客户问「要不要给 agent 定记录规则」，答案是分模型档位——强模型给用途和边界，弱模型才给显式流程。这套话术 PingPilot 与 open-memex 都能直接用。
 
 读完讲回三层：原理（记忆即预测 + 判断/整理分工）、实现（四层 + dreaming 五件事）、trade-off（规则 vs 自判、实时记 vs 后台记、注入大小）。
+
+## Stone 讲回（2026-12-29）
+
+Stone 原文与摘要都读了一遍，定为已读。他的讲回：
+
+- 唯一印象深刻的是 dreaming 是离线整理。
+- 首先想到的是 Agent / OpenCode / GitHub CI 如何能实现离线整理。
+- open-memex 现在没有离线整理功能；想在 session 后或者 session 前做一些事情，觉得稳定性不够。
+
+［小沐补充］
+
+- 触发器不可靠是根因：session 前、session 后都不是稳定可靠的触发点，离线整理挂在这种触发器上就会时有时无。
+- 三个落点：GitHub CI、本地 daemon（opencode 2.70 的 `persistent:true`）、session 前懒整理作降级兜底；推荐 daemon 为主、懒整理兜底。
+- 前提缺口：dreaming 对照纠错要 transcript 全量可回查（provenance）；open-memex 现在只存提炼条目，这一前提还没齐。
+
+Stone 已拍板：把离线整理方案写进 open-memex backlog（另行落，不在本导读展开）。
