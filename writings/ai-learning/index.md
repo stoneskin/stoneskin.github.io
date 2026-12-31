@@ -3,8 +3,8 @@
 [← 返回首页](../../index.html)
 
 
-*整理：2026-12-30 · 共 114 份（基础 19 + 专题 95）*
-*文件名链到本地总结，原文链到出处；下表 115 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 95 行；清单 114 份里 93 份有行（#35、#54、#81–#92、#95–#98、#100、#103、#104 只在清单；#23、#27、#28、#40 各占两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 94 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）；状态列（2026-12-28 加）：未读 / 已推待读 / 已读 / 已讲回 / 内化 / 跳过 / 豁免 / 搁置（读过一部分或主动暂停，不催不重推），双推推出当场改已推待读，读完、讲回、跳过当场更新，不凭记忆，没记录的按未读*
+*整理：2026-12-30 · 共 115 份（基础 19 + 专题 96）*
+*文件名链到本地总结，原文链到出处；下表 116 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 96 行；清单 115 份里 94 份有行（#35、#54、#81–#92、#95–#98、#100、#103、#104 只在清单；#23、#27、#28、#40 各占两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 95 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）；状态列（2026-12-28 加）：未读 / 已推待读 / 已读 / 已讲回 / 内化 / 跳过 / 豁免 / 搁置（读过一部分或主动暂停，不催不重推），双推推出当场改已推待读，读完、讲回、跳过当场更新，不凭记忆，没记录的按未读*
 
 
 ---
@@ -103,6 +103,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 112 | [conformal-prediction-guide.md](./conformal-prediction-guide.html) | [arXiv 原文](https://arxiv.org/abs/2107.07511) | ［盲点］Angelopoulos & Bates《Conformal Prediction》：任何模型套校准层，点预测变带覆盖率保证的集合；边际覆盖口径、exchangeability 失效、弃权门理论版 | 已推待读 | ★★★★☆ |
 | 113 | [senior-swe-bench-guide.md](./senior-swe-bench-guide.html) | [arXiv 原文](https://arxiv.org/abs/2612.35119) · [原帖](https://x.com/ChuckBass8808/status/2137203347354697851) | Ehrenberg et al.《Senior SWE-bench》：指令 underspecified 的 senior 任务评测，verification agent 现写测试 + taste judge；正确 60.7% 算品味只剩 34.6%，effort 只涨正确不涨品味 | 已推待读 | ★★★★★ |
 | 114 | [general-vs-specialized-models-guide.md](./general-vs-specialized-models-guide.html) | [原文](https://x.com/ez4yzs/status/2138284780982833166) | 爱比特《通用模型与专用模型》：六年路线之争四规律，自动验收尺子决定通用进化速度，两头扩张中间受挤；新产业一节最薄 | 已推待读 | ★★★★☆ |
+| 115 | [llm-as-a-judge-guide.md](./llm-as-a-judge-guide.html) | [原文](https://hamel.dev/blog/posts/llm-judge/) | Hamel Husain《Using LLM-as-a-Judge》导读：Critique Shadowing 七步，专家二值 Pass/Fail 加 critique、judge 迭代收敛、held-out 标注算 TPR/TNR 不算 agreement（失败率 5% 时全 Pass 也有 95% agreement）；一 judge 一 failure mode，对 thinktank judge 校准与 exam runner | 已推待读 | ★★★★☆ |
 
 ## 四、方法论文档（17，X 帖提炼）
 
