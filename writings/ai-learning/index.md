@@ -4,7 +4,7 @@
 
 
 *整理：2026-12-30 · 共 114 份（基础 19 + 专题 95）*
-*文件名链到本地总结，原文链到出处；下表 114 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 94 行；清单 114 份里 92 份有行（#35、#54、#81–#93、#95–#98、#100、#103、#104 只在清单；#23、#27、#28、#40 各占两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 93 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）；状态列（2026-12-28 加）：未读 / 已推待读 / 已读 / 已讲回 / 内化 / 跳过 / 豁免 / 搁置（读过一部分或主动暂停，不催不重推），双推推出当场改已推待读，读完、讲回、跳过当场更新，不凭记忆，没记录的按未读*
+*文件名链到本地总结，原文链到出处；下表 115 行：总纲 1 行、基础十九篇 19 行（无本地文件、原文直链）、其余 95 行；清单 114 份里 93 份有行（#35、#54、#81–#92、#95–#98、#100、#103、#104 只在清单；#23、#27、#28、#40 各占两行），其余为站内补充（非清单，不编号）；本站 .md 文件现为 94 个；编号 = 清单编号（第 N 份）；推荐度按对 AI Solutions Architect 目标的重要性与价值打分（中立，不按个人喜好）：★★★★★ 核心必读、★★★★☆ 值得精读、★★★☆☆ 值得一读、★★☆☆☆ 查阅参考、★☆☆☆☆ 了解即可，总纲行不打分；基础十九篇推荐度按分级折算（对照正文 ★★★★☆、摘要 ★★★☆☆、摘要（低优先）★★☆☆☆、概念即可 ★☆☆☆☆）；状态列（2026-12-28 加）：未读 / 已推待读 / 已读 / 已讲回 / 内化 / 跳过 / 豁免 / 搁置（读过一部分或主动暂停，不催不重推），双推推出当场改已推待读，读完、讲回、跳过当场更新，不凭记忆，没记录的按未读*
 
 
 ---
@@ -88,6 +88,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 78 | [embeddings-explained-guide.md](./embeddings-explained-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/erHVvyUb) | Ayesha Shafique《Embeddings Explained in 30 seconds》导读：8 点速查表 + 治理 3 点（向量可还原、语言选型、模型选型定栈）；原图细读已记，图文件未存进本站 | 未读 | ★★★☆☆ |
 | 79 | [langgraph-mcp-architecture-guide.md](./langgraph-mcp-architecture-guide.html) | [LinkedIn 帖子](https://lnkd.in/p/eQdQwpF2) | Zarnappa Earnoor《LangGraph + MCP》导读：五层生产架构，LangGraph 管编排、MCP 管连接，两者互补；原图细读已记，图文件未存进本站 | 未读 | ★★★☆☆ |
 | 80 | [sim-memory-guide.md](./sim-memory-guide.html) | [arXiv 论文](https://arxiv.org/abs/2611.18856) | Google《Self-Improvement Memory Enables Continual Recursive Self-Improvement》导读：CRSI + SIM，harness 优化从旧 harness 继续、权重冻结；coding 十组 +2.36 分（p=0.003）；只记 root cause 输给完整 SIM | 未读 | ★★★★☆ |
+| 93 | [enterprise-agent-permissions-guide.md](./enterprise-agent-permissions-guide.html) | [原文](https://x.com/i/article/2132433887242620928) | shane wei《讲透企业级 Agent 权限落地》导读：模型零安全裁决权，四层架构（模型只管问什么→MCP 网关查身份→会话注入→引擎 RLS 硬锁）+ 5 个上线暗坑（连接池串权最隐蔽）+ 3 个开放难题；Ethan 六机制归位，PingPilot runner 对照 | 已讲回 | ★★★★☆ |
 | 94 | [components-of-agent-memory-guide.md](./components-of-agent-memory-guide.html) | [原文](https://www.anthropic.com/research/components-of-agent-memory) | Anthropic《The components of agent memory》导读：记忆四层（transcripts→notes→representations→injected context）+ dreaming 离线整理五件事；记忆即预测、规则害强模型、注入顶层 200 行/25KB；open-memex 对照与 Stone 讲回（2026-12-29，dreaming 离线整理落点） | 已读 | ★★★★☆ |
 | 99 | [building-effective-agents-guide.md](./building-effective-agents-guide.html) | [原文](https://www.anthropic.com/research/building-effective-agents) | Anthropic《Building effective agents》导读：workflow vs agent 看控制流归属、复杂度阶梯（单次调用→五种 workflow 模式→自主 agent）、ground truth 与停止条件、三原则（简单/透明/ACI）；五种模式对照表 + PingPilot/easy-helix 映射 | 已讲回 | ★★★★☆ |
 | 101 | [managed-agents-guide.md](./managed-agents-guide.html) | [原文](https://www.anthropic.com/research/managed-agents) | Anthropic《Scaling Managed Agents》导读：harness 假设过期（context anxiety）、session/harness/sandbox 三接口保证边界、凭证结构性够不着 sandbox；PingPilot runner 边界与 easy-helix 假设分界对照 | 已讲回 | ★★★★☆ |
