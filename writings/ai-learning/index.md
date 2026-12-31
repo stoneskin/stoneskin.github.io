@@ -103,7 +103,7 @@ systemdesign.one 19 篇深度文章（@0xSilver_Time 2026-10-14 推文串），�
 | 112 | [conformal-prediction-guide.md](./conformal-prediction-guide.html) | [arXiv 原文](https://arxiv.org/abs/2107.07511) | ［盲点］Angelopoulos & Bates《Conformal Prediction》：任何模型套校准层，点预测变带覆盖率保证的集合；边际覆盖口径、exchangeability 失效、弃权门理论版 | 已推待读 | ★★★★☆ |
 | 113 | [senior-swe-bench-guide.md](./senior-swe-bench-guide.html) | [arXiv 原文](https://arxiv.org/abs/2612.35119) · [原帖](https://x.com/ChuckBass8808/status/2137203347354697851) | Ehrenberg et al.《Senior SWE-bench》：指令 underspecified 的 senior 任务评测，verification agent 现写测试 + taste judge；正确 60.7% 算品味只剩 34.6%，effort 只涨正确不涨品味 | 已推待读 | ★★★★★ |
 | 114 | [general-vs-specialized-models-guide.md](./general-vs-specialized-models-guide.html) | [原文](https://x.com/ez4yzs/status/2138284780982833166) | 爱比特《通用模型与专用模型》：六年路线之争四规律，自动验收尺子决定通用进化速度，两头扩张中间受挤；新产业一节最薄 | 已推待读 | ★★★★☆ |
-| 115 | [llm-as-a-judge-guide.md](./llm-as-a-judge-guide.html) | [原文](https://hamel.dev/blog/posts/llm-judge/) | Hamel Husain《Using LLM-as-a-Judge》导读：Critique Shadowing 七步，专家二值 Pass/Fail 加 critique、judge 迭代收敛、held-out 标注算 TPR/TNR 不算 agreement（失败率 5% 时全 Pass 也有 95% agreement）；一 judge 一 failure mode，对 thinktank judge 校准与 exam runner | 已推待读 | ★★★★☆ |
+| 115 | [llm-as-a-judge-guide.md](./llm-as-a-judge-guide.html) | [原文](https://hamel.dev/blog/posts/llm-judge/) | Hamel Husain《Using LLM-as-a-Judge》导读：Critique Shadowing 七步，专家二值 Pass/Fail 加 critique、judge 迭代收敛、held-out 标注算 TPR/TNR 不算 agreement（失败率 5% 时全 Pass 也有 95% agreement）；一 judge 一 failure mode，对 thinktank judge 校准与 exam runner | 已讲回 | ★★★★☆ |
 
 ## 四、方法论文档（17，X 帖提炼）
 
