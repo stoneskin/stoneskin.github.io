@@ -109,3 +109,15 @@ judge 与专家 agreement 可接受后，跑真实或合成交互，**只在未�
 ### 细读指引
 
 精读 Step 3、Step 5 的 agreement 警告框、FAQ 验证一问；其余本页摘要已独立成立。读完讲回三层：原理（为什么二值加 critique、agreement 为什么骗人）、实现（train/dev/test 怎么切、TPR/TNR 怎么算、迭代怎么收敛）、trade-off（通用 judge vs 专职 judge、agreement vs TPR/TNR、人工标注成本 vs judge 可信度，各自代价）。
+
+### Stone 讲回（2026-12-30，读原文后）
+
+文章稍微有点长，但是叙事其实挺简单。第一步就是找专家建数据集——程序员并不一定是专家。对我来说 PingPilot 是写给自己用的，我既是专家也是程序员；但是如果给别的 team 做其他的 project，还是要根据用户找到真正的专家，并按照他们的要求和实际情况来建数据集。
+
+他提到一点：模拟的数据集或者拼装的数据集其实也非常有效。让我想到我们要建的黄金数据集——让专家来评审，然后再修，迭代收敛。
+
+导读主要提到了 thinktank 与 exam runner，但是我心里想的却是 PingPilot：我现在正在建 PingPilot work on tickets 的实际工作 case，这将是我的黄金数据集。
+
+他的步骤 6 还进行了误差分析，这种分析可以让你更明白修改和改进的方向。总之，这种过程永远不会结束，我们会不断地周期性重复来不断进步。
+
+［小沐注：讲回落点与导读对照节不同——Stone 把方法的第一落点放在 PingPilot 的 ticket case 黄金数据集上，thinktank/exam runner 是次位。］
