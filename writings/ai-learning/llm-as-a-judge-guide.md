@@ -4,7 +4,7 @@
 
 > **原文**：Hamel Husain，[Using LLM-as-a-Judge For Evaluation: A Complete Guide](https://hamel.dev/blog/posts/llm-judge/)（2024-10-29 发布，2026-09-01 更新）
 > **分级**：［对照正文］——Step 3 二值判定、Step 5 迭代收敛、FAQ 的 train/dev/test 验证法对照原文读；数据集构建、error analysis、FAQ 其余摘要即可，本页已写到能独立成立
-> **编号**：第 115 份（2026-12-27 先并入 #102 作补充材料，2026-12-30 Stone 定单独立号）；对照阅读 FishWoWaterA《从 LLM-as-a-Judge 到 Agent-as-a-Judge》2026-12-30 并入精读层第 8 节（待读）
+> **编号**：第 115 份（2026-12-27 先并入 #102 作补充材料，2026-12-30 Stone 定单独立号）；对照阅读 FishWoWaterA《从 LLM-as-a-Judge 到 Agent-as-a-Judge》2026-12-30 并入精读层第 8 节（2026-12-31 已讲回）
 > **口径提醒**：帮 30+ 家公司搭评测系统的咨询实账，不是论文；Honeycomb 三轮迭代 >90% agreement 是单案例自报，数据集约 50% 失败、类别均衡。收的是流程与验证口径，不收数字的普适性。
 
 ## 导读层
@@ -92,9 +92,9 @@ judge 与专家 agreement 可接受后，跑真实或合成交互，**只在未�
 
 **一 judge 一 failure mode 对两处都成立**：thinktank 现在是一个 judge 综合裁决，拆成「前提错误」「证据不足」「与已定纪律冲突」等专职检查，各自可验；exam 的 rubric 多维打分同理。拆的前提是先有 error analysis 数据知道哪类失败最突出，不要凭想象拆。
 
-### 8. 对照阅读：FishWoWaterA《从 LLM-as-a-Judge 到 Agent-as-a-Judge：Agent 任务的验收方法》［2026-12-30 并入，待读］
+### 8. 对照阅读：FishWoWaterA《从 LLM-as-a-Judge 到 Agent-as-a-Judge：Agent 任务的验收方法》［2026-12-30 并入，2026-12-31 已讲回］
 
-> 原文：FishWoWaterA（#111 compaction 作者），[X 长文](https://x.com/i/article/2138288856479027201)（2026-12-30；推文引子 [status/2138294087640043863](https://x.com/FishWoWaterA/status/2138294087640043863)）。Stone 定并入本条作对照阅读，不单独立号；本节待读，#115 状态保持已讲回（Hamel 正文已讲回）。
+> 原文：FishWoWaterA（#111 compaction 作者），[X 长文](https://x.com/i/article/2138288856479027201)（2026-12-30；推文引子 [status/2138294087640043863](https://x.com/FishWoWaterA/status/2138294087640043863)）。Stone 定并入本条作对照阅读，不单独立号；本节 2026-12-31 已讲回（讲回见文末），#115 状态已讲回。
 > 与 Hamel 的分工：Hamel 讲怎么校准 judge（数据集、专家标注、TPR/TNR）；本篇讲 judge 的形态选择与信息设计——先定它能看到什么、信息由谁提供，再选模型。两篇拼起来才是完整的验收设计。
 
 **一句话**：验收不可靠的根源通常不是模型不够强，而是 judge 看到的信息不够、或信息来自被验收者自己——成功与失败在记录里长得一样时，再强的模型也分不出来。
@@ -145,3 +145,19 @@ judge 与专家 agreement 可接受后，跑真实或合成交互，**只在未�
 他的步骤 6 还进行了误差分析，这种分析可以让你更明白修改和改进的方向。总之，这种过程永远不会结束，我们会不断地周期性重复来不断进步。
 
 ［小沐注：讲回落点与导读对照节不同——Stone 把方法的第一落点放在 PingPilot 的 ticket case 黄金数据集上，thinktank/exam runner 是次位。］
+
+### Stone 讲回：Fish 对照节（2026-12-31，读原文后）
+
+LLM-as-a-judge 和 agent-as-a-judge 的区别在于：LLM judge 用已知的信息来判断；agent judge 则会自行调用工具来查证。
+
+一般现在我们的验收，包括 easy-helix，都是用自己执行任务的 agent 来验收。有时候我手动也会调用另外一个模型来验收，或者做 PR；还有一种做法是启动另一个 agent 来查证，比如让它去读 PR，或者用 GitHub Copilot 去读 PR 进行 code review。这其实就是 LLM judge——用已知信息让同样的 LLM 来判断，这种方式是最不可靠的，因为它相当于自己验收自己，会过于相信自己，或者因自我偏好引起误判，甚至把自己的话当成证据。
+
+如果用 agent judge，它会独立去查，不依赖现有信息，而是根据原始资料来验证结果是否正确。当然，用 agent 做验证代价更高，而且它能达到多少提升，在于这个 agent 能否可靠地取得有用的信息。
+
+另外，loop 里面由人 drive 的 loop 可以达到不同的价值，用 agent 作为 judge 也是可以做到的；但是想要实现自动循环，这个 judge 就稍微复杂一些。
+
+在 PingPilot 里面，它以 ticket 和 state 为 drive，使用了不同的 agent，比如分析者、action runner，然后接 verify，另外还有一个单独的 evaluator，这样就相对可靠了很多。
+
+回头再说 easy-helix 这个我常用的编程工具该如何 improve verify 部分：我现在能想到的是，把 easy-helix 的 loop 从现在的两个循环再增加一个 verify 循环。现有的第一步是 plan，第二步是 build，然后应该增加一个第三步 verify 或者 evaluator。具体怎么做我还没有完全想好，因为现在 verify 是作为 plan 或者 build 中间的一小步，这个应该可以 keep。如果要增加一个单独的第三步 verify/evaluator，然后用不同的模型与不同的 session 来执行，我们可以到时候再具体讨论。
+
+［小沐注：easy-helix 第三 verify/evaluator 循环已记 agents-skills TODO 候选（candidate, not committed），具体设计待 Stone 讨论。］
