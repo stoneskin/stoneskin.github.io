@@ -4,7 +4,7 @@
 
 > **原文**：Hamel Husain，[Using LLM-as-a-Judge For Evaluation: A Complete Guide](https://hamel.dev/blog/posts/llm-judge/)（2024-10-29 发布，2026-09-01 更新）
 > **分级**：［对照正文］——Step 3 二值判定、Step 5 迭代收敛、FAQ 的 train/dev/test 验证法对照原文读；数据集构建、error analysis、FAQ 其余摘要即可，本页已写到能独立成立
-> **编号**：第 115 份（2026-12-27 先并入 #102 作补充材料，2026-12-30 Stone 定单独立号）；对照阅读 FishWoWaterA《从 LLM-as-a-Judge 到 Agent-as-a-Judge》2026-12-30 并入精读层第 8 节（待读）
+> **编号**：第 115 份（2026-12-27 先并入 #102 作补充材料，2026-12-30 Stone 定单独立号）；对照阅读 FishWoWaterA《从 LLM-as-a-Judge 到 Agent-as-a-Judge》2026-12-30 并入精读层第 8 节（2026-12-31 已讲回）
 > **口径提醒**：帮 30+ 家公司搭评测系统的咨询实账，不是论文；Honeycomb 三轮迭代 >90% agreement 是单案例自报，数据集约 50% 失败、类别均衡。收的是流程与验证口径，不收数字的普适性。
 
 ## 导读层
